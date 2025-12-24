@@ -1,0 +1,593 @@
+{
+    "meta": {
+      "title": "Train Song",
+      "version": "1.0",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "fps": 30,
+      "duration": 28.739999771118164,
+      "backgroundColor": "#1a1a2e"
+    },
+    "assets": {
+      "images": [],
+      "videos": [],
+      "audio": [
+          {
+              "id": "train-song",
+              "url": "assets/audio/train-song-1.wav",
+              "type": "audio"
+          }
+      ],
+      "svgs": []
+    },
+    "scenes": [
+      {
+      "id": "audio-scene-1",
+      "name": "Audio: train-song",
+      "startTime": 0,
+      "duration": 28.739999771118164,
+      "actions": [
+              {
+                  "type": "audio",
+                  "id": "train-song",
+                  "assetId": "train-song",
+                  "startTime": 0,
+                  "volume": 0.5
+              }
+          ]
+      },
+      {
+        "id": "word-scene-1",
+        "name": "Word: jeevan",
+        "startTime": 0.0,
+        "duration": 1.0199999809265137,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-1",
+            "text": "jeevan",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FF6B6B",
+            "startTime": 0.0,
+            "duration": 1.0199999809265137,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-2",
+        "name": "Word: jeevan",
+        "startTime": 1.0199999809265137,
+        "duration": 1.060000002384186,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-2",
+            "text": "jeevan",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#4ECDC4",
+            "startTime": 1.0199999809265137,
+            "duration": 1.060000002384186,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-3",
+        "name": "Word: dariya",
+        "startTime": 2.0799999237060547,
+        "duration": 0.8600001335144043,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-3",
+            "text": "dariya",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FFD166",
+            "startTime": 2.0799999237060547,
+            "duration": 0.8600001335144043,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-4",
+        "name": "Word: dariya",
+        "startTime": 2.940000057220459,
+        "duration": 1.119999885559082,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-4",
+            "text": "dariya",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#F72585",
+            "startTime": 2.940000057220459,
+            "duration": 1.119999885559082,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-5",
+        "name": "Word: ek",
+        "startTime": 4.059999942779541,
+        "duration": 0.5,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-5",
+            "text": "ek",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#06FFA5",
+            "startTime": 4.059999942779541,
+            "duration": 0.5,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-6",
+        "name": "Word: jo",
+        "startTime": 4.559999942779541,
+        "duration": 0.4000000953674316,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-6",
+            "text": "jo",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#7209B7",
+            "startTime": 4.559999942779541,
+            "duration": 0.4000000953674316,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-7",
+        "name": "Word: par",
+        "startTime": 4.960000038146973,
+        "duration": 0.33999991416931152,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-7",
+            "text": "par",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FB5607",
+            "startTime": 4.960000038146973,
+            "duration": 0.33999991416931152,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-8",
+        "name": "Word: karo",
+        "startTime": 5.300000190734863,
+        "duration": 0.4600000381469727,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-8",
+            "text": "karo",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#3A86FF",
+            "startTime": 5.300000190734863,
+            "duration": 0.4600000381469727,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-9",
+        "name": "Word: tusra",
+        "startTime": 5.760000228881836,
+        "duration": 1.0200000190734863,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-9",
+            "text": "tusra",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FF6B6B",
+            "startTime": 5.760000228881836,
+            "duration": 1.0200000190734863,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-10",
+        "name": "Word: dariya",
+        "startTime": 6.78000020980835,
+        "duration": 0.8799998760223389,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-10",
+            "text": "dariya",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#4ECDC4",
+            "startTime": 6.78000020980835,
+            "duration": 0.8799998760223389,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-11",
+        "name": "Word: mile",
+        "startTime": 7.659999847412109,
+        "duration": 1.6000003814697266,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-11",
+            "text": "mile",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FFD166",
+            "startTime": 7.659999847412109,
+            "duration": 1.6000003814697266,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-12",
+        "name": "Word: savan",
+        "startTime": 14.920000076293945,
+        "duration": 1.3199996948242188,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-12",
+            "text": "savan",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#F72585",
+            "startTime": 14.920000076293945,
+            "duration": 1.3199996948242188,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-13",
+        "name": "Word: savan",
+        "startTime": 16.239999771118164,
+        "duration": 0.9800004959106445,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-13",
+            "text": "savan",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#06FFA5",
+            "startTime": 16.239999771118164,
+            "duration": 0.9800004959106445,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-14",
+        "name": "Word: bagiya",
+        "startTime": 17.219999313354492,
+        "duration": 0.9400005340576172,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-14",
+            "text": "bagiya",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#7209B7",
+            "startTime": 17.219999313354492,
+            "duration": 0.9400005340576172,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-15",
+        "name": "Word: bagiya",
+        "startTime": 18.15999984741211,
+        "duration": 1.2600002288818359,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-15",
+            "text": "bagiya",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FB5607",
+            "startTime": 18.15999984741211,
+            "duration": 1.2600002288818359,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-16",
+        "name": "Word: yubhi",
+        "startTime": 19.420000076293945,
+        "duration": 0.4400005340576172,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-16",
+            "text": "yubhi",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#3A86FF",
+            "startTime": 19.420000076293945,
+            "duration": 0.4400005340576172,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-17",
+        "name": "Word: hota",
+        "startTime": 19.860000610351562,
+        "duration": 0.6599998474121094,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-17",
+            "text": "hota",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FF6B6B",
+            "startTime": 19.860000610351562,
+            "duration": 0.6599998474121094,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-18",
+        "name": "Word: hai",
+        "startTime": 20.520000457763672,
+        "duration": 0.0800000429153442,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-18",
+            "text": "hai",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#4ECDC4",
+            "startTime": 20.520000457763672,
+            "duration": 0.0800000429153442,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-19",
+        "name": "Word: ki",
+        "startTime": 20.600000381469727,
+        "duration": 0.19999885559082031,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-19",
+            "text": "ki",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FFD166",
+            "startTime": 20.600000381469727,
+            "duration": 0.19999885559082031,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-20",
+        "name": "Word: pathar",
+        "startTime": 20.799999237060547,
+        "duration": 0.5799999237060547,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-20",
+            "text": "pathar",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#F72585",
+            "startTime": 20.799999237060547,
+            "duration": 0.5799999237060547,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-21",
+        "name": "Word: pe",
+        "startTime": 21.3799991607666,
+        "duration": 0.18000030517578125,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-21",
+            "text": "pe",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#06FFA5",
+            "startTime": 21.3799991607666,
+            "duration": 0.18000030517578125,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-22",
+        "name": "Word: bhi",
+        "startTime": 21.559999465942383,
+        "duration": 0.20000076293945312,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-22",
+            "text": "bhi",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#7209B7",
+            "startTime": 21.559999465942383,
+            "duration": 0.20000076293945312,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-23",
+        "name": "Word: hai",
+        "startTime": 21.760000228881836,
+        "duration": 0.3199996948242188,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-23",
+            "text": "hai",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FB5607",
+            "startTime": 21.760000228881836,
+            "duration": 0.3199996948242188,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-24",
+        "name": "Word: phool",
+        "startTime": 22.079999923706055,
+        "duration": 0.5599994659423828,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-24",
+            "text": "phool",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#3A86FF",
+            "startTime": 22.079999923706055,
+            "duration": 0.5599994659423828,
+            "animationType": "draw"
+          }
+        ]
+      },
+      {
+        "id": "word-scene-25",
+        "name": "Word: khile",
+        "startTime": 22.639999389648438,
+        "duration": 0.7800006866455078,
+        "background": "#1a1a2e",
+        "actions": [
+          {
+            "type": "text",
+            "id": "word-25",
+            "text": "khile",
+            "x": 960,
+            "y": 200,
+            "fontSize": 108,
+            "fontFamily": "Caveat",
+            "color": "#FF6B6B",
+            "startTime": 22.639999389648438,
+            "duration": 0.7800006866455078,
+            "animationType": "draw"
+          }
+        ]
+      }
+    ]
+  }
+  

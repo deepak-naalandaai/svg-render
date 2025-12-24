@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "title": "Accounting Concepts Explainer",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 2,
+    "backgroundColor": "#ffffff"
+  },
+  "assets": {
+    "images": [],
+    "videos": [],
+    "audio": [],
+    "svgs": [
+      {
+        "id": "test-svg",
+        "type": "svg",
+        "url": "./assets/images/part-0/line0.svg"
+      },
+      {
+        "id": "test-svg-2",
+        "type": "svg",
+        "url": "./assets/images/part-0/line1.svg"
+      },
+      {
+        "id": "test-svg-3",
+        "type": "svg",
+        "url": "./assets/images/part-0/more-menu.svg"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene 1: Title - Why Accounting Rules Exist",
+      "startTime": 0,
+      "duration": 2,
+      "background": "#ffffff",
+      "actions": [
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 100,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 175,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 250,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 325,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 400,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 475,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 550,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 625,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 700,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 775,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 850,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 925,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1000,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1075,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1150,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1225,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1300,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1375,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1450,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "test-svg",
+          "x": 1525,
+          "y": 100,
+          "scale": 4,
+          "startTime": 0,
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline1",
+          "assetId": "test-svg-2",
+          "x": 800,
+          "y": 400,
+          "scale": 5,
+          "startTime": 0,
+          "duration": 1
+        }
+      ]
+    }
+  ]
+}

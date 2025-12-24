@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackboard Explainer Engine</title>
+  
+  <!-- Google Fonts - Caveat for hand-drawn text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+  
+  <!-- OpenType.js for text-to-path conversion -->
+  <script src="https://unpkg.com/opentype.js@latest/dist/opentype.min.js"></script>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: #1a1a1a;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    #app-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #canvas-container {
+      background: #000;
+      border: 2px solid #333;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    #controls {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      background: #2a2a2a;
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    button {
+      background: #4a90e2;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #357abd;
+    }
+
+    button:active {
+      background: #2868a8;
+    }
+
+    button#toggle-grid {
+      background: #666;
+    }
+
+    button#toggle-grid:hover {
+      background: #555;
+    }
+
+    button#toggle-grid.active {
+      background: #4a90e2;
+    }
+
+    button#toggle-grid.active:hover {
+      background: #357abd;
+    }
+
+    #timeline {
+      flex: 1;
+      min-width: 300px;
+      height: 8px;
+      background: #444;
+      border-radius: 4px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #timeline-progress {
+      height: 100%;
+      background: #4a90e2;
+      border-radius: 4px;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    #time-display {
+      font-size: 14px;
+      color: #aaa;
+      min-width: 100px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #info {
+      margin-top: 10px;
+      text-align: center;
+      color: #888;
+      font-size: 14px;
+    }
+
+    .speed-control {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .speed-control label {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    .speed-control select {
+      background: #333;
+      color: white;
+      border: 1px solid #555;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="app-container">
+    <div id="canvas-container"></div>
+    
+    <div id="controls">
+      <button id="play-pause">Play</button>
+      <button id="restart">Restart</button>
+      <button id="toggle-grid">Toggle Grid</button>
+      
+      <div id="timeline">
+        <div id="timeline-progress"></div>
+      </div>
+      
+      <div id="time-display">0:00 / 0:00</div>
+      
+      <div class="speed-control">
+        <label for="speed">Speed:</label>
+        <select id="speed">
+          <option value="0.5">0.5x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="info">
+      Blackboard Explainer Engine v1.0 | WebGL Renderer + GSAP Timeline
+    </div>
+  </div>
+
+  <script type="module" src="/src/index.ts"></script>
+</body>
+</html>
+

@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "title": "Text Draw Animation Example",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 15,
+    "backgroundColor": "#2a2a2a"
+  },
+  "assets": {
+    "images": [],
+    "videos": [],
+    "audio": []
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "name": "Draw Animation Demo",
+      "startTime": 0,
+      "duration": 15,
+      "background": "#2a2a2a",
+      "actions": [
+        {
+          "type": "text",
+          "id": "title-draw",
+          "text": "HELLO WORLD",
+          "x": 100,
+          "y": 150,
+          "fontSize": 120,
+          "fontFamily": "Caveat",
+          "color": "#ffffff",
+          "startTime": 0.5,
+          "duration": 3,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "subtitle-draw",
+          "text": "Hand-Drawn Animation",
+          "x": 150,
+          "y": 300,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#4a90e2",
+          "startTime": 4,
+          "duration": 2.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "text": "With chalk sounds!",
+          "x": 200,
+          "y": 450,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2ecc71",
+          "startTime": 7,
+          "duration": 2,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "normal-fade",
+          "text": "This is a regular fade animation (no drawing)",
+          "x": 400,
+          "y": 600,
+          "fontSize": 32,
+          "fontFamily": "Arial",
+          "color": "#aaaaaa",
+          "startTime": 10,
+          "duration": 4,
+          "animationType": "fade"
+        },
+        {
+          "type": "text",
+          "id": "typewriter",
+          "text": "And this is typewriter effect...",
+          "x": 400,
+          "y": 700,
+          "fontSize": 32,
+          "fontFamily": "Arial",
+          "color": "#e74c3c",
+          "startTime": 11,
+          "duration": 3,
+          "animationType": "typewriter"
+        }
+      ]
+    }
+  ]
+}
+

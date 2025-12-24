@@ -1,0 +1,709 @@
+{
+  "meta": {
+    "title": "Accounting Concepts Explainer",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 51.996,
+    "backgroundColor": "#000000"
+  },
+  "assets": {
+    "images": [],
+    "videos": [],
+    "audio": [
+      {
+        "id": "scene-1-audio",
+        "url": "assets/audio/part-0/scene-1.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-2-audio",
+        "url": "assets/audio/part-0/scene-2.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-3-audio",
+        "url": "assets/audio/part-0/scene-3.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-4-audio",
+        "url": "assets/audio/part-0/scene-4.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-5-audio",
+        "url": "assets/audio/part-0/scene-5.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-6-audio",
+        "url": "assets/audio/part-0/scene-6.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-7-audio",
+        "url": "assets/audio/part-0/scene-7.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-8-audio",
+        "url": "assets/audio/part-0/scene-8.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-9-audio",
+        "url": "assets/audio/part-0/scene-9.wav",
+        "type": "audio"
+      },
+      {
+        "id": "scene-10-audio",
+        "url": "assets/audio/part-0/scene-10.wav",
+        "type": "audio"
+      }
+    ],
+    "svgs": [
+      {
+        "id": "title-underline-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-underline.svg"
+      },
+      {
+        "id": "shop-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-shop2.svg"
+      },
+      {
+        "id": "owner-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-owner.svg"
+      },
+      {
+        "id": "accountants-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-accountants.svg"
+      },
+      {
+        "id": "profit-numbers-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-profit-numbers.svg"
+      },
+      {
+        "id": "confused-owner-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-confused-owner.svg"
+      },
+      {
+        "id": "question-marks-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-question-marks.svg"
+      },
+      {
+        "id": "broken-trust-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-broken-trust.svg"
+      },
+      {
+        "id": "rulebook-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-rulebook.svg"
+      },
+      {
+        "id": "people-talking-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-people-talking.svg"
+      },
+      {
+        "id": "numbers-talking-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-numbers-talking.svg"
+      },
+      {
+        "id": "owner-stakeholder-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-owner-stakeholder.svg"
+      },
+      {
+        "id": "investor-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-investor.svg"
+      },
+      {
+        "id": "bank-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-bank.svg"
+      },
+      {
+        "id": "government-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-government.svg"
+      },
+      {
+        "id": "report-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-report.svg"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene 1: Title - Why Accounting Rules Exist",
+      "startTime": 0,
+      "duration": 4.772,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-1-audio",
+          "assetId": "scene-1-audio",
+          "startTime": 0,
+          "volume": 1.0
+        },
+        {
+          "type": "text",
+          "id": "title-text",
+          "text": "Why Accounting Rules Exist?",
+          "x": 500,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#FF6B6B",
+          "startTime": 0,
+          "duration": 2.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "title-text",
+          "text": "___________________",
+          "x": 500,
+          "y": 300,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#FF6B6B",
+          "startTime": 2.5,
+          "duration": 2,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "title-underline-icon",
+          "x": 960,
+          "y": 350,
+          "scale": 2,
+          "startTime": 2.5,
+          "duration": 2.272
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "name": "Scene 2: Small Business",
+      "startTime": 4.772,
+      "duration": 6.119,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-2-audio",
+          "assetId": "scene-2-audio",
+          "startTime": 4.772,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "shop-svg",
+          "assetId": "shop-icon",
+          "x": 700,
+          "y": 100,
+          "scale": 24,
+          "startTime": 4.772,
+          "duration": 2
+        },
+        {
+          "type": "text",
+          "id": "shop-label",
+          "text": "My Business",
+          "x": 750,
+          "y": 750,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#4ECDC4",
+          "startTime": 6.5,
+          "duration": 1.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-svg",
+          "assetId": "owner-icon",
+          "x": 1500,
+          "y": 300,
+          "scale": 5,
+          "startTime": 7.5,
+          "duration": 2.891
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "name": "Scene 3: Five Accountants",
+      "startTime": 10.891,
+      "duration": 4.029,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-3-audio",
+          "assetId": "scene-3-audio",
+          "startTime": 10.891,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 200,
+          "y": 400,
+          "scale": 0.5,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 500,
+          "y": 400,
+          "scale": 0.5,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 800,
+          "y": 400,
+          "scale": 0.5,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 1100,
+          "y": 400,
+          "scale": 0.5,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 1400,
+          "y": 400,
+          "scale": 0.5,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "text",
+          "id": "accountants-label",
+          "text": "5 Accountants",
+          "x": 750,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#FFD166",
+          "startTime": 12,
+          "duration": 2.0,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "name": "Scene 4: Different Profit Numbers",
+      "startTime": 14.92,
+      "duration": 6.119,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-4-audio",
+          "assetId": "scene-4-audio",
+          "startTime": 14.92,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "profit-numbers-svg",
+          "assetId": "profit-numbers-icon",
+          "x": 750,
+          "y": 500,
+          "scale": 1,
+          "startTime": 14.92,
+          "duration": 6.119
+        },
+        {
+          "type": "text",
+          "id": "different-profits-label",
+          "text": "Different Profit Numbers!",
+          "x": 550,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#F72585",
+          "startTime": 16,
+          "duration": 2.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-5",
+      "name": "Scene 5: Confused Owner",
+      "startTime": 21.039,
+      "duration": 3.797,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-5-audio",
+          "assetId": "scene-5-audio",
+          "startTime": 21.039,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "confused-owner-svg",
+          "assetId": "confused-owner-icon",
+          "x": 800,
+          "y": 500,
+          "scale": 2,
+          "startTime": 21.039,
+          "duration": 3.797
+        },
+        {
+          "type": "svgAnimation",
+          "id": "question-marks-svg",
+          "assetId": "question-marks-icon",
+          "x": 1100,
+          "y": 400,
+          "scale": 2,
+          "startTime": 22,
+          "duration": 2.836
+        },
+        {
+          "type": "text",
+          "id": "confused-label",
+          "text": "Which is correct?",
+          "x": 650,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#06FFA5",
+          "startTime": 21.5,
+          "duration": 1.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-6",
+      "name": "Scene 6: Broken Trust",
+      "startTime": 24.836,
+      "duration": 4.122,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-6-audio",
+          "assetId": "scene-6-audio",
+          "startTime": 24.836,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "broken-trust-svg",
+          "assetId": "broken-trust-icon",
+          "x": 960,
+          "y": 500,
+          "scale": 3,
+          "startTime": 24.836,
+          "duration": 4.122
+        },
+        {
+          "type": "text",
+          "id": "trust-broken-label",
+          "text": "Trust Broken",
+          "x": 750,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#7209B7",
+          "startTime": 25.5,
+          "duration": 1.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-7",
+      "name": "Scene 7: Common Rules",
+      "startTime": 28.958,
+      "duration": 5.887,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-7-audio",
+          "assetId": "scene-7-audio",
+          "startTime": 28.958,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "rulebook-svg",
+          "assetId": "rulebook-icon",
+          "x": 960,
+          "y": 500,
+          "scale": 2.5,
+          "startTime": 28.958,
+          "duration": 5.887
+        },
+        {
+          "type": "text",
+          "id": "rulebook-label",
+          "text": "Common Accounting Rules",
+          "x": 450,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 30,
+          "duration": 2.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-8",
+      "name": "Scene 8: Language Analogy",
+      "startTime": 34.845,
+      "duration": 7.559,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-8-audio",
+          "assetId": "scene-8-audio",
+          "startTime": 34.845,
+          "volume": 1.0
+        },
+        {
+          "type": "text",
+          "id": "left-label",
+          "text": "People",
+          "x": 400,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#3A86FF",
+          "startTime": 35,
+          "duration": 1.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "people-talking-svg",
+          "assetId": "people-talking-icon",
+          "x": 480,
+          "y": 500,
+          "scale": 2,
+          "startTime": 36.5,
+          "duration": 5.904
+        },
+        {
+          "type": "text",
+          "id": "right-label",
+          "text": "Numbers",
+          "x": 1200,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#FF6B6B",
+          "startTime": 37.5,
+          "duration": 1.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "numbers-talking-svg",
+          "assetId": "numbers-talking-icon",
+          "x": 1440,
+          "y": 500,
+          "scale": 2,
+          "startTime": 39,
+          "duration": 3.404
+        }
+      ]
+    },
+    {
+      "id": "scene-9",
+      "name": "Scene 9: Stakeholders",
+      "startTime": 42.404,
+      "duration": 5.655,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-9-audio",
+          "assetId": "scene-9-audio",
+          "startTime": 42.404,
+          "volume": 1.0
+        },
+        {
+          "type": "text",
+          "id": "owner-label",
+          "text": "Owner",
+          "x": 300,
+          "y": 300,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#4ECDC4",
+          "startTime": 42.404,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-stakeholder-svg",
+          "assetId": "owner-stakeholder-icon",
+          "x": 400,
+          "y": 500,
+          "scale": 1.5,
+          "startTime": 43.404,
+          "duration": 4.655
+        },
+        {
+          "type": "text",
+          "id": "investor-label",
+          "text": "Investor",
+          "x": 750,
+          "y": 300,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#FFD166",
+          "startTime": 43.904,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "investor-svg",
+          "assetId": "investor-icon",
+          "x": 850,
+          "y": 500,
+          "scale": 1.5,
+          "startTime": 44.904,
+          "duration": 3.155
+        },
+        {
+          "type": "text",
+          "id": "bank-label",
+          "text": "Bank",
+          "x": 1200,
+          "y": 300,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#F72585",
+          "startTime": 45.404,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "bank-svg",
+          "assetId": "bank-icon",
+          "x": 1300,
+          "y": 500,
+          "scale": 1.5,
+          "startTime": 46.404,
+          "duration": 1.655
+        },
+        {
+          "type": "text",
+          "id": "government-label",
+          "text": "Govt",
+          "x": 1550,
+          "y": 300,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#06FFA5",
+          "startTime": 46.904,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "government-svg",
+          "assetId": "government-icon",
+          "x": 1650,
+          "y": 500,
+          "scale": 1.5,
+          "startTime": 47.404,
+          "duration": 0.655
+        }
+      ]
+    },
+    {
+      "id": "scene-10",
+      "name": "Scene 10: Same Report",
+      "startTime": 48.059,
+      "duration": 3.937,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-10-audio",
+          "assetId": "scene-10-audio",
+          "startTime": 48.059,
+          "volume": 1.0
+        },
+        {
+          "type": "svgAnimation",
+          "id": "report-svg",
+          "assetId": "report-icon",
+          "x": 960,
+          "y": 600,
+          "scale": 2.5,
+          "startTime": 48.059,
+          "duration": 3.937
+        },
+        {
+          "type": "text",
+          "id": "same-report-label",
+          "text": "Same Language for All",
+          "x": 500,
+          "y": 200,
+          "fontSize": 108,
+          "fontFamily": "Caveat",
+          "color": "#7209B7",
+          "startTime": 48.5,
+          "duration": 2.5,
+          "animationType": "draw"
+        }
+      ]
+    }
+  ]
+}
+

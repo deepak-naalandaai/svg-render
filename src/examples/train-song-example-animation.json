@@ -1,0 +1,51 @@
+[
+    {
+      "starttime": "00:00:00.000",
+      "endtime": "00:00:16.120",
+      "text": "जीवन",
+      "animation": ["heartbeat", "human silhouette", "sunrise"]
+    },
+    {
+      "starttime": "00:00:16.160",
+      "endtime": "00:00:21.780",
+      "text": "जीवन। दरिया दरिया एक जो पार करो। दूसरा",
+      "animation": ["river", "stepping stones", "journey path"]
+    },
+    {
+      "starttime": "00:00:21.900",
+      "endtime": "00:00:22.600",
+      "text": "दरिया",
+      "animation": ["flowing river"]
+    },
+    {
+      "starttime": "00:00:22.680",
+      "endtime": "00:00:23.760",
+      "text": "मिले",
+      "animation": ["river merge", "crossroads"]
+    },
+    {
+      "starttime": "00:00:24.720",
+      "endtime": "00:00:27.900",
+      "text": "है।",
+      "animation": ["checkmark", "soft glow"]
+    },
+    {
+      "starttime": "00:00:29.960",
+      "endtime": "00:00:35.620",
+      "text": "हो सावन। सावन बगिया। बगिया यूं भी होता है",
+      "animation": ["rain clouds", "garden", "green leaves"]
+    },
+    {
+      "starttime": "00:00:35.660",
+      "endtime": "00:00:36.780",
+      "text": "कि पत्थर पे भी",
+      "animation": ["stone surface", "cracked rock"]
+    },
+    {
+      "starttime": "00:00:36.820",
+      "endtime": "00:00:41.710",
+      "text": "है। फूल खिले है।",
+      "animation": ["flower blooming from rock", "hope sparkle"]
+    }
+  ]
+  

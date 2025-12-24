@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "SVG Animation Example",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 10,
+    "backgroundColor": "#1a1a2e"
+  },
+  "assets": {
+    "images": [],
+    "videos": [],
+    "audio": [],
+    "svgs": [
+      {
+        "id": "graph-icon",
+        "type": "svg",
+        "url": "./images/sunny-svgrepo-com.svg"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "name": "SVG Drawing Animation",
+      "startTime": 0,
+      "duration": 10,
+      "background": "#1a1a2e",
+      "actions": [
+        {
+          "type": "text",
+          "id": "title",
+          "text": "SVG Animation with Chalk Sound",
+          "x": 960,
+          "y": 200,
+          "fontSize": 64,
+          "fontFamily": "Arial",
+          "color": "#ffffff",
+          "startTime": 0.5,
+          "duration": 1,
+          "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "svg-graph",
+          "assetId": "graph-icon",
+          "x": 100,
+          "y": 100,
+          "scale": 1,
+          "startTime": 2,
+          "duration": 1
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "text": "Draws SVG paths with procedural chalk sound effects",
+          "x": 960,
+          "y": 850,
+          "fontSize": 32,
+          "fontFamily": "Arial",
+          "color": "#aaaaaa",
+          "startTime": 3,
+          "duration": 1,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+        "id": "scene2",
+        "name": "SVG Drawing Animation",
+        "startTime": 5,
+        "duration": 5,
+        "background": "#1a1a2e",
+        "actions": [
+            {
+                "type": "text",
+                "id": "description",
+                "text": "Draws SVG paths with chalk sound effects",
+                "x": 100,
+                "y": 100,
+                "fontSize": 108,
+                "fontFamily": "Caveat",
+                "color": "#2ecc71",
+                "startTime": 1,
+                "duration": 2,
+                "animationType": "draw"
+            },
+            {
+                "type": "svgAnimation",
+                "id": "svg-graph",
+                "assetId": "graph-icon",
+                "x": 100,
+                "y": 340,
+                "scale": 8,
+                "startTime": 5,
+                "duration": 2
+            },
+            {
+                "type": "text",
+                "id": "description",
+                "text": "Draws SVG paths with procedural chalk sound effects",
+                "x": 960,
+                "y": 850,
+                "fontSize": 64,
+                "fontFamily": "Arial",
+                "color": "#aaaaaa",
+                "startTime": 5,
+                "duration": 2,
+                "animationType": "fade"
+            }
+        ]
+    }
+  ]
+}
+

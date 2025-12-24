@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "title": "Example Blackboard Explainer",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 10,
+    "backgroundColor": "#1a1a2e"
+  },
+  "assets": {
+    "images": [],
+    "videos": [],
+    "audio": []
+  },
+  "scenes": [
+    {
+      "id": "scene1",
+      "name": "Introduction",
+      "startTime": 0,
+      "duration": 10,
+      "background": "#1a1a2e",
+      "actions": [
+        {
+          "type": "text",
+          "id": "title",
+          "text": "Blackboard Explainer Engine",
+          "x": 200,
+          "y": 200,
+          "fontSize": 72,
+          "fontFamily": "Arial",
+          "color": "#ffffff",
+          "startTime": 0.5,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "text": "Hand-drawn style animations with deterministic rendering",
+          "x": 960,
+          "y": 300,
+          "fontSize": 32,
+          "fontFamily": "Arial",
+          "color": "#aaaaaa",
+          "startTime": 1,
+          "duration": 9,
+          "animationType": "fade"
+        },
+        {
+          "type": "text",
+          "id": "demo-draw",
+          "text": "NEW: Draw Animation!",
+          "x": 1200,
+          "y": 450,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2ecc71",
+          "startTime": 7,
+          "duration": 2.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "stroke",
+          "id": "circle1",
+          "path": [
+            [960, 540],
+            [1060, 540],
+            [1130, 570],
+            [1160, 640],
+            [1160, 720],
+            [1130, 790],
+            [1060, 820],
+            [960, 820],
+            [860, 820],
+            [790, 790],
+            [760, 720],
+            [760, 640],
+            [790, 570],
+            [860, 540],
+            [960, 540]
+          ],
+          "style": "chalk",
+          "color": "#4a90e2",
+          "width": 4,
+          "startTime": 2,
+          "duration": 1.5,
+          "seed": 100
+        },
+        {
+          "type": "stroke",
+          "id": "line1",
+          "path": [
+            [700, 680],
+            [850, 680]
+          ],
+          "style": "chalk",
+          "color": "#e74c3c",
+          "width": 3,
+          "startTime": 3.5,
+          "duration": 0.5,
+          "seed": 123
+        },
+        {
+          "type": "stroke",
+          "id": "line2",
+          "path": [
+            [1070, 680],
+            [1220, 680]
+          ],
+          "style": "chalk",
+          "color": "#ffffff",
+          "baseWidth": 1,
+          "width": 3,
+          "startTime": 3.5,
+          "duration": 0.5,
+          "seed": 0
+        },
+        {
+          "type": "stroke",
+          "id": "arrow1",
+          "path": [
+            [700, 680],
+            [650, 660],
+            [700, 640]
+          ],
+          "style": "chalk",
+          "color": "#e74c3c",
+          "width": 4,
+          "startTime": 4,
+          "duration": 0.3,
+          "seed": 789
+        },
+        {
+          "type": "stroke",
+          "id": "arrow2",
+          "path": [
+            [1220, 680],
+            [1270, 660],
+            [1220, 640]
+          ],
+          "style": "chalk",
+          "color": "#e74c3c",
+          "width": 3,
+          "startTime": 4,
+          "duration": 0.3,
+          "seed": 101
+        },
+        {
+          "type": "text",
+          "id": "label1",
+          "text": "PixiJS",
+          "x": 575,
+          "y": 660,
+          "fontSize": 28,
+          "fontFamily": "Arial",
+          "color": "#ffffff",
+          "startTime": 4.5,
+          "duration": 5.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "text",
+          "id": "label2",
+          "text": "GSAP",
+          "x": 1305,
+          "y": 660,
+          "fontSize": 28,
+          "fontFamily": "Arial",
+          "color": "#ffffff",
+          "startTime": 4.5,
+          "duration": 5.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "id": "rect1",
+          "shape": "rectangle",
+          "x": 500,
+          "y": 900,
+          "width": 150,
+          "height": 80,
+          "color": "#2ecc71",
+          "fill": false,
+          "startTime": 5.5,
+          "duration": 4.5
+        },
+        {
+          "type": "text",
+          "id": "feature1",
+          "text": "WebGL",
+          "x": 500,
+          "y": 895,
+          "fontSize": 24,
+          "fontFamily": "Arial",
+          "color": "#2ecc71",
+          "startTime": 6,
+          "duration": 4,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "id": "rect2",
+          "shape": "rectangle",
+          "x": 750,
+          "y": 900,
+          "width": 150,
+          "height": 80,
+          "color": "#e67e22",
+          "fill": false,
+          "startTime": 5.7,
+          "duration": 4.3
+        },
+        {
+          "type": "text",
+          "id": "feature2",
+          "text": "Timeline",
+          "x": 750,
+          "y": 895,
+          "fontSize": 24,
+          "fontFamily": "Arial",
+          "color": "#e67e22",
+          "startTime": 6.2,
+          "duration": 3.8,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "id": "rect3",
+          "shape": "rectangle",
+          "x": 1000,
+          "y": 900,
+          "width": 150,
+          "height": 80,
+          "color": "#9b59b6",
+          "fill": false,
+          "startTime": 5.9,
+          "duration": 4.1
+        },
+        {
+          "type": "text",
+          "id": "feature3",
+          "text": "Export",
+          "x": 1000,
+          "y": 895,
+          "fontSize": 24,
+          "fontFamily": "Arial",
+          "color": "#9b59b6",
+          "startTime": 6.4,
+          "duration": 3.6,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "id": "rect4",
+          "shape": "rectangle",
+          "x": 1250,
+          "y": 900,
+          "width": 180,
+          "height": 80,
+          "color": "#e74c3c",
+          "fill": false,
+          "startTime": 6.1,
+          "duration": 3.9
+        },
+        {
+          "type": "text",
+          "id": "feature4",
+          "text": "Hand-drawn",
+          "x": 1250,
+          "y": 895,
+          "fontSize": 24,
+          "fontFamily": "Arial",
+          "color": "#e74c3c",
+          "startTime": 6.6,
+          "duration": 3.4,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}
+

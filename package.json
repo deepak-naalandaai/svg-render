@@ -1,0 +1,25 @@
+{
+  "name": "blackboard-explainer-engine",
+  "version": "1.0.0",
+  "description": "Web-based blackboard explanation engine with hand-drawn style rendering",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "export": "node --loader ts-node/esm export/runner.ts"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "pixi.js": "^8.0.0",
+    "svg-path-parser": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "ajv": "^8.12.0",
+    "puppeteer": "^21.6.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}
