@@ -69,16 +69,7 @@ export class SVGAnimationNode {
     // Set style - use stroke if available, otherwise use fill color
     const strokeColor = shape.stroke !== 'none' ? this.parseColor(shape.stroke) : this.parseColor(shape.fill);
     
-    this.graphics.lineStyle(
-      shape.strokeWidth || 2,
-      strokeColor,
-      shape.opacity
-    );
-
-    if (shape.fill !== 'none' && progress >= 1.0) {
-      this.graphics.beginFill(this.parseColor(shape.fill), shape.opacity);
-    }
-
+    // Draw the shape first
     if (shape.type === 'circle' && shape.circle) {
       // Draw circle with progress
       this.drawCircleWithProgress(shape.circle, progress);
@@ -87,8 +78,19 @@ export class SVGAnimationNode {
       this.drawPathWithProgress(shape.commands, progress);
     }
 
+    // Apply stroke styling (new v8 API)
+    this.graphics.stroke({
+      width: shape.strokeWidth || 2,
+      color: strokeColor,
+      alpha: shape.opacity
+    });
+
+    // Apply fill styling if shape is complete (new v8 API)
     if (shape.fill !== 'none' && progress >= 1.0) {
-      this.graphics.endFill();
+      this.graphics.fill({
+        color: this.parseColor(shape.fill),
+        alpha: shape.opacity
+      });
     }
   }
 
