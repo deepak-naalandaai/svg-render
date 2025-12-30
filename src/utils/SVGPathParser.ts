@@ -191,8 +191,8 @@ function extractEllipses(
     // Convert ellipse to path using arcs
     const commands: PathCommand[] = [
       { code: 'M', x: cx - rx, y: cy },
-      { code: 'A', rx, ry, x: cx + rx, y: cy, xAxisRotation: 0, largeArc: 0, sweep: 1 },
-      { code: 'A', rx, ry, x: cx - rx, y: cy, xAxisRotation: 0, largeArc: 0, sweep: 1 },
+      { code: 'A', rx, ry, x: cx + rx, y: cy, x0: cx - rx, y0: cy, xAxisRotation: 0, largeArc: 0, sweep: 1 },
+      { code: 'A', rx, ry, x: cx - rx, y: cy, x0: cx + rx, y0: cy, xAxisRotation: 0, largeArc: 0, sweep: 1 },
       { code: 'Z' },
     ];
 

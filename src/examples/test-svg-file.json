@@ -23,7 +23,12 @@
       {
         "id": "test-svg-2",
         "type": "svg",
-        "url": "./assets/images/part-0/line1.svg"
+        "url1": "./assets/images/part-0/vecteezy_man-confusion-ask-question-thinking-people-character-vector_35439449.svg",
+        "url2": "./assets/images/part-0/placeholder-confused-owner.svg",
+        "url3": "./assets/images/part-0/document.svg",
+        "url4": "./assets/images/part-0/right-arrow.svg",
+        "url5": "./assets/images/part-0/placeholder-broken-trust.svg",
+        "url": "./assets/images/part-0/placeholder-report.svg"
       },
       {
         "id": "test-svg-3",
@@ -244,9 +249,9 @@
           "type": "svgAnimation",
           "id": "title-underline1",
           "assetId": "test-svg-2",
-          "x": 800,
-          "y": 400,
-          "scale": 5,
+          "x": 300,
+          "y": 300,
+          "scale": 2,
           "startTime": 0,
           "duration": 1
         }

@@ -66,10 +66,12 @@ export class SVGAnimationNode {
    * Draw a single shape with given progress
    */
   private drawShape(shape: SVGShape, progress: number): void {
-    // Set style - use stroke if available, otherwise use fill color
-    const strokeColor = shape.stroke !== 'none' ? this.parseColor(shape.stroke) : this.parseColor(shape.fill);
+    // Skip rendering if progress is too small (prevents stroke blips)
+    // When progress is tiny, the rendered geometry is barely visible but can 
+    // create visual artifacts as new shapes start animating
+    if (progress < 0.01) return;
     
-    // Draw the shape first
+    // Draw the shape geometry
     if (shape.type === 'circle' && shape.circle) {
       // Draw circle with progress
       this.drawCircleWithProgress(shape.circle, progress);
@@ -78,17 +80,20 @@ export class SVGAnimationNode {
       this.drawPathWithProgress(shape.commands, progress);
     }
 
-    // Apply stroke styling (new v8 API)
-    this.graphics.stroke({
-      width: shape.strokeWidth || 2,
-      color: strokeColor,
-      alpha: shape.opacity
-    });
-
-    // Apply fill styling if shape is complete (new v8 API)
-    if (shape.fill !== 'none' && progress >= 1.0) {
+    // Apply fill styling if the shape has a fill
+    if (shape.fill !== 'none') {
       this.graphics.fill({
         color: this.parseColor(shape.fill),
+        alpha: shape.opacity
+      });
+    }
+
+    // Apply stroke styling if the shape has a stroke (new v8 API)
+    if (shape.stroke !== 'none') {
+      const strokeColor = this.parseColor(shape.stroke);
+      this.graphics.stroke({
+        width: shape.strokeWidth || 2,
+        color: strokeColor,
         alpha: shape.opacity
       });
     }
@@ -102,6 +107,14 @@ export class SVGAnimationNode {
     progress: number
   ): void {
     const endAngle = progress * Math.PI * 2;
+    
+    // CRITICAL: Move to the arc's starting point first
+    // This prevents connecting from the previous shape's endpoint
+    this.graphics.moveTo(
+      circle.cx + circle.r,
+      circle.cy
+    );
+    
     this.graphics.arc(circle.cx, circle.cy, circle.r, 0, endAngle);
     
     if (progress >= 1.0) {

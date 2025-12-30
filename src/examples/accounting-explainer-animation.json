@@ -67,6 +67,21 @@
     ],
     "svgs": [
       {
+        "id": "document-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/document.svg"
+      },
+      {
+        "id": "right-arrow-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/right-arrow.svg"
+      },
+      {
+        "id": "horizontal-line",
+        "type": "svg",
+        "url": "./assets/images/part-0/line0.svg"
+      },
+      {
         "id": "title-underline-icon",
         "type": "svg",
         "url": "./assets/images/part-0/placeholder-underline.svg"
@@ -119,7 +134,7 @@
       {
         "id": "numbers-talking-icon",
         "type": "svg",
-        "url": "./assets/images/part-0/placeholder-numbers-talking.svg"
+        "url": "./assets/images/part-0/pin-number.svg"
       },
       {
         "id": "owner-stakeholder-icon",
@@ -139,7 +154,7 @@
       {
         "id": "government-icon",
         "type": "svg",
-        "url": "./assets/images/part-0/placeholder-government.svg"
+        "url": "./assets/images/part-0/admin-law.svg"
       },
       {
         "id": "report-icon",
@@ -168,7 +183,7 @@
           "id": "title-text",
           "text": "Why Accounting Rules Exist?",
           "x": 500,
-          "y": 200,
+          "y": 400,
           "fontSize": 108,
           "fontFamily": "Caveat",
           "color": "#FF6B6B",
@@ -177,27 +192,144 @@
           "animationType": "draw"
         },
         {
-          "type": "text",
-          "id": "title-text",
-          "text": "___________________",
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
           "x": 500,
-          "y": 300,
-          "fontSize": 108,
-          "fontFamily": "Caveat",
-          "color": "#FF6B6B",
+          "y": 400,
+          "scale": 5,
           "startTime": 2.5,
-          "duration": 2,
-          "animationType": "draw"
+          "duration": 0.5
         },
         {
           "type": "svgAnimation",
           "id": "title-underline",
-          "assetId": "title-underline-icon",
-          "x": 960,
-          "y": 350,
-          "scale": 2,
+          "assetId": "horizontal-line",
+          "x": 575,
+          "y": 400,
+          "scale": 5,
           "startTime": 2.5,
-          "duration": 2.272
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 650,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 725,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 800,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 875,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 950,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1025,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1100,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1175,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1250,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1325,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1400,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "title-underline",
+          "assetId": "horizontal-line",
+          "x": 1475,
+          "y": 400,
+          "scale": 5,
+          "startTime": 2.5,
+          "duration": 0.5
         }
       ]
     },
@@ -267,10 +399,20 @@
         {
           "type": "svgAnimation",
           "id": "accountants-svg",
-          "assetId": "accountants-icon",
-          "x": 200,
+          "assetId": "document-icon",
+          "x": 100,
+          "y": 300,
+          "scale": 20,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "right-arrow-icon",
+          "x": 700,
           "y": 400,
-          "scale": 0.5,
+          "scale": 20,
           "startTime": 10.891,
           "duration": 4.029
         },
@@ -278,29 +420,9 @@
           "type": "svgAnimation",
           "id": "accountants-svg",
           "assetId": "accountants-icon",
-          "x": 500,
-          "y": 400,
-          "scale": 0.5,
-          "startTime": 10.891,
-          "duration": 4.029
-        },
-        {
-          "type": "svgAnimation",
-          "id": "accountants-svg",
-          "assetId": "accountants-icon",
-          "x": 800,
-          "y": 400,
-          "scale": 0.5,
-          "startTime": 10.891,
-          "duration": 4.029
-        },
-        {
-          "type": "svgAnimation",
-          "id": "accountants-svg",
-          "assetId": "accountants-icon",
-          "x": 1100,
-          "y": 400,
-          "scale": 0.5,
+          "x": 1400,
+          "y": 250,
+          "scale": 0.33,
           "startTime": 10.891,
           "duration": 4.029
         },
@@ -310,7 +432,37 @@
           "assetId": "accountants-icon",
           "x": 1400,
           "y": 400,
-          "scale": 0.5,
+          "scale": 0.33,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 1400,
+          "y": 550,
+          "scale": 0.33,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 1400,
+          "y": 700,
+          "scale": 0.33,
+          "startTime": 10.891,
+          "duration": 4.029
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 1400,
+          "y": 850,
+          "scale": 0.33,
           "startTime": 10.891,
           "duration": 4.029
         },
@@ -347,11 +499,11 @@
           "type": "svgAnimation",
           "id": "profit-numbers-svg",
           "assetId": "profit-numbers-icon",
-          "x": 750,
-          "y": 500,
+          "x": 1250,
+          "y": 400,
           "scale": 1,
           "startTime": 14.92,
-          "duration": 6.119
+          "duration": 4
         },
         {
           "type": "text",
@@ -365,6 +517,66 @@
           "startTime": 16,
           "duration": 2.5,
           "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "right-arrow-icon",
+          "x": 700,
+          "y": 400,
+          "scale": 20,
+          "startTime": 14.92,
+          "duration": 4
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 400,
+          "y": 250,
+          "scale": 0.33,
+          "startTime": 14.92,
+          "duration": 4
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 400,
+          "y": 400,
+          "scale": 0.33,
+          "startTime": 14.92,
+          "duration": 4
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 400,
+          "y": 550,
+          "scale": 0.33,
+          "startTime": 14.92,
+          "duration": 4
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 400,
+          "y": 700,
+          "scale": 0.33,
+          "startTime": 14.92,
+          "duration": 4
+        },
+        {
+          "type": "svgAnimation",
+          "id": "accountants-svg",
+          "assetId": "accountants-icon",
+          "x": 400,
+          "y": 850,
+          "scale": 0.33,
+          "startTime": 14.92,
+          "duration": 4
         }
       ]
     },
@@ -388,7 +600,7 @@
           "assetId": "confused-owner-icon",
           "x": 800,
           "y": 500,
-          "scale": 2,
+          "scale": 4,
           "startTime": 21.039,
           "duration": 3.797
         },
@@ -396,11 +608,21 @@
           "type": "svgAnimation",
           "id": "question-marks-svg",
           "assetId": "question-marks-icon",
-          "x": 1100,
+          "x": 1050,
           "y": 400,
           "scale": 2,
           "startTime": 22,
-          "duration": 2.836
+          "duration": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "question-marks-svg",
+          "assetId": "question-marks-icon",
+          "x": 1150,
+          "y": 400,
+          "scale": 2,
+          "startTime": 23,
+          "duration": 1
         },
         {
           "type": "text",
@@ -435,9 +657,9 @@
           "type": "svgAnimation",
           "id": "broken-trust-svg",
           "assetId": "broken-trust-icon",
-          "x": 960,
+          "x": 800,
           "y": 500,
-          "scale": 3,
+          "scale": 1,
           "startTime": 24.836,
           "duration": 4.122
         },
@@ -474,9 +696,9 @@
           "type": "svgAnimation",
           "id": "rulebook-svg",
           "assetId": "rulebook-icon",
-          "x": 960,
-          "y": 500,
-          "scale": 2.5,
+          "x": 700,
+          "y": 400,
+          "scale": 15,
           "startTime": 28.958,
           "duration": 5.887
         },
@@ -526,11 +748,11 @@
           "type": "svgAnimation",
           "id": "people-talking-svg",
           "assetId": "people-talking-icon",
-          "x": 480,
+          "x": 300,
           "y": 500,
-          "scale": 2,
+          "scale": 1,
           "startTime": 36.5,
-          "duration": 5.904
+          "duration": 2
         },
         {
           "type": "text",
@@ -549,9 +771,9 @@
           "type": "svgAnimation",
           "id": "numbers-talking-svg",
           "assetId": "numbers-talking-icon",
-          "x": 1440,
-          "y": 500,
-          "scale": 2,
+          "x": 1100,
+          "y": 450,
+          "scale": 8,
           "startTime": 39,
           "duration": 3.404
         }
@@ -561,7 +783,7 @@
       "id": "scene-9",
       "name": "Scene 9: Stakeholders",
       "startTime": 42.404,
-      "duration": 5.655,
+      "duration": 6.25,
       "background": "#000000",
       "actions": [
         {
@@ -588,9 +810,9 @@
           "type": "svgAnimation",
           "id": "owner-stakeholder-svg",
           "assetId": "owner-stakeholder-icon",
-          "x": 400,
+          "x": 300,
           "y": 500,
-          "scale": 1.5,
+          "scale": 2.5,
           "startTime": 43.404,
           "duration": 4.655
         },
@@ -611,9 +833,9 @@
           "type": "svgAnimation",
           "id": "investor-svg",
           "assetId": "investor-icon",
-          "x": 850,
+          "x": 750,
           "y": 500,
-          "scale": 1.5,
+          "scale": 1,
           "startTime": 44.904,
           "duration": 3.155
         },
@@ -634,9 +856,9 @@
           "type": "svgAnimation",
           "id": "bank-svg",
           "assetId": "bank-icon",
-          "x": 1300,
+          "x": 1200,
           "y": 500,
-          "scale": 1.5,
+          "scale": 0.1,
           "startTime": 46.404,
           "duration": 1.655
         },
@@ -657,7 +879,7 @@
           "type": "svgAnimation",
           "id": "government-svg",
           "assetId": "government-icon",
-          "x": 1650,
+          "x": 1550,
           "y": 500,
           "scale": 1.5,
           "startTime": 47.404,
@@ -668,26 +890,26 @@
     {
       "id": "scene-10",
       "name": "Scene 10: Same Report",
-      "startTime": 48.059,
-      "duration": 3.937,
+      "startTime": 48.654,
+      "duration": 4.5,
       "background": "#000000",
       "actions": [
         {
           "type": "audio",
           "id": "scene-10-audio",
           "assetId": "scene-10-audio",
-          "startTime": 48.059,
+          "startTime": 48.654,
           "volume": 1.0
         },
         {
           "type": "svgAnimation",
           "id": "report-svg",
           "assetId": "report-icon",
-          "x": 960,
-          "y": 600,
-          "scale": 2.5,
-          "startTime": 48.059,
-          "duration": 3.937
+          "x": 700,
+          "y": 500,
+          "scale": 8,
+          "startTime": 50,
+          "duration": 2
         },
         {
           "type": "text",
@@ -698,8 +920,8 @@
           "fontSize": 108,
           "fontFamily": "Caveat",
           "color": "#7209B7",
-          "startTime": 48.5,
-          "duration": 2.5,
+          "startTime": 48.654,
+          "duration": 2,
           "animationType": "draw"
         }
       ]
