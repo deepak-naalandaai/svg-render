@@ -40,13 +40,18 @@ export interface StrokeAction {
 export interface ShapeAction {
   type: 'shape';
   id: string;
-  shape: 'circle' | 'rectangle' | 'ellipse' | 'polygon';
+  shape: 'circle' | 'rectangle' | 'ellipse' | 'polygon' | 'line' | 'arrow';
   x: number;
   y: number;
   width?: number;
   height?: number;
   radius?: number;
   points?: number[][];
+  // Properties for line and arrow
+  x2?: number;           // End x coordinate for line/arrow
+  y2?: number;           // End y coordinate for line/arrow
+  strokeWidth?: number;  // Line thickness (default: 2)
+  arrowHeadSize?: number; // Arrow head size (default: 15)
   color: string;
   fill: boolean;
   startTime: number;

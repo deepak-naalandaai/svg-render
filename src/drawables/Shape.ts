@@ -27,6 +27,12 @@ export class Shape {
       case 'polygon':
         this.drawPolygon();
         break;
+      case 'line':
+        this.drawLine();
+        break;
+      case 'arrow':
+        this.drawArrow();
+        break;
     }
   }
 
@@ -94,6 +100,64 @@ export class Shape {
         width: 2,
         color: this.config.color,
       });
+    }
+  }
+
+  private drawLine(): void {
+    const x1 = this.config.x;
+    const y1 = this.config.y;
+    const x2 = this.config.x2 ?? (x1 + 100);
+    const y2 = this.config.y2 ?? y1;
+    const strokeWidth = this.config.strokeWidth || 2;
+
+    this.graphics.moveTo(x1, y1);
+    this.graphics.lineTo(x2, y2);
+    this.graphics.stroke({
+      width: strokeWidth,
+      color: this.config.color,
+    });
+  }
+
+  private drawArrow(): void {
+    const x1 = this.config.x;
+    const y1 = this.config.y;
+    const x2 = this.config.x2 ?? (x1 + 100);
+    const y2 = this.config.y2 ?? y1;
+    const strokeWidth = this.config.strokeWidth || 2;
+    const headSize = this.config.arrowHeadSize || 15;
+
+    // Draw the line
+    this.graphics.moveTo(x1, y1);
+    this.graphics.lineTo(x2, y2);
+    this.graphics.stroke({
+      width: strokeWidth,
+      color: this.config.color,
+    });
+
+    // Calculate arrow head angle
+    const angle = Math.atan2(y2 - y1, x2 - x1);
+    const headAngle = Math.PI / 6; // 30 degrees
+
+    // Arrow head points
+    const headX1 = x2 - headSize * Math.cos(angle - headAngle);
+    const headY1 = y2 - headSize * Math.sin(angle - headAngle);
+    const headX2 = x2 - headSize * Math.cos(angle + headAngle);
+    const headY2 = y2 - headSize * Math.sin(angle + headAngle);
+
+    // Draw arrow head
+    this.graphics.moveTo(x2, y2);
+    this.graphics.lineTo(headX1, headY1);
+    this.graphics.moveTo(x2, y2);
+    this.graphics.lineTo(headX2, headY2);
+    this.graphics.stroke({
+      width: strokeWidth,
+      color: this.config.color,
+    });
+
+    // Optionally fill the arrow head as a triangle
+    if (this.config.fill) {
+      this.graphics.poly([x2, y2, headX1, headY1, headX2, headY2]);
+      this.graphics.fill(this.config.color);
     }
   }
 

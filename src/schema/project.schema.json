@@ -126,7 +126,7 @@
                   "properties": {
                     "type": { "const": "shape" },
                     "id": { "type": "string" },
-                    "shape": { "enum": ["circle", "rectangle", "ellipse", "polygon"] },
+                    "shape": { "enum": ["circle", "rectangle", "ellipse", "polygon", "line", "arrow"] },
                     "x": { "type": "number" },
                     "y": { "type": "number" },
                     "width": { "type": "number" },
@@ -141,6 +141,10 @@
                         "maxItems": 2
                       }
                     },
+                    "x2": { "type": "number" },
+                    "y2": { "type": "number" },
+                    "strokeWidth": { "type": "number", "minimum": 1 },
+                    "arrowHeadSize": { "type": "number", "minimum": 1 },
                     "color": { "type": "string" },
                     "fill": { "type": "boolean" },
                     "startTime": { "type": "number", "minimum": 0 },
