@@ -1,0 +1,543 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Layout Specification",
+  "description": "Semantic layout specification for whiteboard animations. Compiled to project JSON using the FlexLayout compiler.",
+  "type": "object",
+  "required": ["meta", "assets", "scenes"],
+  "properties": {
+    "meta": {
+      "$ref": "#/definitions/Meta"
+    },
+    "assets": {
+      "$ref": "#/definitions/Assets"
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/Scene"
+      }
+    }
+  },
+  "definitions": {
+    "Meta": {
+      "type": "object",
+      "required": ["title", "version", "resolution", "fps"],
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Project title"
+        },
+        "version": {
+          "type": "string",
+          "description": "Project format version"
+        },
+        "resolution": {
+          "type": "object",
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "number", "default": 1920 },
+            "height": { "type": "number", "default": 1080 }
+          }
+        },
+        "fps": {
+          "type": "number",
+          "default": 30,
+          "minimum": 1,
+          "maximum": 120
+        },
+        "backgroundColor": {
+          "type": "string",
+          "description": "Default background color (hex)",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+      }
+    },
+    "Assets": {
+      "type": "object",
+      "properties": {
+        "svgs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/SvgAsset"
+          }
+        },
+        "audio": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/AudioAsset"
+          }
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ImageAsset"
+          }
+        }
+      }
+    },
+    "SvgAsset": {
+      "type": "object",
+      "required": ["id", "url", "width", "height"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the asset"
+        },
+        "url": {
+          "type": "string",
+          "description": "Path to the SVG file"
+        },
+        "width": {
+          "type": "number",
+          "description": "Intrinsic width of the SVG (from viewBox)",
+          "minimum": 1
+        },
+        "height": {
+          "type": "number",
+          "description": "Intrinsic height of the SVG (from viewBox)",
+          "minimum": 1
+        }
+      }
+    },
+    "AudioAsset": {
+      "type": "object",
+      "required": ["id", "url"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the audio"
+        },
+        "url": {
+          "type": "string",
+          "description": "Path to the audio file"
+        }
+      }
+    },
+    "ImageAsset": {
+      "type": "object",
+      "required": ["id", "url"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the image"
+        },
+        "url": {
+          "type": "string",
+          "description": "Path to the image file"
+        },
+        "width": {
+          "type": "number",
+          "description": "Image width in pixels"
+        },
+        "height": {
+          "type": "number",
+          "description": "Image height in pixels"
+        }
+      }
+    },
+    "Scene": {
+      "type": "object",
+      "required": ["id", "name", "startTime", "duration", "elements"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique scene identifier"
+        },
+        "name": {
+          "type": "string",
+          "description": "Human-readable scene name"
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Scene start time in seconds (absolute)"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Scene duration in seconds"
+        },
+        "background": {
+          "type": "string",
+          "description": "Background color (hex)",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "audio": {
+          "$ref": "#/definitions/SceneAudio"
+        },
+        "elements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Element"
+          }
+        }
+      }
+    },
+    "SceneAudio": {
+      "type": "object",
+      "required": ["assetId"],
+      "properties": {
+        "assetId": {
+          "type": "string",
+          "description": "Reference to audio asset id"
+        },
+        "volume": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "default": 1.0
+        }
+      }
+    },
+    "Element": {
+      "oneOf": [
+        { "$ref": "#/definitions/SvgElement" },
+        { "$ref": "#/definitions/TextElement" },
+        { "$ref": "#/definitions/ShapeElement" },
+        { "$ref": "#/definitions/LineElement" },
+        { "$ref": "#/definitions/ImageElement" },
+        { "$ref": "#/definitions/GroupElement" }
+      ]
+    },
+    "Position": {
+      "type": "string",
+      "enum": ["center", "left", "right", "top", "bottom", "top-left", "top-right", "bottom-left", "bottom-right"],
+      "description": "Position within a region"
+    },
+    "Region": {
+      "type": "string",
+      "enum": [
+        "full",
+        "top-half", "bottom-half", "left-half", "right-half",
+        "left-third", "center-third", "right-third",
+        "top-third", "middle-third", "bottom-third",
+        "center", "main-content",
+        "top-banner", "bottom-banner"
+      ],
+      "description": "Named region of the canvas"
+    },
+    "SizeHint": {
+      "type": "string",
+      "enum": ["tiny", "small", "medium", "large", "xl", "fill", "auto"],
+      "description": "Size hint relative to region"
+    },
+    "SingleLayout": {
+      "type": "object",
+      "required": ["position"],
+      "properties": {
+        "position": {
+          "$ref": "#/definitions/Position"
+        },
+        "region": {
+          "$ref": "#/definitions/Region"
+        },
+        "size": {
+          "$ref": "#/definitions/SizeHint"
+        },
+        "offset": {
+          "type": "object",
+          "properties": {
+            "x": { "type": "number" },
+            "y": { "type": "number" }
+          },
+          "description": "Fine-tune adjustment in pixels"
+        }
+      }
+    },
+    "GroupLayout": {
+      "type": "object",
+      "required": ["direction"],
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": ["row", "column"],
+          "description": "Main axis direction"
+        },
+        "region": {
+          "$ref": "#/definitions/Region"
+        },
+        "justify": {
+          "type": "string",
+          "enum": ["start", "center", "end", "space-between", "space-around", "space-evenly"],
+          "default": "center",
+          "description": "Distribution along main axis"
+        },
+        "align": {
+          "type": "string",
+          "enum": ["start", "center", "end", "stretch"],
+          "default": "center",
+          "description": "Alignment on cross axis"
+        },
+        "sizing": {
+          "type": "string",
+          "enum": ["uniform", "intrinsic", "fill"],
+          "default": "uniform",
+          "description": "How items are sized"
+        },
+        "gap": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Fixed gap between items in pixels"
+        },
+        "padding": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Padding inside the region"
+        }
+      }
+    },
+    "ConnectionLayout": {
+      "type": "object",
+      "required": ["from", "to"],
+      "properties": {
+        "from": {
+          "type": "object",
+          "required": ["region", "anchor"],
+          "properties": {
+            "region": { "$ref": "#/definitions/Region" },
+            "anchor": { "$ref": "#/definitions/Position" }
+          }
+        },
+        "to": {
+          "type": "object",
+          "required": ["region", "anchor"],
+          "properties": {
+            "region": { "$ref": "#/definitions/Region" },
+            "anchor": { "$ref": "#/definitions/Position" }
+          }
+        }
+      }
+    },
+    "SvgElement": {
+      "type": "object",
+      "required": ["type", "assetId", "layout", "startTime", "duration"],
+      "properties": {
+        "type": { "const": "svg" },
+        "assetId": {
+          "type": "string",
+          "description": "Reference to SVG asset id"
+        },
+        "layout": {
+          "$ref": "#/definitions/SingleLayout"
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Start time relative to scene start"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Animation duration in seconds"
+        }
+      }
+    },
+    "TextElement": {
+      "type": "object",
+      "required": ["type", "text", "color", "layout", "startTime", "duration"],
+      "properties": {
+        "type": { "const": "text" },
+        "text": {
+          "type": "string",
+          "description": "Text content"
+        },
+        "color": {
+          "type": "string",
+          "description": "Text color (hex)",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "fontSize": {
+          "type": "number",
+          "minimum": 1,
+          "default": 72
+        },
+        "fontFamily": {
+          "type": "string",
+          "default": "Caveat"
+        },
+        "layout": {
+          "$ref": "#/definitions/SingleLayout"
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        },
+        "animationType": {
+          "type": "string",
+          "enum": ["fade", "typewriter", "draw", "none"],
+          "default": "draw"
+        }
+      }
+    },
+    "ShapeElement": {
+      "type": "object",
+      "required": ["type", "shape", "layout", "color", "startTime", "duration"],
+      "properties": {
+        "type": { "const": "shape" },
+        "shape": {
+          "type": "string",
+          "enum": ["circle", "rectangle", "ellipse", "polygon"]
+        },
+        "layout": {
+          "$ref": "#/definitions/SingleLayout"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "fill": {
+          "type": "boolean",
+          "default": true
+        },
+        "points": {
+          "type": "array",
+          "description": "For polygon - relative point offsets from center",
+          "items": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "LineElement": {
+      "type": "object",
+      "required": ["type", "shape", "layout", "color", "startTime", "duration"],
+      "properties": {
+        "type": { "const": "shape" },
+        "shape": {
+          "type": "string",
+          "enum": ["line", "arrow"]
+        },
+        "layout": {
+          "$ref": "#/definitions/ConnectionLayout"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "strokeWidth": {
+          "type": "number",
+          "minimum": 1,
+          "default": 3
+        },
+        "arrowHeadSize": {
+          "type": "number",
+          "minimum": 1,
+          "default": 15,
+          "description": "Only for arrow shape"
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "ImageElement": {
+      "type": "object",
+      "required": ["type", "assetId", "layout", "startTime", "duration"],
+      "properties": {
+        "type": { "const": "image" },
+        "assetId": {
+          "type": "string",
+          "description": "Reference to image asset id"
+        },
+        "layout": {
+          "$ref": "#/definitions/SingleLayout"
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        },
+        "animationType": {
+          "type": "string",
+          "enum": ["fade", "scale", "none"],
+          "default": "fade"
+        }
+      }
+    },
+    "GroupElement": {
+      "type": "object",
+      "required": ["type", "layout", "items"],
+      "properties": {
+        "type": { "const": "group" },
+        "layout": {
+          "$ref": "#/definitions/GroupLayout"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/GroupItem"
+          },
+          "minItems": 1,
+          "description": "Items to distribute in the group"
+        }
+      }
+    },
+    "GroupItem": {
+      "type": "object",
+      "required": ["type", "startTime", "duration"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["svg", "text", "image"]
+        },
+        "assetId": {
+          "type": "string",
+          "description": "For svg/image: reference to asset id"
+        },
+        "text": {
+          "type": "string",
+          "description": "For text: the text content"
+        },
+        "color": {
+          "type": "string",
+          "description": "For text: text color",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "fontSize": {
+          "type": "number",
+          "minimum": 1
+        },
+        "fontFamily": {
+          "type": "string"
+        },
+        "startTime": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Start time relative to scene start"
+        },
+        "duration": {
+          "type": "number",
+          "minimum": 0
+        },
+        "animationType": {
+          "type": "string",
+          "enum": ["fade", "typewriter", "draw", "scale", "none"]
+        }
+      }
+    }
+  }
+}
+
