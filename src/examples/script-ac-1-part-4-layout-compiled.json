@@ -1,0 +1,612 @@
+{
+  "meta": {
+    "title": "Part 4: Valuation - Going Concern, Cost & Realisation",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 78,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      {
+        "id": "machine",
+        "type": "svg",
+        "url": "./assets/images/industrial-machine.svg"
+      }
+    ],
+    "audio": [
+      {
+        "id": "part-4-scene-1-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-1.wav"
+      },
+      {
+        "id": "part-4-scene-2-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-2.wav"
+      },
+      {
+        "id": "part-4-scene-3-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-3.wav"
+      },
+      {
+        "id": "part-4-scene-4-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-4.wav"
+      },
+      {
+        "id": "part-4-scene-5-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-5.wav"
+      },
+      {
+        "id": "part-4-scene-6-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-6.wav"
+      },
+      {
+        "id": "part-4-scene-7-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-7.wav"
+      },
+      {
+        "id": "part-4-scene-8-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-8.wav"
+      },
+      {
+        "id": "part-4-scene-9-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-4/scene-9.wav"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "part4-scene-1",
+      "name": "Scene 1: Going Concern Concept Title",
+      "startTime": 0,
+      "duration": 6,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-1-audio",
+          "assetId": "part-4-scene-1-audio",
+          "startTime": 0,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-0",
+          "text": "Going Concern",
+          "x": 603,
+          "y": 440,
+          "fontSize": 100,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 0.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-1",
+          "text": "Concept",
+          "x": 768,
+          "y": 540,
+          "fontSize": 100,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 1,
+          "duration": 4.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-2",
+      "name": "Scene 2: Going Concern Definition",
+      "startTime": 6,
+      "duration": 9,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-2-audio",
+          "assetId": "part-4-scene-2-audio",
+          "startTime": 6,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-2",
+          "text": "The enterprise has neither the intention",
+          "x": 388,
+          "y": 429,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 6.5,
+          "duration": 8,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-3",
+          "text": "nor the need to liquidate or curtail",
+          "x": 445,
+          "y": 509,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 8,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-4",
+          "text": "materially the scale of its operations",
+          "x": 417,
+          "y": 589,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 10,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-5",
+          "text": "— Page 1.40",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 12,
+          "duration": 2.5,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-3",
+      "name": "Scene 3: Machinery Balance Sheet",
+      "startTime": 15,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-3-audio",
+          "assetId": "part-4-scene-3-audio",
+          "startTime": 15,
+          "volume": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "machine-6",
+          "assetId": "machine",
+          "x": 160,
+          "y": 380,
+          "scale": 6.4,
+          "startTime": 15.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "id": "text-7",
+          "text": "Machinery",
+          "x": 181,
+          "y": 993,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 16,
+          "duration": 8.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-8",
+          "text": "₹5,70,000",
+          "x": 1262,
+          "y": 497,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 17.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-9",
+          "text": "— Page 1.41",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 20,
+          "duration": 4.5,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-4",
+      "name": "Scene 4: Going Concern Logic",
+      "startTime": 25,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-4-audio",
+          "assetId": "part-4-scene-4-audio",
+          "startTime": 25,
+          "volume": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "machine-10",
+          "assetId": "machine",
+          "x": 160,
+          "y": 380,
+          "scale": 6.4,
+          "startTime": 25,
+          "duration": 9.5
+        },
+        {
+          "type": "text",
+          "id": "text-11",
+          "text": "FOR SALE",
+          "x": 214,
+          "y": 150,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 26,
+          "duration": 4,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-12",
+          "text": "Going Concern!",
+          "x": 1194,
+          "y": 462,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 28,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-13",
+          "text": "Assets kept for generating benefit",
+          "x": 991,
+          "y": 551,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 30,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-14",
+          "text": "NOT for immediate sale",
+          "x": 1150,
+          "y": 611,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 31.5,
+          "duration": 3,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-5",
+      "name": "Scene 5: Cost Concept Title",
+      "startTime": 35,
+      "duration": 5,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-5-audio",
+          "assetId": "part-4-scene-5-audio",
+          "startTime": 35,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-15",
+          "text": "Cost Concept",
+          "x": 564,
+          "y": 468,
+          "fontSize": 120,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 35.5,
+          "duration": 4,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-6",
+      "name": "Scene 6: Cost Concept Definition",
+      "startTime": 40,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-6-audio",
+          "assetId": "part-4-scene-6-audio",
+          "startTime": 40,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-16",
+          "text": "Value of an asset is determined on",
+          "x": 436,
+          "y": 426,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 40.5,
+          "duration": 9,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-17",
+          "text": "the basis of Historical Cost",
+          "x": 467,
+          "y": 502,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 42,
+          "duration": 7.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-18",
+          "text": "(i.e., Acquisition Cost)",
+          "x": 643,
+          "y": 591,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 44,
+          "duration": 5.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-19",
+          "text": "— Page 1.41",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 46,
+          "duration": 3.5,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-7",
+      "name": "Scene 7: Realisation Concept Title",
+      "startTime": 50,
+      "duration": 6,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-7-audio",
+          "assetId": "part-4-scene-7-audio",
+          "startTime": 50,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-20",
+          "text": "Realisation Concept",
+          "x": 438,
+          "y": 480,
+          "fontSize": 100,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 50.5,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-8",
+      "name": "Scene 8: Land Example",
+      "startTime": 56,
+      "duration": 12,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-8-audio",
+          "assetId": "part-4-scene-8-audio",
+          "startTime": 56,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-21",
+          "text": "Land Example:",
+          "x": 760,
+          "y": 74,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 56,
+          "duration": 11.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-22",
+          "text": "Purchased at: ₹2,000",
+          "x": 172,
+          "y": 466,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 57,
+          "duration": 10.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-23",
+          "text": "Current Value: ₹1,02,000",
+          "x": 110,
+          "y": 546,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 59,
+          "duration": 8.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-24",
+          "text": "Balance Sheet:",
+          "x": 1255,
+          "y": 471,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 61,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-25",
+          "text": "Asset: Land ₹2,000",
+          "x": 1123,
+          "y": 542,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 62.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-26",
+          "text": "— Page 1.43",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 65,
+          "duration": 2.5,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part4-scene-9",
+      "name": "Scene 9: Unrealised Gain Critique",
+      "startTime": 68,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-4-scene-9-audio",
+          "assetId": "part-4-scene-9-audio",
+          "startTime": 68,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-27",
+          "text": "Unrealised Gain ₹1,00,000",
+          "x": 465,
+          "y": 437,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 68.5,
+          "duration": 9,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-28",
+          "text": "❌ NOT ACCEPTED",
+          "x": 714,
+          "y": 542,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 70.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-29",
+          "text": "Profit not yet realised!",
+          "x": 643,
+          "y": 631,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 73,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-30",
+          "text": "— Page 1.43",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 75,
+          "duration": 2.5,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}

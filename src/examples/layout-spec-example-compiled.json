@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "Stakeholders Demo - Layout Spec",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 24,
+    "backgroundColor": "#000000"
+  },
+  "assets": {
+    "svgs": [
+      {
+        "id": "owner-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-owner.svg"
+      },
+      {
+        "id": "investor-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-investor.svg"
+      },
+      {
+        "id": "bank-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/placeholder-bank.svg"
+      },
+      {
+        "id": "govt-icon",
+        "type": "svg",
+        "url": "./assets/images/part-0/admin-law.svg"
+      }
+    ],
+    "audio": [
+      {
+        "id": "scene-1-audio",
+        "type": "audio",
+        "url": "./assets/audio/part-0/scene-9.wav"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene 1: Stakeholders Row",
+      "startTime": 0,
+      "duration": 6,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "scene-1-audio",
+          "assetId": "scene-1-audio",
+          "startTime": 0,
+          "volume": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-0",
+          "assetId": "owner-icon",
+          "x": 164,
+          "y": 348,
+          "scale": 3.845,
+          "startTime": 0,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "investor-icon-1",
+          "assetId": "investor-icon",
+          "x": 567,
+          "y": 348,
+          "scale": 3.845,
+          "startTime": 0.5,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "bank-icon-2",
+          "assetId": "bank-icon",
+          "x": 969,
+          "y": 348,
+          "scale": 3.845,
+          "startTime": 1,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "govt-icon-3",
+          "assetId": "govt-icon",
+          "x": 1372,
+          "y": 348,
+          "scale": 3.845,
+          "startTime": 1.5,
+          "duration": 5
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "name": "Scene 2: Title Card",
+      "startTime": 6,
+      "duration": 4,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "text",
+          "id": "text-4",
+          "text": "Entity Concept",
+          "x": 590,
+          "y": 482,
+          "fontSize": 96,
+          "fontFamily": "Caveat",
+          "color": "#FF6B6B",
+          "startTime": 6,
+          "duration": 3,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "name": "Scene 3: Left-Right Comparison",
+      "startTime": 10,
+      "duration": 8,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-5",
+          "assetId": "owner-icon",
+          "x": 160,
+          "y": 380,
+          "scale": 3.2,
+          "startTime": 10,
+          "duration": 7
+        },
+        {
+          "type": "text",
+          "id": "text-6",
+          "text": "Owner",
+          "x": 221,
+          "y": 944,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#4ECDC4",
+          "startTime": 10.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "shape",
+          "id": "arrow-7",
+          "shape": "arrow",
+          "x": 640,
+          "y": 540,
+          "x2": 1280,
+          "y2": 540,
+          "color": "#FFFFFF",
+          "fill": true,
+          "strokeWidth": 4,
+          "arrowHeadSize": 15,
+          "startTime": 11,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "bank-icon-8",
+          "assetId": "bank-icon",
+          "x": 1440,
+          "y": 380,
+          "scale": 3.2,
+          "startTime": 11.5,
+          "duration": 5.5
+        },
+        {
+          "type": "text",
+          "id": "text-9",
+          "text": "Business",
+          "x": 1442,
+          "y": 944,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#FFD166",
+          "startTime": 12,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "name": "Scene 4: Vertical Column",
+      "startTime": 18,
+      "duration": 6,
+      "background": "#000000",
+      "actions": [
+        {
+          "type": "text",
+          "id": "text-10",
+          "text": "5 Accountants",
+          "x": 703,
+          "y": 65,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#FFD166",
+          "startTime": 18,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-11",
+          "assetId": "owner-icon",
+          "x": 1354,
+          "y": 70,
+          "scale": 1.72,
+          "startTime": 18.5,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-12",
+          "assetId": "owner-icon",
+          "x": 1354,
+          "y": 262,
+          "scale": 1.72,
+          "startTime": 18.8,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-13",
+          "assetId": "owner-icon",
+          "x": 1354,
+          "y": 454,
+          "scale": 1.72,
+          "startTime": 19.1,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-14",
+          "assetId": "owner-icon",
+          "x": 1354,
+          "y": 646,
+          "scale": 1.72,
+          "startTime": 19.4,
+          "duration": 5
+        },
+        {
+          "type": "svgAnimation",
+          "id": "owner-icon-15",
+          "assetId": "owner-icon",
+          "x": 1354,
+          "y": 838,
+          "scale": 1.72,
+          "startTime": 19.7,
+          "duration": 5
+        }
+      ]
+    }
+  ]
+}

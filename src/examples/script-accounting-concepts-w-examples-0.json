@@ -1,0 +1,56 @@
+{
+  "part": "Part 1: Introduction & GAAP (The Need for Rules)",
+  "scenes": [
+    {
+      "start_time": "00:00",
+      "end_time": "00:08",
+      "voiceover": "Imagine karo tumhara ek business hai aur tumne apne records paanch alag-alag accountants ko diye profit calculate karne ke liye.",
+      "drawing": "Draw a shop labeled 'My Business' with an arrow pointing to 5 stick figures labeled 'Accountants'.",
+      "lecture_drawing": "Draw a central box 'Business Records' with 5 arrows branching out to 'Accountant 1', 'Accountant 2', etc.",
+      "highlight": null,
+      "explanation_goal": "Set up the '5 Accountants' scenario"
+    },
+    {
+      "start_time": "00:08",
+      "end_time": "00:16",
+      "voiceover": "Kuch din baad wo wapas aate hain, lekin sabka profit amount alag hai aur unme bohot 'wide variations' hain.",
+      "drawing": "Above the 5 accountants, draw speech bubbles with wildly different numbers (e.g., 10k, 50k, 2k, -5k, 100k).",
+      "lecture_drawing": "Next to each Accountant, write: Acc 1 = Profit A, Acc 2 = Profit B. Write 'Profit A ≠ Profit B'.",
+      "highlight": null,
+      "explanation_goal": "Illustrate the chaos/confusion"
+    },
+    {
+      "start_time": "00:16",
+      "end_time": "00:24",
+      "voiceover": "Aisi situation mein tumhara accounting profession par se bharosa uth jayega. Is confusion ko avoid karne ke liye humein ek set of rules chahiye.",
+      "drawing": null,
+      "lecture_drawing": null,
+      "highlight": {
+        "page": "1.32",
+        "text": "To avoid this, a generally accepted set of rules have been developed."
+      },
+      "explanation_goal": "Introduce the need for rules via text"
+    },
+    {
+      "start_time": "00:24",
+      "end_time": "00:32",
+      "voiceover": "In rules ko hum kehte hain 'Generally Accepted Accounting Principles' yaani GAAPs. Ye system ki backbone hain.",
+      "drawing": "Draw a big umbrella labeled 'GAAP' shielding the accountants from 'Rain' labeled 'Confusion'.",
+      "lecture_drawing": "Draw a box labeled 'GAAP' at the top, with an arrow pointing down to 'Accounting Information System' labeling it 'Backbone'.",
+      "highlight": null,
+      "explanation_goal": "Visualise the solution (GAAP)"
+    },
+    {
+      "start_time": "00:32",
+      "end_time": "00:40",
+      "voiceover": "Textbook ke hisaab se, bina GAAPs ke poora accounting system khada bhi nahi reh sakta.",
+      "drawing": null,
+      "lecture_drawing": null,
+      "highlight": {
+        "page": "1.33",
+        "text": "GAAPs are the backbone of the accounting information system, without which the whole system cannot even stand erectly."
+      },
+      "explanation_goal": "Reinforce the definition with text"
+    }
+  ]
+}

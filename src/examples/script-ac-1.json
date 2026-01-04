@@ -1,0 +1,731 @@
+{
+  "topic": "Unit 2: Accounting Concepts, Principles and Conventions",
+  "parts": [
+      {
+          "part": "Part 1: Introduction & GAAP (The Need for Rules)",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 6.862,
+                  "voiceover": "Imagine karo tumhara ek business hai aur tumne apne records paanch alag-alag accountants ko diye profit calculate karne ke liye.",
+                  "drawing": "Draw a shop labeled 'My Business' with an arrow pointing to 5 stick figures labeled 'Accountants'.",
+                  "lecture_drawing": "Draw a central box 'Business Records' with 5 arrows branching out to 'Accountant 1', 'Accountant 2', etc.",
+                  "highlight": null,
+                  "explanation_goal": "Set up the '5 Accountants' scenario"
+              },
+              {
+                  "start_time": 6.862,
+                  "end_time": 12.842,
+                  "voiceover": "Kuch din baad wo wapas aate hain, lekin sabka profit amount alag hai aur unme bohot 'wide variations' hain.",
+                  "drawing": "Above the 5 accountants, draw speech bubbles with wildly different numbers (e.g., 10k, 50k, 2k, -5k, 100k).",
+                  "lecture_drawing": "Next to each Accountant, write: Acc 1 = Profit A, Acc 2 = Profit B. Write 'Profit A ≠ Profit B'.",
+                  "highlight": null,
+                  "explanation_goal": "Illustrate the chaos/confusion"
+              },
+              {
+                  "start_time": 12.842,
+                  "end_time": 20.587,
+                  "voiceover": "Aisi situation mein tumhara accounting profession par se bharosa uth jayega. Is confusion ko avoid karne ke liye humein ek set of rules chahiye.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.32",
+                      "text": "To avoid this, a generally accepted set of rules have been developed."
+                  },
+                  "explanation_goal": "Introduce the need for rules via text"
+              },
+              {
+                  "start_time": 20.587,
+                  "end_time": 27.31,
+                  "voiceover": "In rules ko hum kehte hain 'Generally Accepted Accounting Principles' yaani GAAPs. Ye system ki backbone hain.",
+                  "drawing": "Draw a big umbrella labeled 'GAAP' shielding the accountants from 'Rain' labeled 'Confusion'.",
+                  "lecture_drawing": "Draw a box labeled 'GAAP' at the top, with an arrow pointing down to 'Accounting Information System' labeling it 'Backbone'.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise the solution (GAAP)"
+              },
+              {
+                  "start_time": 27.31,
+                  "end_time": 32.175,
+                  "voiceover": "Textbook ke hisaab se, bina GAAPs ke poora accounting system khada bhi nahi reh sakta.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.33",
+                      "text": "GAAPs are the backbone of the accounting information system, without which the whole system cannot even stand erectly."
+                  },
+                  "explanation_goal": "Reinforce the definition with text"
+              }
+          ]
+      },
+      {
+          "part": "Part 2: The Basics - Entity & Money Measurement",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 3.611,
+                  "voiceover": "Sabse pehla aur fundamental rule hai 'Entity Concept'.",
+                  "drawing": "Write 'Entity Concept' in big bold letters in the Center of the screen.",
+                  "lecture_drawing": "Write 'Entity Concept' in a formal box in the Center of the screen.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Entity Concept"
+              },
+              {
+                  "start_time": 3.611,
+                  "end_time": 9.498,
+                  "voiceover": "Is concept ka main point ye hai ki Business ek alag pehchaan hai, aur uska Owner ek alag insaan hai.",
+                  "drawing": "Move 'Entity Concept' title to Top. Draw a stick figure (Owner) and a Building (Business). Draw a brick wall between them.",
+                  "lecture_drawing": "Move title to Top. Draw two separate circles: Circle A 'Business Entity', Circle B 'Owner'. Draw a line separating them.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise the separation"
+              },
+              {
+                  "start_time": 9.498,
+                  "end_time": 14.735,
+                  "voiceover": "Author kehta hai ki accountants ko business ko owner se distinct, yaani alag treat karna chahiye.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.34",
+                      "text": "Entity concept states that business enterprise is a separate identity apart from its owner. Accountants should treat a business as distinct from its owner."
+                  },
+                  "explanation_goal": "Reinforce with text definition"
+              },
+              {
+                  "start_time": 14.735,
+                  "end_time": 22.665,
+                  "voiceover": "Example 1 dekho: Mr. X ne 7 Lakh business mein lagaye. Phir unhone 5,000 business ke cash se apne bete ki fees bhari.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.35",
+                      "text": "Example 1: Mr. X started business investing ` 7,00,000... Now if Mr. X spends ` 5,000 to meet his family expenses"
+                  },
+                  "explanation_goal": "Read Example 1 from Book"
+              },
+              {
+                  "start_time": 22.665,
+                  "end_time": 29.666999999999998,
+                  "voiceover": "Kyunki ye personal kharcha hai, hum isse 'Expense' nahi bolenge. Hum isse Capital mein se 'Drawings' bolkar minus karenge.",
+                  "drawing": "Show the Table from Page 1.35. Animate a red line crossing out 'Business Expense' and circling 'Less: Drawings (5,000)'.",
+                  "lecture_drawing": "Show Table from Page 1.35. Focus on the 'Liability' side: Capital 7,00,000 - Drawings 5,000 = 6,95,000.",
+                  "highlight": {
+                      "page": "1.35",
+                      "text": "Less : Drawings (5,000)   6,95,000"
+                  },
+                  "explanation_goal": "Explain Table in Example 1"
+              },
+              {
+                  "start_time": 29.666999999999998,
+                  "end_time": 32.628,
+                  "voiceover": "Agla important concept hai 'Money Measurement Concept'.",
+                  "drawing": "Write 'Money Measurement Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Money Measurement Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Money Measurement"
+              },
+              {
+                  "start_time": 32.628,
+                  "end_time": 38.747,
+                  "voiceover": "Iska rule simple hai: Hum books mein sirf wahi transactions likhte hain jinhe hum money yaani paise mein naap sakte hain.",
+                  "drawing": "Move Title to Top. Draw a weighing scale. On one side put 'Money symbol', on other side put 'Transaction'.",
+                  "lecture_drawing": "Move Title to Top. Flowchart: Is it measurable in Money? -> Yes -> Record. -> No -> Do Not Record.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise the rule"
+              },
+              {
+                  "start_time": 38.747,
+                  "end_time": 47.188,
+                  "voiceover": "Page 1.36 par dekho: Businessman ke paas 50 Lakhs ke goods India mein hain aur 1 Lakh Euro ke goods USA mein.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.36",
+                      "text": "Suppose a businessman sells goods worth ` 50 lakhs at home and he also sells goods worth of 1 lakh Euro in the United States."
+                  },
+                  "explanation_goal": "Introduce Foreign Currency Example"
+              },
+              {
+                  "start_time": 47.188,
+                  "end_time": 54.468,
+                  "voiceover": "Hum 50 Lakhs aur 1 Lakh Euro ko add nahi kar sakte. Humein pehle Euro ko Rupee mein convert karna padega, tabhi total sales 121 Lakhs aayegi.",
+                  "drawing": "Draw a calculation on board: 50L + 1L Euro = ?. Then cross it out. Write: 50L + (1L x 71) = 121L.",
+                  "lecture_drawing": "Show the calculation from Page 1.36: Total Sales = 50 lakhs + 71 lakhs = 121 lakhs.",
+                  "highlight": {
+                      "page": "1.36",
+                      "text": "Total Sales = ` 50 lakhs plus 71 lakhs = ` 121 lakhs."
+                  },
+                  "explanation_goal": "Explain the Arithmetic Treatment"
+              }
+          ]
+      },
+      {
+          "part": "Part 3: Timing - Periodicity, Accrual & Matching",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 3.565,
+                  "voiceover": "Ab samjhte hain time se juda concept: 'Periodicity Concept'.",
+                  "drawing": "Write 'Periodicity Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Periodicity Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Periodicity"
+              },
+              {
+                  "start_time": 3.565,
+                  "end_time": 11.124,
+                  "voiceover": "Waise toh business ki life infinite maani jaati hai, par performance check karne ke liye humein is life ko chote hisson mein baantna padta hai.",
+                  "drawing": "Move Title to Top. Draw a long infinite road representing Business Life. Use scissors to cut it into segments.",
+                  "lecture_drawing": "Move Title to Top. Draw a timeline axis labeled 'Life of Entity'. Mark intervals 'Year 1', 'Year 2', 'Year 3'.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise splitting time"
+              },
+              {
+                  "start_time": 11.124,
+                  "end_time": 18.033,
+                  "voiceover": "Isliye accounts humesha ek fixed period ke baad banaye jaate hain, usually har saal, na ki business band hone par.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.37",
+                      "text": "accounts should be prepared after every period & not at the end of the life of the entity."
+                  },
+                  "explanation_goal": "Reinforce with text definition"
+              },
+              {
+                  "start_time": 18.033,
+                  "end_time": 22.155,
+                  "voiceover": "Is unit ka sabse important concept ab aata hai: 'Accrual Concept'.",
+                  "drawing": "Write 'Accrual Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Accrual Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Accrual"
+              },
+              {
+                  "start_time": 22.155,
+                  "end_time": 27.206000000000003,
+                  "voiceover": "Accrual ka matlab hai transaction ko tab record karna jab wo 'due' ho jaye, chahe cash aaya ho ya nahi.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.37",
+                      "text": "recognised on mercantile basis i.e., when they occur (and not as cash or a cash equivalent is received or paid)"
+                  },
+                  "explanation_goal": "Define Accrual via text"
+              },
+              {
+                  "start_time": 27.206000000000003,
+                  "end_time": 34.486000000000004,
+                  "voiceover": "Page 1.38 par Example dekhiye: Mr. JD ne 50,000 ke kapde khareede aur 60,000 ke beche. Cash sirf 50,000 mila.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.38",
+                      "text": "Example: Mr. J D buys clothing of ` 50,000 paying cash ` 20,000 and sells at ` 60,000 of which customers paid only ` 50,000."
+                  },
+                  "explanation_goal": "Set up Mr. JD Example"
+              },
+              {
+                  "start_time": 34.486000000000004,
+                  "end_time": 42.231,
+                  "voiceover": "Accrual ke hisaab se Revenue poora 60,000 maana jayega, na ki 50,000 jo cash mila. Aur Profit 10,000 hoga (60k Sales - 50k Cost).",
+                  "drawing": "Write on board: Revenue = 60,000. Expense = 50,000. Profit = 10,000. (Ignore Cash received).",
+                  "lecture_drawing": "Show Calculation from Page 1.38: Revenue 60,000 - Expense 50,000 = Profit 10,000.",
+                  "highlight": {
+                      "page": "1.38",
+                      "text": "His revenue is ` 60,000, not ` 50,000 cash received... So the accrual concept based profit is ` 10,000"
+                  },
+                  "explanation_goal": "Explain Accrual Calculation"
+              },
+              {
+                  "start_time": 42.231,
+                  "end_time": 44.867000000000004,
+                  "voiceover": "Accrual ke saath chalta hai 'Matching Concept'.",
+                  "drawing": "Write 'Matching Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Matching Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Matching"
+              },
+              {
+                  "start_time": 44.867000000000004,
+                  "end_time": 51.172000000000004,
+                  "voiceover": "Is concept ko samjhne ke liye hum Page 1.39 par Mr. PK ka example aur Page 1.40 ki Table dekhenge.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.39",
+                      "text": "Mr. P K started cloth business. He purchased 10,000 pcs... and sold 8,000 pcs."
+                  },
+                  "explanation_goal": "Set up Mr. PK Example"
+              },
+              {
+                  "start_time": 51.172000000000004,
+                  "end_time": 59.381,
+                  "voiceover": "Unhone 10,000 shirts khareedi, par sirf 8,000 bechi. Matching concept kehta hai ki expense sirf 8,000 shirts ka lo jo bik gayi hain.",
+                  "drawing": "Draw a stack of 10,000 shirts. Separate 2,000 shirts and put them in a box labeled 'Asset (Inventory)'. Move 8,000 shirts to 'Expense' bucket.",
+                  "lecture_drawing": "Show Table on Page 1.40. Highlight: Revenue (12,00,000) matched with Expenses (Merchandise 8,00,000).",
+                  "highlight": {
+                      "page": "1.40",
+                      "text": "From the revenue of an accounting period such expenses are deducted which are expended to generate the revenue"
+                  },
+                  "explanation_goal": "Explain Matching Logic"
+              },
+              {
+                  "start_time": 59.381,
+                  "end_time": 68.705,
+                  "voiceover": "Saath hi, Rent poore 12 mahine ka 36,000 expense maana jayega, bhale hi cash mein sirf 33,000 pay kiya ho. Table mein dekhiye 'Expenses Payables' 3,000 hai.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.40",
+                      "text": "Shop Rent 36,000... Expenses Payables 3,000"
+                  },
+                  "explanation_goal": "Explain Accrual in Table"
+              }
+          ]
+      },
+      {
+          "part": "Part 4: Valuation - Going Concern, Cost & Realisation",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 4.401,
+                  "voiceover": "Valuation ka sabse pehla assumption hai 'Going Concern Concept'.",
+                  "drawing": "Write 'Going Concern Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Going Concern Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Going Concern"
+              },
+              {
+                  "start_time": 4.401,
+                  "end_time": 9.359,
+                  "voiceover": "Hum ye maan ke chalte hain ki business lambe samay tak chalega aur band karne ki koi intention nahi hai.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.40",
+                      "text": "assumed that the enterprise has neither the intention nor the need to liquidate or curtail materially the scale of its operations"
+                  },
+                  "explanation_goal": "Define Going Concern via text"
+              },
+              {
+                  "start_time": 9.359,
+                  "end_time": 21.794,
+                  "voiceover": "Page 1.41 par ye Table dekhiye. Mr. X ne machine li aur total kharcha 5,70,000 hua. Hum ise Balance Sheet mein asset dikhayenge.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.41",
+                      "text": "Machinery 5,70,000"
+                  },
+                  "explanation_goal": "Show Balance Sheet Table"
+              },
+              {
+                  "start_time": 21.794,
+                  "end_time": 29.771,
+                  "voiceover": "Agar business band hone wala hota, toh hum ise shayad kam daam par dikhate. Par Going Concern hai, isliye hum market value ignore karte hain.",
+                  "drawing": "Draw a 'For Sale' sticker on the machine with a low price. Cross it out because of 'Going Concern'.",
+                  "lecture_drawing": "Point to the Table on 1.41. Highlight that 5,70,000 is Cost, not 'Resale Value'.",
+                  "highlight": {
+                      "page": "1.41",
+                      "text": "concept indicates that assets are kept for generating benefit in future, not for immediate sale"
+                  },
+                  "explanation_goal": "Explain Going Concern Logic"
+              },
+              {
+                  "start_time": 29.771,
+                  "end_time": 33.708,
+                  "voiceover": "Isi se nikalta hai agla rule: 'Cost Concept'.",
+                  "drawing": "Write 'Cost Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Cost Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Cost Concept"
+              },
+              {
+                  "start_time": 33.708,
+                  "end_time": 40.105999999999995,
+                  "voiceover": "Rule kehta hai ki asset ki value wo hai jo aapne pay ki thi (Historical Cost), na ki jo aaj market mein chal rahi hai.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.41",
+                      "text": "value of an asset is to be determined on the basis of historical cost, in other words, acquisition cost."
+                  },
+                  "explanation_goal": "Define Cost Concept via text"
+              },
+              {
+                  "start_time": 40.105999999999995,
+                  "end_time": 43.90299999999999,
+                  "voiceover": "Profit book karne ke liye hum wait karte hain 'Realisation Concept' ka.",
+                  "drawing": "Write 'Realisation Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Realisation Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Realisation"
+              },
+              {
+                  "start_time": 43.90299999999999,
+                  "end_time": 56.24499999999999,
+                  "voiceover": "Page 1.43 par Land ka example dekho. Land 2,000 ki li thi, aaj value 1,02,000 hai. Par Balance sheet mein hum 2,000 hi dikhayenge.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.43",
+                      "text": "Asset: Land 2,000"
+                  },
+                  "explanation_goal": "Show Historical Cost Table"
+              },
+              {
+                  "start_time": 56.24499999999999,
+                  "end_time": 61.48199999999999,
+                  "voiceover": "Dusri table mein agar hum 'Unrealised Gain' dikhate hain, toh wo galat hai kyunki profit abhi haath mein nahi aaya (realize nahi hua).",
+                  "drawing": "Show the second table on 1.43. Draw a big Red Cross over 'Unrealised Gain 1,00,000'.",
+                  "lecture_drawing": "Show second Table on 1.43. Point out that 'Unrealised Gain' is generally not accepted.",
+                  "highlight": {
+                      "page": "1.43",
+                      "text": "Unrealised Gain 1,00,000"
+                  },
+                  "explanation_goal": "Critique Unrealised Gain"
+              }
+          ]
+      },
+      {
+          "part": "Part 5: Balance & Caution - Dual Aspect & Conservatism",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 3.519,
+                  "voiceover": "Accounting equation ka base hai 'Dual Aspect Concept'.",
+                  "drawing": "Write 'Dual Aspect Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Dual Aspect Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Dual Aspect"
+              },
+              {
+                  "start_time": 3.519,
+                  "end_time": 8.059000000000001,
+                  "voiceover": "Har transaction ke do pehlu hote hain. Kuch aata hai, toh kuch jaata hai. Isi se banti hai Balance Sheet.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.43",
+                      "text": "Every transaction or event has two aspects: (1) It increases one Asset and decreases other Asset..."
+                  },
+                  "explanation_goal": "Define Dual Aspect via text"
+              },
+              {
+                  "start_time": 8.059000000000001,
+                  "end_time": 16.268,
+                  "voiceover": "Page 1.44 par Transaction (a) dekho: Machine khareedi 50,000 cash mein. Table (1 & 3) mein Machinery badh gayi aur Cash kam ho gaya.",
+                  "drawing": "Draw an arrow going UP next to Machine and arrow going DOWN next to Cash. Show they are equal size.",
+                  "lecture_drawing": "Show Balance Sheet (1 & 3) from Page 1.44. Highlight 'Machinery 2,50,000' and 'Cash 50,000' (reduced).",
+                  "highlight": {
+                      "page": "1.44",
+                      "text": "Increase in machine value and decrease in cash balance by ` 50,000."
+                  },
+                  "explanation_goal": "Explain Dual Aspect Example"
+              },
+              {
+                  "start_time": 16.268,
+                  "end_time": 20.669,
+                  "voiceover": "Ab ek bohot practical concept: 'Conservatism' ya Prudence.",
+                  "drawing": "Write 'Conservatism (Prudence)' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Conservatism (Prudence)' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Conservatism"
+              },
+              {
+                  "start_time": 20.669,
+                  "end_time": 30.131999999999998,
+                  "voiceover": "Accountant ko hamesha safe khelna chahiye. Page 1.47 par Computer ka example dekho. Cost 20,000 thi par market price girkar 17,000 ho gayi.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.47",
+                      "text": "market price of the computers declines to ` 17,000 each."
+                  },
+                  "explanation_goal": "Set up Conservatism Example"
+              },
+              {
+                  "start_time": 30.131999999999998,
+                  "end_time": 38.062,
+                  "voiceover": "Bhale hi computer becha nahi hai, humein ye 3,000 ka loss aaj hi record karna padega kyunki 'Loss possible' hai. Profit hota toh hum ignore karte.",
+                  "drawing": "Draw a computer with a price tag decreasing. Accountant writes 'Loss 3000' immediately in the diary.",
+                  "lecture_drawing": "Write Rule: Anticipated Loss -> Record Immediately. Anticipated Profit -> Ignore.",
+                  "highlight": {
+                      "page": "1.47",
+                      "text": "Mr. X needs to recognise that loss of ` 3,000 per computer, even though the sale has not been made."
+                  },
+                  "explanation_goal": "Explain Loss Recognition"
+              },
+              {
+                  "start_time": 38.062,
+                  "end_time": 46.084999999999994,
+                  "voiceover": "Isi wajah se inventory ki valuation ka golden rule bana hai: 'Cost or Market Price whichever is lower'. Jo kam hai, hum wahi value lenge.",
+                  "drawing": "Title at Top. Draw a product tag showing 'Cost 10' and 'Market 8'. The accountant selects '8'.",
+                  "lecture_drawing": "Title at Top. Valuation Formula: Min(Cost Price, Net Realisable Value).",
+                  "highlight": null,
+                  "explanation_goal": "Application of Conservatism"
+              }
+          ]
+      },
+      {
+          "part": "Part 6: Consistency & Materiality",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 3.472,
+                  "voiceover": "Comparability ke liye zaroori hai 'Consistency Concept'.",
+                  "drawing": "Write 'Consistency Concept' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Consistency Concept' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Consistency"
+              },
+              {
+                  "start_time": 3.472,
+                  "end_time": 9.823,
+                  "voiceover": "Matlab, apne methods baar-baar mat badlo. Agar Depreciation ka ek tareeka chuna hai, toh agle saal bhi wahi use karo.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.47",
+                      "text": "accounting policies are followed consistently from one period to another; a change in an accounting policy is made only in certain exceptional circumstances."
+                  },
+                  "explanation_goal": "Define Consistency via text"
+              },
+              {
+                  "start_time": 9.823,
+                  "end_time": 17.661,
+                  "voiceover": "Jaise ek runner apni lane mein hi daudta hai, waise hi business ko apni policy par stick karna chahiye, jab tak change karna zaroori na ho.",
+                  "drawing": "Move Title to Top. Draw a runner staying strictly in Lane 1. Draw another runner zigzagging all over (Bad example).",
+                  "lecture_drawing": "Move Title to Top. Flowchart: Year 1 (Method A) -> Year 2 (Method A). If Year 2 (Method B), Disclosure required.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise Consistency"
+              },
+              {
+                  "start_time": 17.661,
+                  "end_time": 21.69,
+                  "voiceover": "Ab aata hai common sense wala rule: 'Materiality Principle'.",
+                  "drawing": "Write 'Materiality Principle' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Materiality Principle' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Materiality"
+              },
+              {
+                  "start_time": 21.69,
+                  "end_time": 28.181,
+                  "voiceover": "Ye principle kehta hai ki choti-moti cheezon par accounting ke strict rules lagakar time waste mat karo.",
+                  "drawing": "Move Title to Top. Draw an accountant sweating while trying to calculate depreciation on a pencil. A boss comes and throws the pencil in the bin.",
+                  "lecture_drawing": "Move Title to Top. Matrix: Significant Impact -> Disclose. Insignificant Impact -> Ignore/Group.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise Materiality"
+              },
+              {
+                  "start_time": 28.181,
+                  "end_time": 34.022,
+                  "voiceover": "Agar koi item insignificant hai, jo users ka decision change nahi karega, toh use disclose karne ki zaroorat nahi hai.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.48",
+                      "text": "insignificant item which will only increase the work of the accountant but will not be relevant to the users’ need should not be disclosed"
+                  },
+                  "explanation_goal": "Reinforce with text"
+              }
+          ]
+      },
+      {
+          "part": "Part 7: Qualitative Characteristics - Section A",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 4.355,
+                  "voiceover": "In sab concepts mein se teen ko 'Fundamental Accounting Assumptions' maana gaya hai.",
+                  "drawing": "Write 'Fundamental Accounting Assumptions' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Fundamental Accounting Assumptions' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Fundamental Assumptions"
+              },
+              {
+                  "start_time": 4.355,
+                  "end_time": 14.05,
+                  "voiceover": "Ye teen hain: Going Concern, Consistency, aur Accrual. Hum maante hain ki ye follow ho rahe hain, batane ki zaroorat tab hai jab ye follow NA ho rahe hon.",
+                  "drawing": "Move Title to Top. Draw a building resting on 3 pillars labeled 'Going Concern', 'Consistency', 'Accrual'.",
+                  "lecture_drawing": "Move Title to Top. List: 1. Going Concern. 2. Consistency. 3. Accrual. Note: Disclosure needed only if NOT followed.",
+                  "highlight": null,
+                  "explanation_goal": "Summarise the 3 Pillars"
+              },
+              {
+                  "start_time": 14.05,
+                  "end_time": 19.148,
+                  "voiceover": "Finally, ache financial statements mein kuch 'Qualitative Characteristics' honi chahiye.",
+                  "drawing": "Write 'Qualitative Characteristics' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Qualitative Characteristics' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Qualities"
+              },
+              {
+                  "start_time": 19.148,
+                  "end_time": 25.639,
+                  "voiceover": "Sabse pehle 'Understandability' aur 'Relevance'. Report aisi ho jo samajh aaye aur decision lene mein kaam aaye.",
+                  "drawing": "Move Title to Top. Draw a User reading a report with a Lightbulb moment (Got it!). Draw a User using the report to choose between Path A and Path B.",
+                  "lecture_drawing": "Move Title to Top. Diagram: Qualities -> 1. Understandability. 2. Relevance.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise Understandability/Relevance"
+              },
+              {
+                  "start_time": 25.639,
+                  "end_time": 33.012,
+                  "voiceover": "Phir 'Reliability' aur 'Comparability'. Data bharosemand hona chahiye aur pichle saalon se compare karne layak hona chahiye.",
+                  "drawing": "Title at Top. Draw a Shield (Reliability). Draw a graph comparing 2021 vs 2022 (Comparability).",
+                  "lecture_drawing": "Title at Top. Diagram: Qualities -> 3. Reliability. 4. Comparability.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise Reliability/Comparability"
+              },
+              {
+                  "start_time": 33.012,
+                  "end_time": 40.757,
+                  "voiceover": "Ek aur zaroori point hai 'Substance over Form'. Humein economic reality dekhni hai, sirf legal papers nahi. Agar car tum use kar rahe ho, toh asset tumhara hai, chahe papers pending hon.",
+                  "drawing": "Title at Top. Draw a car with the driver holding keys. Draw the registration papers flying away. Driver still owns the car.",
+                  "lecture_drawing": "Title at Top. Definition: Economic Reality > Legal Form.",
+                  "highlight": {
+                      "page": "1.52",
+                      "text": "accounted for and presented in accordance with their substance and economic reality and not merely their legal form."
+                  },
+                  "explanation_goal": "Explain Substance over Form"
+              }
+          ]
+      },
+      {
+          "part": "Part 8: Qualitative Characteristics - Section B",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 1.94,
+                  "voiceover": "Agli quality hai 'Neutrality'.",
+                  "drawing": "Write 'Neutrality' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Neutrality' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Neutrality"
+              },
+              {
+                  "start_time": 1.94,
+                  "end_time": 8.477,
+                  "voiceover": "Financial statements unbiased hone chahiye. Unka maqsad kisi decision ko zabardasti influence karna nahi hona chahiye.",
+                  "drawing": "Move Title to Top. Draw a Judge (symbol of neutrality) holding equal scales. Draw a biased person pushing one side of the scale down (Cross this out).",
+                  "lecture_drawing": "Move Title to Top. Definition: Free from Bias. Purpose ≠ To achieve predetermined result.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise Neutrality"
+              },
+              {
+                  "start_time": 8.477,
+                  "end_time": 15.014,
+                  "voiceover": "Phir aata hai 'Prudence' yaani savdhani. Humne Conservatism mein bhi dekha tha ki assets ko overstate nahi karna hai.",
+                  "drawing": "Write 'Prudence' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Prudence' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Prudence"
+              },
+              {
+                  "start_time": 15.014,
+                  "end_time": 20.622,
+                  "voiceover": "Important point ye hai ki Prudence ka matlab assets ko underestimate karna nahi hai, bas caution rakhna hai.",
+                  "drawing": null,
+                  "lecture_drawing": null,
+                  "highlight": {
+                      "page": "1.52",
+                      "text": "inclusion of a degree of caution... assets or income are not overstated and liabilities or expenses are not understated."
+                  },
+                  "explanation_goal": "Reinforce Prudence text"
+              },
+              {
+                  "start_time": 20.622,
+                  "end_time": 26.277,
+                  "voiceover": "Full, Fair aur Adequate Disclosure bhi bohot zaroori hai.",
+                  "drawing": "Write 'Full Disclosure' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Full Disclosure' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Disclosure"
+              },
+              {
+                  "start_time": 26.277,
+                  "end_time": 33.232,
+                  "voiceover": "User ko sahi decision lene ke liye poori information milni chahiye. Isiliye balance sheet ke neeche Footnotes aur Annexures hote hain.",
+                  "drawing": "Move Title to Top. Draw a Balance Sheet. Draw a magnifying glass focusing on the 'Notes to Accounts' section at the bottom.",
+                  "lecture_drawing": "Move Title to Top. Diagram: Financial Statements + Notes/Annexures = Full Disclosure.",
+                  "highlight": {
+                      "page": "1.53",
+                      "text": "The practice of appending notes to the financial statements is the outcome of this principle."
+                  },
+                  "explanation_goal": "Explain role of Notes"
+              },
+              {
+                  "start_time": 33.232,
+                  "end_time": 36.379,
+                  "voiceover": "Last mein hai 'Completeness'. Information poori honi chahiye.",
+                  "drawing": "Write 'Completeness' in big bold letters in the Center.",
+                  "lecture_drawing": "Write 'Completeness' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Title Card for Completeness"
+              },
+              {
+                  "start_time": 36.379,
+                  "end_time": 43.381,
+                  "voiceover": "Agar koi zaroori information chupa li gayi, toh report jhoothi aur misleading ho sakti hai. Materiality aur Cost ka dhyaan rakhte hue data complete rakho.",
+                  "drawing": "Move Title to Top. Draw a puzzle with one missing piece (Label 'Incomplete/Misleading'). Draw a completed puzzle.",
+                  "lecture_drawing": "Move Title to Top. Warning: Omission -> False or Misleading Information.",
+                  "highlight": null,
+                  "explanation_goal": "Visualise Completeness"
+              }
+          ]
+      },
+      {
+          "part": "Part 9: Summary & Conclusion",
+          "scenes": [
+              {
+                  "start_time": 0,
+                  "end_time": 3.24,
+                  "voiceover": "Aaiye ab is poore unit ka ek quick Summary dekh lete hain.",
+                  "drawing": "Write 'SUMMARY' in big flashy letters in the Center.",
+                  "lecture_drawing": "Write 'SUMMARY' in a formal box in the Center.",
+                  "highlight": null,
+                  "explanation_goal": "Summary Title"
+              },
+              {
+                  "start_time": 3.24,
+                  "end_time": 10.845,
+                  "voiceover": "Humne padha ki 'Accounting Concepts' wo assumptions hain jin par financial statements bante hain, jaise Entity, Money Measurement, aur Going Concern.",
+                  "drawing": "Move Title to Top. Draw a house foundation labeled 'Concepts'.",
+                  "lecture_drawing": "Move Title to Top. List: Concepts = Assumptions (Entity, Money, Cost...)",
+                  "highlight": {
+                      "page": "1.54",
+                      "text": "Accounting concepts define the assumptions on the basis of which financial statements... are prepared."
+                  },
+                  "explanation_goal": "Recap Concepts"
+              },
+              {
+                  "start_time": 10.845,
+                  "end_time": 18.125,
+                  "voiceover": "Phir humne dekha 'Fundamental Accounting Assumptions': Going Concern, Consistency, aur Accrual. Ye teen pillar har business mein maane jaate hain.",
+                  "drawing": "Draw the 3 Pillars again (Going Concern, Consistency, Accrual).",
+                  "lecture_drawing": "List: Fundamental Assumptions = 1. Going Concern, 2. Consistency, 3. Accrual.",
+                  "highlight": {
+                      "page": "1.54",
+                      "text": "There are three fundamental accounting assumptions: (i) Going Concern (ii) Consistency (iii) Accrual"
+                  },
+                  "explanation_goal": "Recap Assumptions"
+              },
+              {
+                  "start_time": 18.125,
+                  "end_time": 25.777,
+                  "voiceover": "Aur last mein humne 'Qualitative Characteristics' dekhi, jaise Reliability, Relevance aur Comparability, jo statements ko useful banati hain.",
+                  "drawing": "Draw a 'Five Star Rating' icon labeled 'Useful Report'.",
+                  "lecture_drawing": "List: Qualities = Understandability, Relevance, Reliability, Comparability...",
+                  "highlight": {
+                      "page": "1.54",
+                      "text": "Qualitative characteristics are the attributes that make the information provided in financial statements useful to users."
+                  },
+                  "explanation_goal": "Recap Qualities"
+              }
+          ]
+      }
+  ]
+}

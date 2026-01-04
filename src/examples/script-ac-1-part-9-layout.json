@@ -1,0 +1,409 @@
+{
+  "$schema": "../schema/layout.schema.json",
+  "meta": {
+    "title": "Part 9: Summary & Conclusion",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      { "id": "building-pillars", "url": "./assets/images/building-with-pillars.svg", "width": 56, "height": 56 },
+      { "id": "star-rating", "url": "./assets/images/star-rating.svg", "width": 512, "height": 512 }
+    ],
+    "audio": [
+      { "id": "part-9-scene-1-audio", "url": "./assets/audio/v1/part-9/scene-1.wav" },
+      { "id": "part-9-scene-2-audio", "url": "./assets/audio/v1/part-9/scene-2.wav" },
+      { "id": "part-9-scene-3-audio", "url": "./assets/audio/v1/part-9/scene-3.wav" },
+      { "id": "part-9-scene-4-audio", "url": "./assets/audio/v1/part-9/scene-4.wav" }
+    ],
+    "images": []
+  },
+  "scenes": [
+    {
+      "id": "part9-scene-1",
+      "name": "Scene 1: Summary Title",
+      "startTime": 0,
+      "duration": 5,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-9-scene-1-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "SUMMARY",
+          "color": "#FB5607",
+          "fontSize": 140,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content"
+          },
+          "startTime": 0.5,
+          "duration": 4,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part9-scene-2",
+      "name": "Scene 2: Concepts Recap",
+      "startTime": 5,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-9-scene-2-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "SUMMARY",
+          "color": "#FB5607",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "shape": "rectangle",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "size": "large"
+          },
+          "color": "#2D3E50",
+          "fill": false,
+          "startTime": 0.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "text": "Concepts",
+          "color": "#2D3E50",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "offset": { "x": 0, "y": -60 }
+          },
+          "startTime": 1,
+          "duration": 8.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "= Assumptions",
+          "color": "#2A9D8F",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "offset": { "x": 0, "y": 0 }
+          },
+          "startTime": 2,
+          "duration": 7.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Entity, Money, Cost...",
+          "color": "#6C757D",
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "offset": { "x": 0, "y": 60 }
+          },
+          "startTime": 3.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Accounting concepts define the assumptions",
+          "color": "#2D3E50",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": -40 }
+          },
+          "startTime": 5,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "on which financial statements are prepared",
+          "color": "#2D3E50",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": 40 }
+          },
+          "startTime": 6.5,
+          "duration": 3,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.54",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 7.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part9-scene-3",
+      "name": "Scene 3: Three Pillars Recap",
+      "startTime": 15,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-9-scene-3-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "SUMMARY",
+          "color": "#FB5607",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "svg",
+          "assetId": "building-pillars",
+          "layout": {
+            "position": "center",
+            "region": "left-half",
+            "size": "large"
+          },
+          "startTime": 0.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "text": "Fundamental Assumptions:",
+          "color": "#2D3E50",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": -100 }
+          },
+          "startTime": 1.5,
+          "duration": 8,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "1. Going Concern",
+          "color": "#2A9D8F",
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": -30 }
+          },
+          "startTime": 3,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "2. Consistency",
+          "color": "#FB5607",
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": 40 }
+          },
+          "startTime": 4.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "3. Accrual",
+          "color": "#2D3E50",
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": 110 }
+          },
+          "startTime": 6,
+          "duration": 3.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.54",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 7.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part9-scene-4",
+      "name": "Scene 4: Qualities Recap",
+      "startTime": 25,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-9-scene-4-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "SUMMARY",
+          "color": "#FB5607",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "svg",
+          "assetId": "star-rating",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "size": "large"
+          },
+          "startTime": 0.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "text": "Useful Report ⭐",
+          "color": "#FB5607",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "bottom",
+            "region": "left-third",
+            "offset": { "x": 0, "y": 30 }
+          },
+          "startTime": 2,
+          "duration": 7.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Qualitative Characteristics:",
+          "color": "#2D3E50",
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": -100 }
+          },
+          "startTime": 3,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Understandability, Relevance",
+          "color": "#2A9D8F",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": -30 }
+          },
+          "startTime": 4.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Reliability, Comparability...",
+          "color": "#2A9D8F",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": 40 }
+          },
+          "startTime": 6,
+          "duration": 3.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.54",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 7.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}
+

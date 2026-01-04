@@ -5,7 +5,22 @@ import { Project } from './types';
 // import exampleProject from './examples/train-song-animation-1.json';
 // import exampleProject from './examples/accounting-explainer-animation.json';
 // import exampleProject from './examples/accounting-explainer-animation.json';
-import exampleProject from './examples/test-svg-file.json';
+// import exampleProject from './examples/test-svg-file.json';
+// import exampleProject from './examples/layout-spec-example-compiled.json';
+// import exampleProject from './examples/script-accounting-concepts-w-examples-0-layout-compiled.json';
+// import exampleProject from './examples/script-accounting-concepts-w-examples-0-lecture-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-drawing-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-1-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-2-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-3-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-4-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-5-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-6-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-7-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-8-layout-compiled.json';
+// import exampleProject from './examples/script-ac-1-part-9-layout-compiled.json';
+// import exampleProject from './examples/script-balance-sheet-example-layout-compiled.json';
+import exampleProject from './examples/script-ac-1-part-3-layout-sequential-compiled.json';
 
 import { audioManager } from './utils/AudioManager';
 

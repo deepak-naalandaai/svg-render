@@ -1,0 +1,531 @@
+{
+  "meta": {
+    "title": "Part 8: Qualitative Characteristics - Section B",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 62,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      {
+        "id": "weighing-scale",
+        "type": "svg",
+        "url": "./assets/images/weighing-scale.svg"
+      },
+      {
+        "id": "puzzle-piece",
+        "type": "svg",
+        "url": "./assets/images/puzzle-piece.svg"
+      }
+    ],
+    "audio": [
+      {
+        "id": "part-8-scene-1-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-1.wav"
+      },
+      {
+        "id": "part-8-scene-2-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-2.wav"
+      },
+      {
+        "id": "part-8-scene-3-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-3.wav"
+      },
+      {
+        "id": "part-8-scene-4-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-4.wav"
+      },
+      {
+        "id": "part-8-scene-5-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-5.wav"
+      },
+      {
+        "id": "part-8-scene-6-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-6.wav"
+      },
+      {
+        "id": "part-8-scene-7-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-7.wav"
+      },
+      {
+        "id": "part-8-scene-8-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-8/scene-8.wav"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "part8-scene-1",
+      "name": "Scene 1: Neutrality Title",
+      "startTime": 0,
+      "duration": 6,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-1-audio",
+          "assetId": "part-8-scene-1-audio",
+          "startTime": 0,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-0",
+          "text": "Neutrality",
+          "x": 630,
+          "y": 468,
+          "fontSize": 120,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 0.5,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-2",
+      "name": "Scene 2: Neutrality Visualization",
+      "startTime": 6,
+      "duration": 9,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-2-audio",
+          "assetId": "part-8-scene-2-audio",
+          "startTime": 6,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-1",
+          "text": "Neutrality",
+          "x": 828,
+          "y": 79,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 6,
+          "duration": 8.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "weighing-scale-2",
+          "assetId": "weighing-scale",
+          "x": 240,
+          "y": 300,
+          "scale": 0.9375,
+          "startTime": 6.5,
+          "duration": 8
+        },
+        {
+          "type": "text",
+          "id": "text-3",
+          "text": "Free from Bias",
+          "x": 1194,
+          "y": 462,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 8,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-4",
+          "text": "Purpose ≠ Predetermined result",
+          "x": 1044,
+          "y": 551,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 10,
+          "duration": 4.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-3",
+      "name": "Scene 3: Prudence Title",
+      "startTime": 15,
+      "duration": 7,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-3-audio",
+          "assetId": "part-8-scene-3-audio",
+          "startTime": 15,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-5",
+          "text": "Prudence",
+          "x": 696,
+          "y": 468,
+          "fontSize": 120,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 15.5,
+          "duration": 6,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-4",
+      "name": "Scene 4: Prudence Definition",
+      "startTime": 22,
+      "duration": 8,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-4-audio",
+          "assetId": "part-8-scene-4-audio",
+          "startTime": 22,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-6",
+          "text": "Inclusion of a degree of caution",
+          "x": 467,
+          "y": 426,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 22.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-7",
+          "text": "Assets/Income NOT overstated",
+          "x": 560,
+          "y": 509,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 24.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-8",
+          "text": "Liabilities/Expenses NOT understated",
+          "x": 445,
+          "y": 589,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 26.5,
+          "duration": 3,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-9",
+          "text": "— Page 1.52",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 27.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-5",
+      "name": "Scene 5: Full Disclosure Title",
+      "startTime": 30,
+      "duration": 6,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-5-audio",
+          "assetId": "part-8-scene-5-audio",
+          "startTime": 30,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-10",
+          "text": "Full Disclosure",
+          "x": 465,
+          "y": 468,
+          "fontSize": 120,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 30.5,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-6",
+      "name": "Scene 6: Notes to Accounts",
+      "startTime": 36,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-6-audio",
+          "assetId": "part-8-scene-6-audio",
+          "startTime": 36,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-11",
+          "text": "Full Disclosure",
+          "x": 762,
+          "y": 79,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 36,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "id": "rectangle-12",
+          "shape": "rectangle",
+          "x": 480,
+          "y": 540,
+          "color": "#2D3E50",
+          "fill": false,
+          "startTime": 36.5,
+          "duration": 9,
+          "width": 480,
+          "height": 480
+        },
+        {
+          "type": "text",
+          "id": "text-13",
+          "text": "Balance Sheet",
+          "x": 308,
+          "y": 451,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 37,
+          "duration": 8.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-14",
+          "text": "📋 Notes to Accounts",
+          "x": 216,
+          "y": 551,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 39,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-15",
+          "text": "Financial Statements",
+          "x": 1176,
+          "y": 451,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 41,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-16",
+          "text": "+ Notes/Annexures",
+          "x": 1216,
+          "y": 511,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 42,
+          "duration": 3.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-17",
+          "text": "= Full Disclosure",
+          "x": 1178,
+          "y": 566,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 43,
+          "duration": 2.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-18",
+          "text": "— Page 1.53",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 43.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-7",
+      "name": "Scene 7: Completeness Title",
+      "startTime": 46,
+      "duration": 6,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-7-audio",
+          "assetId": "part-8-scene-7-audio",
+          "startTime": 46,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-19",
+          "text": "Completeness",
+          "x": 564,
+          "y": 468,
+          "fontSize": 120,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 46.5,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part8-scene-8",
+      "name": "Scene 8: Puzzle Completeness Visualization",
+      "startTime": 52,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-8-scene-8-audio",
+          "assetId": "part-8-scene-8-audio",
+          "startTime": 52,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-20",
+          "text": "Completeness",
+          "x": 802,
+          "y": 79,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 52,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "puzzle-piece-21",
+          "assetId": "puzzle-piece",
+          "x": 160,
+          "y": 380,
+          "scale": 10,
+          "startTime": 52.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "id": "text-22",
+          "text": "Missing piece?",
+          "x": 135,
+          "y": 1002,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 54,
+          "duration": 7.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-23",
+          "text": "⚠️ Incomplete",
+          "x": 760,
+          "y": 466,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 55.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-24",
+          "text": "= Misleading",
+          "x": 775,
+          "y": 546,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 57,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-25",
+          "text": "✅ Complete = Reliable",
+          "x": 1277,
+          "y": 506,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 58.5,
+          "duration": 3,
+          "animationType": "draw"
+        }
+      ]
+    }
+  ]
+}

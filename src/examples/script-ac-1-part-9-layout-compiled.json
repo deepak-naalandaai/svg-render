@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "title": "Part 9: Summary & Conclusion",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 35,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      {
+        "id": "building-pillars",
+        "type": "svg",
+        "url": "./assets/images/building-with-pillars.svg"
+      },
+      {
+        "id": "star-rating",
+        "type": "svg",
+        "url": "./assets/images/star-rating.svg"
+      }
+    ],
+    "audio": [
+      {
+        "id": "part-9-scene-1-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-9/scene-1.wav"
+      },
+      {
+        "id": "part-9-scene-2-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-9/scene-2.wav"
+      },
+      {
+        "id": "part-9-scene-3-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-9/scene-3.wav"
+      },
+      {
+        "id": "part-9-scene-4-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-9/scene-4.wav"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "part9-scene-1",
+      "name": "Scene 1: Summary Title",
+      "startTime": 0,
+      "duration": 5,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-9-scene-1-audio",
+          "assetId": "part-9-scene-1-audio",
+          "startTime": 0,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-0",
+          "text": "SUMMARY",
+          "x": 691,
+          "y": 456,
+          "fontSize": 140,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 0.5,
+          "duration": 4,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part9-scene-2",
+      "name": "Scene 2: Concepts Recap",
+      "startTime": 5,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-9-scene-2-audio",
+          "assetId": "part-9-scene-2-audio",
+          "startTime": 5,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-1",
+          "text": "SUMMARY",
+          "x": 868,
+          "y": 79,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 5,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "shape",
+          "id": "rectangle-2",
+          "shape": "rectangle",
+          "x": 320,
+          "y": 540,
+          "color": "#2D3E50",
+          "fill": false,
+          "startTime": 5.5,
+          "duration": 9,
+          "width": 320,
+          "height": 320
+        },
+        {
+          "type": "text",
+          "id": "text-3",
+          "text": "Concepts",
+          "x": 197,
+          "y": 446,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 6,
+          "duration": 8.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-4",
+          "text": "= Assumptions",
+          "x": 148,
+          "y": 511,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 7,
+          "duration": 7.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-5",
+          "text": "Entity, Money, Cost...",
+          "x": 66,
+          "y": 575,
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 8.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-6",
+          "text": "Accounting concepts define the assumptions",
+          "x": 886,
+          "y": 471,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 10,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-7",
+          "text": "on which financial statements are prepared",
+          "x": 886,
+          "y": 551,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 11.5,
+          "duration": 3,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-8",
+          "text": "— Page 1.54",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 12.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part9-scene-3",
+      "name": "Scene 3: Three Pillars Recap",
+      "startTime": 15,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-9-scene-3-audio",
+          "assetId": "part-9-scene-3-audio",
+          "startTime": 15,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-9",
+          "text": "SUMMARY",
+          "x": 868,
+          "y": 79,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 15,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "building-pillars-10",
+          "assetId": "building-pillars",
+          "x": 240,
+          "y": 300,
+          "scale": 8.571428571428571,
+          "startTime": 15.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "id": "text-11",
+          "text": "Fundamental Assumptions:",
+          "x": 1070,
+          "y": 406,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 16.5,
+          "duration": 8,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-12",
+          "text": "1. Going Concern",
+          "x": 1211,
+          "y": 479,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 18,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-13",
+          "text": "2. Consistency",
+          "x": 1240,
+          "y": 549,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 19.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-14",
+          "text": "3. Accrual",
+          "x": 1297,
+          "y": 619,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 21,
+          "duration": 3.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-15",
+          "text": "— Page 1.54",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 22.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part9-scene-4",
+      "name": "Scene 4: Qualities Recap",
+      "startTime": 25,
+      "duration": 10,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-9-scene-4-audio",
+          "assetId": "part-9-scene-4-audio",
+          "startTime": 25,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-16",
+          "text": "SUMMARY",
+          "x": 868,
+          "y": 79,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 25,
+          "duration": 9.5,
+          "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "star-rating-17",
+          "assetId": "star-rating",
+          "x": 160,
+          "y": 380,
+          "scale": 0.625,
+          "startTime": 25.5,
+          "duration": 9
+        },
+        {
+          "type": "text",
+          "id": "text-18",
+          "text": "Useful Report ⭐",
+          "x": 89,
+          "y": 993,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 27,
+          "duration": 7.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-19",
+          "text": "Qualitative Characteristics:",
+          "x": 1040,
+          "y": 409,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 28,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-20",
+          "text": "Understandability, Relevance",
+          "x": 1070,
+          "y": 481,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 29.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-21",
+          "text": "Reliability, Comparability...",
+          "x": 1057,
+          "y": 551,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 31,
+          "duration": 3.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-22",
+          "text": "— Page 1.54",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 32.5,
+          "duration": 2,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}

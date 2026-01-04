@@ -1,0 +1,444 @@
+{
+  "$schema": "../schema/layout.schema.json",
+  "meta": {
+    "title": "Part 1: Introduction & GAAP (The Need for Rules)",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      { "id": "shop", "url": "./assets/images/part-0/placeholder-shop.svg", "width": 1024, "height": 1024 },
+      { "id": "accountants", "url": "./assets/images/part-0/placeholder-accountants.svg", "width": 800, "height": 800 },
+      { "id": "arrow", "url": "./assets/images/part-0/right-arrow.svg", "width": 20, "height": 18 },
+      { "id": "umbrella", "url": "./assets/images/umbrella-svgrepo-com.svg", "width": 122, "height": 122 },
+      { "id": "rain", "url": "./assets/images/rain.svg", "width": 64, "height": 64 }
+    ],
+    "audio": [
+      { "id": "part-1-scene-1-audio", "url": "./assets/audio/v1/part-1/scene-1.wav" },
+      { "id": "part-1-scene-2-audio", "url": "./assets/audio/v1/part-1/scene-2.wav" },
+      { "id": "part-1-scene-3-audio", "url": "./assets/audio/v1/part-1/scene-3.wav" },
+      { "id": "part-1-scene-4-audio", "url": "./assets/audio/v1/part-1/scene-4.wav" },
+      { "id": "part-1-scene-5-audio", "url": "./assets/audio/v1/part-1/scene-5.wav" }
+    ],
+    "images": []
+  },
+  "scenes": [
+    {
+      "id": "part1-scene-1",
+      "name": "Scene 1: Shop with Accountants",
+      "startTime": 0,
+      "duration": 8,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-1-scene-1-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "svg",
+          "assetId": "shop",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "size": "large"
+          },
+          "startTime": 0,
+          "duration": 7.5
+        },
+        {
+          "type": "text",
+          "text": "My Business",
+          "color": "#2D3E50",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "bottom",
+            "region": "left-third",
+            "offset": { "x": 0, "y": 20 }
+          },
+          "startTime": 0.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "svg",
+          "assetId": "arrow",
+          "layout": {
+            "position": "center",
+            "region": "center-third",
+            "size": "medium"
+          },
+          "startTime": 1,
+          "duration": 6.5
+        },
+        {
+          "type": "svg",
+          "assetId": "accountants",
+          "layout": {
+            "position": "center",
+            "region": "right-third",
+            "size": "large"
+          },
+          "startTime": 2,
+          "duration": 5.5
+        },
+        {
+          "type": "text",
+          "text": "5 Accountants",
+          "color": "#2D3E50",
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "bottom",
+            "region": "right-third",
+            "offset": { "x": 0, "y": 20 }
+          },
+          "startTime": 2.5,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part1-scene-2",
+      "name": "Scene 2: Different Profit Numbers",
+      "startTime": 8,
+      "duration": 8,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-1-scene-2-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "svg",
+          "assetId": "accountants",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "size": "large"
+          },
+          "startTime": 0,
+          "duration": 7.5
+        },
+        {
+          "type": "text",
+          "text": "₹10k",
+          "color": "#E63946",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "top-left",
+            "region": "full",
+            "offset": { "x": 200, "y": 150 }
+          },
+          "startTime": 1,
+          "duration": 6.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "₹50k",
+          "color": "#F77F00",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "top-right",
+            "region": "full",
+            "offset": { "x": -200, "y": 200 }
+          },
+          "startTime": 1.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "₹2k",
+          "color": "#06AED5",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "left",
+            "region": "full",
+            "offset": { "x": 150, "y": -50 }
+          },
+          "startTime": 2,
+          "duration": 5.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "-₹5k",
+          "color": "#D62828",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "bottom-left",
+            "region": "full",
+            "offset": { "x": 250, "y": -150 }
+          },
+          "startTime": 2.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "₹100k",
+          "color": "#2A9D8F",
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "bottom-right",
+            "region": "full",
+            "offset": { "x": -250, "y": -200 }
+          },
+          "startTime": 3,
+          "duration": 4.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Wide Variations!",
+          "color": "#D62828",
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 4,
+          "duration": 3.5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part1-scene-3",
+      "name": "Scene 3: Need for Rules Quote",
+      "startTime": 16,
+      "duration": 8,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-1-scene-3-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "To avoid this, a generally accepted",
+          "color": "#2D3E50",
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -80 }
+          },
+          "startTime": 0.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "set of rules have been developed.",
+          "color": "#2D3E50",
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 20 }
+          },
+          "startTime": 1.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.32",
+          "color": "#6C757D",
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner",
+            "offset": { "x": 0, "y": -30 }
+          },
+          "startTime": 3,
+          "duration": 4.5,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part1-scene-4",
+      "name": "Scene 4: GAAP Umbrella Protection",
+      "startTime": 24,
+      "duration": 8,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-1-scene-4-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "svg",
+          "assetId": "rain",
+          "layout": {
+            "position": "top",
+            "region": "full",
+            "size": "medium"
+          },
+          "startTime": 0,
+          "duration": 7.5
+        },
+        {
+          "type": "text",
+          "text": "Confusion",
+          "color": "#6C757D",
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "top-right",
+            "region": "top-third",
+            "offset": { "x": -100, "y": 50 }
+          },
+          "startTime": 0.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "svg",
+          "assetId": "umbrella",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "size": "xl"
+          },
+          "startTime": 1,
+          "duration": 6.5
+        },
+        {
+          "type": "text",
+          "text": "GAAP",
+          "color": "#FB5607",
+          "fontSize": 96,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 80 }
+          },
+          "startTime": 1.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "svg",
+          "assetId": "accountants",
+          "layout": {
+            "position": "bottom",
+            "region": "main-content",
+            "size": "small"
+          },
+          "startTime": 2,
+          "duration": 5.5
+        }
+      ]
+    },
+    {
+      "id": "part1-scene-5",
+      "name": "Scene 5: GAAP as Backbone Quote",
+      "startTime": 32,
+      "duration": 8,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-1-scene-5-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "GAAPs are the backbone of the",
+          "color": "#2D3E50",
+          "fontSize": 68,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -150 }
+          },
+          "startTime": 0.5,
+          "duration": 7,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "accounting information system,",
+          "color": "#2D3E50",
+          "fontSize": 68,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -70 }
+          },
+          "startTime": 1.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "without which the whole system",
+          "color": "#2D3E50",
+          "fontSize": 68,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 10 }
+          },
+          "startTime": 2.5,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "cannot even stand erectly.",
+          "color": "#2D3E50",
+          "fontSize": 68,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 90 }
+          },
+          "startTime": 3.5,
+          "duration": 4,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.33",
+          "color": "#6C757D",
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner",
+            "offset": { "x": 0, "y": -30 }
+          },
+          "startTime": 5,
+          "duration": 2.5,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}
+

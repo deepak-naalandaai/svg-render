@@ -11,7 +11,13 @@
     "backgroundColor": "#ffffff"
   },
   "assets": {
-    "images": [],
+    "images": [
+      {
+          "id": "background-image",
+          "url": "assets/images/bg1.jpg",
+          "type": "image"
+      }
+    ],
     "videos": [],
     "audio": [],
     "svgs": [
@@ -28,7 +34,7 @@
         "url3": "./assets/images/part-0/document.svg",
         "url4": "./assets/images/part-0/right-arrow.svg",
         "url5": "./assets/images/part-0/placeholder-broken-trust.svg",
-        "url": "./assets/images/part-0/placeholder-report.svg"
+        "url": "./assets/images/car-with-driver.svg"
       },
       {
         "id": "test-svg-3",
@@ -254,6 +260,133 @@
           "scale": 2,
           "startTime": 0,
           "duration": 1
+        },
+        {
+          "type": "shape",
+          "id": "my-circle",
+          "shape": "circle",
+          "x": 400,
+          "y": 500,
+          "radius": 80,
+          "color": "#FF5733",
+          "fill": true,
+          "startTime": 0,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "my-ellipse",
+          "shape": "ellipse",
+          "x": 700,
+          "y": 500,
+          "width": 200,
+          "height": 100,
+          "color": "#3498DB",
+          "fill": false,
+          "startTime": 0.5,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "my-polygon",
+          "shape": "polygon",
+          "x": 1000,
+          "y": 500,
+          "points": [
+            [1000, 400],
+            [1100, 500],
+            [1050, 600],
+            [950, 600],
+            [900, 500]
+          ],
+          "color": "#27AE60",
+          "fill": true,
+          "startTime": 1,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "my-rectangle",
+          "shape": "rectangle",
+          "x": 1300,
+          "y": 500,
+          "width": 150,
+          "height": 100,
+          "color": "#9B59B6",
+          "fill": false,
+          "startTime": 1.5,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "horizontal-line",
+          "shape": "line",
+          "x": 100,
+          "y": 700,
+          "x2": 500,
+          "y2": 700,
+          "strokeWidth": 3,
+          "color": "#FF0000",
+          "fill": false,
+          "startTime": 0,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "diagonal-line",
+          "shape": "line",
+          "x": 600,
+          "y": 650,
+          "x2": 800,
+          "y2": 750,
+          "strokeWidth": 5,
+          "color": "#00FF00",
+          "fill": false,
+          "startTime": 0.3,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "arrow-right",
+          "shape": "arrow",
+          "x": 900,
+          "y": 700,
+          "x2": 1200,
+          "y2": 700,
+          "strokeWidth": 4,
+          "arrowHeadSize": 20,
+          "color": "#0066FF",
+          "fill": true,
+          "startTime": 0.6,
+          "duration": 2
+        },
+        {
+          "type": "shape",
+          "id": "arrow-diagonal",
+          "shape": "arrow",
+          "x": 1300,
+          "y": 650,
+          "x2": 1500,
+          "y2": 750,
+          "strokeWidth": 3,
+          "arrowHeadSize": 25,
+          "color": "#FF6B35",
+          "fill": false,
+          "startTime": 0.9,
+          "duration": 2
+        },
+        {
+          "type": "image",
+          "id": "background-image",
+          "assetId": "background-image1",
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "opacity": 0.1,
+          "startTime": 1,
+          "duration": 1,
+          "animationType": "fade"
         }
       ]
     }

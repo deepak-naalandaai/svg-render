@@ -1,0 +1,737 @@
+{
+  "meta": {
+    "title": "Part 3: Timing - Periodicity, Accrual & Matching (Sequential)",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "duration": 68.705,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      {
+        "id": "journey",
+        "type": "svg",
+        "url": "./assets/images/journey.svg"
+      },
+      {
+        "id": "inventory",
+        "type": "svg",
+        "url": "./assets/images/inventory.svg"
+      }
+    ],
+    "audio": [
+      {
+        "id": "part-3-scene-1-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-1.wav"
+      },
+      {
+        "id": "part-3-scene-2-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-2.wav"
+      },
+      {
+        "id": "part-3-scene-3-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-3.wav"
+      },
+      {
+        "id": "part-3-scene-4-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-4.wav"
+      },
+      {
+        "id": "part-3-scene-5-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-5.wav"
+      },
+      {
+        "id": "part-3-scene-6-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-6.wav"
+      },
+      {
+        "id": "part-3-scene-7-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-7.wav"
+      },
+      {
+        "id": "part-3-scene-8-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-8.wav"
+      },
+      {
+        "id": "part-3-scene-9-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-9.wav"
+      },
+      {
+        "id": "part-3-scene-10-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-10.wav"
+      },
+      {
+        "id": "part-3-scene-11-audio",
+        "type": "audio",
+        "url": "./assets/audio/v1/part-3/scene-11.wav"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "part3-scene-1",
+      "name": "Scene 1: Periodicity Concept Title",
+      "startTime": 0,
+      "duration": 3.565,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-1-audio",
+          "assetId": "part-3-scene-1-audio",
+          "startTime": 0,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-0",
+          "text": "Periodicity Concept",
+          "x": 385,
+          "y": 474,
+          "fontSize": 110,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 0.2,
+          "duration": 1.73,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-2",
+      "name": "Scene 2: Infinite Road Visualization",
+      "startTime": 3.565,
+      "duration": 7.559,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-2-audio",
+          "assetId": "part-3-scene-2-audio",
+          "startTime": 3.565,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-1",
+          "text": "Periodicity Concept",
+          "x": 667,
+          "y": 74,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 3.765,
+          "duration": 0.84,
+          "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "journey-2",
+          "assetId": "journey",
+          "x": 771,
+          "y": 351,
+          "scale": 0.73828125,
+          "startTime": 4.605,
+          "duration": 1.92
+        },
+        {
+          "type": "text",
+          "id": "text-3",
+          "text": "Business Life ∞",
+          "x": 246,
+          "y": 661,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 6.525,
+          "duration": 1.15,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-4",
+          "text": "✂️ Year 1 | Year 2 | Year 3",
+          "x": 604,
+          "y": 871,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 7.675000000000001,
+          "duration": 0.67,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-3",
+      "name": "Scene 3: Periodicity Definition",
+      "startTime": 11.124,
+      "duration": 6.909,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-3-audio",
+          "assetId": "part-3-scene-3-audio",
+          "startTime": 11.124,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-5",
+          "text": "Accounts should be prepared after every period",
+          "x": 252,
+          "y": 446,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 11.324,
+          "duration": 1.48,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-6",
+          "text": "& not at the end of the life of the entity.",
+          "x": 298,
+          "y": 526,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 12.804,
+          "duration": 1.31,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-7",
+          "text": "— Page 1.37",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 14.114,
+          "duration": 0.95,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-4",
+      "name": "Scene 4: Accrual Concept Title",
+      "startTime": 18.033,
+      "duration": 4.122,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-4-audio",
+          "assetId": "part-3-scene-4-audio",
+          "startTime": 18.033,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-8",
+          "text": "Accrual Concept",
+          "x": 506,
+          "y": 474,
+          "fontSize": 110,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 18.233,
+          "duration": 1.82,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-5",
+      "name": "Scene 5: Accrual Definition",
+      "startTime": 22.155,
+      "duration": 5.051,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-5-audio",
+          "assetId": "part-3-scene-5-audio",
+          "startTime": 22.155,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-9",
+          "text": "Recognised on mercantile basis",
+          "x": 498,
+          "y": 426,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 22.355,
+          "duration": 1.06,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-10",
+          "text": "i.e., when they occur",
+          "x": 590,
+          "y": 502,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 23.415000000000003,
+          "duration": 0.78,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-11",
+          "text": "(and not as cash is received or paid)",
+          "x": 472,
+          "y": 591,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 24.195,
+          "duration": 1.54,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-12",
+          "text": "— Page 1.37",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 25.735,
+          "duration": 0.89,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-6",
+      "name": "Scene 6: Mr. JD Example Setup",
+      "startTime": 27.206,
+      "duration": 7.28,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-6-audio",
+          "assetId": "part-3-scene-6-audio",
+          "startTime": 27.206,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-13",
+          "text": "Example: Mr. JD",
+          "x": 696,
+          "y": 70,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 27.406,
+          "duration": 0.89,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-14",
+          "text": "Buys clothing: ₹50,000",
+          "x": 645,
+          "y": 429,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 28.296,
+          "duration": 1.17,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-15",
+          "text": "Sells at: ₹60,000",
+          "x": 717,
+          "y": 509,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 29.466,
+          "duration": 1.41,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-16",
+          "text": "Cash received: ₹50,000 only",
+          "x": 574,
+          "y": 589,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 30.875999999999998,
+          "duration": 0.56,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-17",
+          "text": "— Page 1.38",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 31.436,
+          "duration": 1.28,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-7",
+      "name": "Scene 7: Accrual Calculation",
+      "startTime": 34.486,
+      "duration": 7.745,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-7-audio",
+          "assetId": "part-3-scene-7-audio",
+          "startTime": 34.486,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-18",
+          "text": "Revenue = ₹60,000",
+          "x": 661,
+          "y": 402,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 34.686,
+          "duration": 1.02,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-19",
+          "text": "(NOT ₹50,000 cash received)",
+          "x": 648,
+          "y": 475,
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 35.705999999999996,
+          "duration": 0.73,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-20",
+          "text": "Expense = ₹50,000",
+          "x": 661,
+          "y": 542,
+          "fontSize": 64,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 36.436,
+          "duration": 1.35,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-21",
+          "text": "Profit = ₹10,000",
+          "x": 643,
+          "y": 627,
+          "fontSize": 72,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 37.785999999999994,
+          "duration": 1.19,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-22",
+          "text": "— Page 1.38",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 38.976,
+          "duration": 0.92,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-8",
+      "name": "Scene 8: Matching Concept Title",
+      "startTime": 42.231,
+      "duration": 2.636,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-8-audio",
+          "assetId": "part-3-scene-8-audio",
+          "startTime": 42.231,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-23",
+          "text": "Matching Concept",
+          "x": 476,
+          "y": 474,
+          "fontSize": 110,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 42.431000000000004,
+          "duration": 1.76,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-9",
+      "name": "Scene 9: Mr. PK Example Setup",
+      "startTime": 44.867,
+      "duration": 6.305,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-9-audio",
+          "assetId": "part-3-scene-9-audio",
+          "startTime": 44.867,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-24",
+          "text": "Example: Mr. PK started cloth business",
+          "x": 375,
+          "y": 74,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#FB5607",
+          "startTime": 45.067,
+          "duration": 1.44,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-25",
+          "text": "He purchased 10,000 pcs...",
+          "x": 588,
+          "y": 469,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 46.507,
+          "duration": 0.81,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-26",
+          "text": "and sold 8,000 pcs.",
+          "x": 688,
+          "y": 549,
+          "fontSize": 52,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 47.317,
+          "duration": 1.08,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-27",
+          "text": "— Page 1.39",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 48.397,
+          "duration": 0.97,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-10",
+      "name": "Scene 10: Matching Shirts Visualization",
+      "startTime": 51.172,
+      "duration": 8.209,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-10-audio",
+          "assetId": "part-3-scene-10-audio",
+          "startTime": 51.172,
+          "volume": 1
+        },
+        {
+          "type": "svgAnimation",
+          "id": "inventory-28",
+          "assetId": "inventory",
+          "x": 160,
+          "y": 396,
+          "scale": 1.25,
+          "startTime": 51.372,
+          "duration": 0.64
+        },
+        {
+          "type": "text",
+          "id": "text-29",
+          "text": "10,000 shirts",
+          "x": 148,
+          "y": 1002,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 52.012,
+          "duration": 1.51,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-30",
+          "text": "8,000 → Expense",
+          "x": 1209,
+          "y": 446,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 53.522,
+          "duration": 1.23,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-31",
+          "text": "2,000 → Asset (Inventory)",
+          "x": 1055,
+          "y": 546,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2A9D8F",
+          "startTime": 54.751999999999995,
+          "duration": 0.89,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-32",
+          "text": "— Page 1.40",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 55.641999999999996,
+          "duration": 1.17,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part3-scene-11",
+      "name": "Scene 11: Rent Accrual Example",
+      "startTime": 59.381,
+      "duration": 9.324,
+      "background": "#FFFFFF",
+      "actions": [
+        {
+          "type": "audio",
+          "id": "part-3-scene-11-audio",
+          "assetId": "part-3-scene-11-audio",
+          "startTime": 59.381,
+          "volume": 1
+        },
+        {
+          "type": "text",
+          "id": "text-33",
+          "text": "Shop Rent: ₹36,000 (12 months)",
+          "x": 498,
+          "y": 406,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#2D3E50",
+          "startTime": 59.581,
+          "duration": 1.41,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-34",
+          "text": "Cash Paid: ₹33,000",
+          "x": 722,
+          "y": 491,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 60.991,
+          "duration": 0.56,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-35",
+          "text": "Expenses Payables: ₹3,000",
+          "x": 575,
+          "y": 586,
+          "fontSize": 56,
+          "fontFamily": "Caveat",
+          "color": "#D62828",
+          "startTime": 61.551,
+          "duration": 1.38,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "text-36",
+          "text": "— Page 1.40",
+          "x": 851,
+          "y": 950,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#6C757D",
+          "startTime": 62.931,
+          "duration": 1.02,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "$schema": "../schema/layout.schema.json",
+  "meta": {
+    "title": "Stakeholders Demo - Layout Spec",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "backgroundColor": "#000000"
+  },
+  "assets": {
+    "svgs": [
+      { "id": "owner-icon", "url": "./assets/images/part-0/placeholder-owner.svg", "width": 100, "height": 100 },
+      { "id": "investor-icon", "url": "./assets/images/part-0/placeholder-investor.svg", "width": 100, "height": 100 },
+      { "id": "bank-icon", "url": "./assets/images/part-0/placeholder-bank.svg", "width": 100, "height": 100 },
+      { "id": "govt-icon", "url": "./assets/images/part-0/admin-law.svg", "width": 100, "height": 100 }
+    ],
+    "audio": [
+      { "id": "scene-1-audio", "url": "./assets/audio/part-0/scene-9.wav" }
+    ],
+    "images": []
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene 1: Stakeholders Row",
+      "startTime": 0,
+      "duration": 6,
+      "background": "#000000",
+      "audio": {
+        "assetId": "scene-1-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "group",
+          "layout": {
+            "direction": "row",
+            "region": "main-content",
+            "justify": "space-evenly",
+            "align": "center",
+            "sizing": "uniform"
+          },
+          "items": [
+            { "type": "svg", "assetId": "owner-icon", "startTime": 0, "duration": 5 },
+            { "type": "svg", "assetId": "investor-icon", "startTime": 0.5, "duration": 5 },
+            { "type": "svg", "assetId": "bank-icon", "startTime": 1, "duration": 5 },
+            { "type": "svg", "assetId": "govt-icon", "startTime": 1.5, "duration": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "name": "Scene 2: Title Card",
+      "startTime": 6,
+      "duration": 4,
+      "background": "#000000",
+      "elements": [
+        {
+          "type": "text",
+          "text": "Entity Concept",
+          "color": "#FF6B6B",
+          "fontSize": 96,
+          "layout": {
+            "position": "center",
+            "region": "full"
+          },
+          "startTime": 0,
+          "duration": 3,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "name": "Scene 3: Left-Right Comparison",
+      "startTime": 10,
+      "duration": 8,
+      "background": "#000000",
+      "elements": [
+        {
+          "type": "svg",
+          "assetId": "owner-icon",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "size": "large"
+          },
+          "startTime": 0,
+          "duration": 7
+        },
+        {
+          "type": "text",
+          "text": "Owner",
+          "color": "#4ECDC4",
+          "fontSize": 72,
+          "layout": {
+            "position": "bottom",
+            "region": "left-third"
+          },
+          "startTime": 0.5,
+          "duration": 6,
+          "animationType": "draw"
+        },
+        {
+          "type": "shape",
+          "shape": "arrow",
+          "layout": {
+            "from": { "region": "left-third", "anchor": "right" },
+            "to": { "region": "right-third", "anchor": "left" }
+          },
+          "color": "#FFFFFF",
+          "strokeWidth": 4,
+          "startTime": 1,
+          "duration": 5
+        },
+        {
+          "type": "svg",
+          "assetId": "bank-icon",
+          "layout": {
+            "position": "center",
+            "region": "right-third",
+            "size": "large"
+          },
+          "startTime": 1.5,
+          "duration": 5.5
+        },
+        {
+          "type": "text",
+          "text": "Business",
+          "color": "#FFD166",
+          "fontSize": 72,
+          "layout": {
+            "position": "bottom",
+            "region": "right-third"
+          },
+          "startTime": 2,
+          "duration": 5,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-4",
+      "name": "Scene 4: Vertical Column",
+      "startTime": 18,
+      "duration": 6,
+      "background": "#000000",
+      "elements": [
+        {
+          "type": "text",
+          "text": "5 Accountants",
+          "color": "#FFD166",
+          "fontSize": 72,
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0,
+          "duration": 5,
+          "animationType": "draw"
+        },
+        {
+          "type": "group",
+          "layout": {
+            "direction": "column",
+            "region": "right-half",
+            "justify": "space-evenly",
+            "align": "center",
+            "sizing": "uniform"
+          },
+          "items": [
+            { "type": "svg", "assetId": "owner-icon", "startTime": 0.5, "duration": 5 },
+            { "type": "svg", "assetId": "owner-icon", "startTime": 0.8, "duration": 5 },
+            { "type": "svg", "assetId": "owner-icon", "startTime": 1.1, "duration": 5 },
+            { "type": "svg", "assetId": "owner-icon", "startTime": 1.4, "duration": 5 },
+            { "type": "svg", "assetId": "owner-icon", "startTime": 1.7, "duration": 5 }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
