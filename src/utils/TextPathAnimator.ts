@@ -121,11 +121,16 @@ export class TextPathAnimator {
    * Draw the path progressively based on progress (0 to 1)
    */
   public drawProgress(progress: number): void {
-    const currentIndex = Math.floor(progress * this.commands.length);
-
-    if (currentIndex >= this.commands.length) {
+    // Only skip if there are no commands at all
+    if (this.commands.length === 0) {
       return;
     }
+
+    // Cap currentIndex at the last valid index to ensure all commands are drawn at 100% progress
+    const currentIndex = Math.min(
+      Math.floor(progress * this.commands.length),
+      this.commands.length - 1
+    );
 
     // Clear and redraw from scratch
     this.graphics.clear();
