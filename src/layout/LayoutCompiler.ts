@@ -138,7 +138,7 @@ interface Project {
  */
 const DEFAULTS = {
   fontSize: 72,
-  fontFamily: 'Caveat',
+  fontFamily: 'CaveatBrush',
   textAnimationType: 'draw' as const,
   imageAnimationType: 'fade' as const,
   strokeWidth: 3,

@@ -20,6 +20,7 @@ import {
   LayoutResult,
   FlexItem,
 } from './types';
+import { FontRegistry } from '../utils/FontRegistry';
 
 /**
  * Size ratios for different size hints (as fraction of region)
@@ -321,15 +322,8 @@ export class FlexLayout {
    * Get font width ratio for text size estimation
    */
   private getFontWidthRatio(fontFamily: string): number {
-    const ratios: Record<string, number> = {
-      Caveat: 0.55,
-      Arial: 0.5,
-      Helvetica: 0.52,
-      Georgia: 0.55,
-      'Times New Roman': 0.48,
-      Courier: 0.6,
-    };
-    return ratios[fontFamily] || 0.5;
+    // Use FontRegistry for width ratios
+    return FontRegistry.getCharWidthRatio(fontFamily);
   }
 
   /**

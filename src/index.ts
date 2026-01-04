@@ -23,6 +23,7 @@ import { Project } from './types';
 import exampleProject from './examples/script-ac-1-part-3-layout-sequential-compiled.json';
 
 import { audioManager } from './utils/AudioManager';
+import { FontRegistry } from './utils/FontRegistry';
 
 // Main application
 class App {
@@ -44,6 +45,7 @@ class App {
     await this.engine.initialize();
     this.updateTimeDisplay();
     console.log('App initialized successfully!');
+    console.log('📝 Available fonts:', FontRegistry.getAvailableFonts().join(', '));
   }
 
   private setupUI(): void {

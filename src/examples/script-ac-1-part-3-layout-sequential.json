@@ -47,7 +47,7 @@
           "text": "Periodicity Concept",
           "color": "#FB5607",
           "fontSize": 110,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content"
@@ -99,7 +99,7 @@
           "text": "Business Life ∞",
           "color": "#2D3E50",
           "fontSize": 48,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "left",
             "region": "main-content",
@@ -114,7 +114,7 @@
           "text": "✂️ Year 1 | Year 2 | Year 3",
           "color": "#2A9D8F",
           "fontSize": 48,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "bottom-third"
@@ -141,7 +141,7 @@
           "text": "Accounts should be prepared after every period",
           "color": "#2D3E50",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -156,7 +156,7 @@
           "text": "& not at the end of the life of the entity.",
           "color": "#2D3E50",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -198,7 +198,7 @@
           "text": "Accrual Concept",
           "color": "#FB5607",
           "fontSize": 110,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content"
@@ -225,7 +225,7 @@
           "text": "Recognised on mercantile basis",
           "color": "#2D3E50",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -240,7 +240,7 @@
           "text": "i.e., when they occur",
           "color": "#2A9D8F",
           "fontSize": 64,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -255,7 +255,7 @@
           "text": "(and not as cash is received or paid)",
           "color": "#6C757D",
           "fontSize": 48,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -297,7 +297,7 @@
           "text": "Example: Mr. JD",
           "color": "#FB5607",
           "fontSize": 64,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "top-banner"
@@ -311,7 +311,7 @@
           "text": "Buys clothing: ₹50,000",
           "color": "#2D3E50",
           "fontSize": 52,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -326,7 +326,7 @@
           "text": "Sells at: ₹60,000",
           "color": "#2D3E50",
           "fontSize": 52,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -341,7 +341,7 @@
           "text": "Cash received: ₹50,000 only",
           "color": "#D62828",
           "fontSize": 52,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -383,7 +383,7 @@
           "text": "Revenue = ₹60,000",
           "color": "#2A9D8F",
           "fontSize": 64,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -398,7 +398,7 @@
           "text": "(NOT ₹50,000 cash received)",
           "color": "#6C757D",
           "fontSize": 42,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -413,7 +413,7 @@
           "text": "Expense = ₹50,000",
           "color": "#D62828",
           "fontSize": 64,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -428,7 +428,7 @@
           "text": "Profit = ₹10,000",
           "color": "#FB5607",
           "fontSize": 72,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -470,7 +470,7 @@
           "text": "Matching Concept",
           "color": "#FB5607",
           "fontSize": 110,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content"
@@ -497,7 +497,7 @@
           "text": "Example: Mr. PK started cloth business",
           "color": "#FB5607",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "top-banner"
@@ -511,7 +511,7 @@
           "text": "He purchased 10,000 pcs...",
           "color": "#2D3E50",
           "fontSize": 52,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -526,7 +526,7 @@
           "text": "and sold 8,000 pcs.",
           "color": "#2D3E50",
           "fontSize": 52,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -579,7 +579,7 @@
           "text": "10,000 shirts",
           "color": "#2D3E50",
           "fontSize": 48,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "bottom",
             "region": "left-third",
@@ -594,7 +594,7 @@
           "text": "8,000 → Expense",
           "color": "#D62828",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "right-half",
@@ -609,7 +609,7 @@
           "text": "2,000 → Asset (Inventory)",
           "color": "#2A9D8F",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "right-half",
@@ -651,7 +651,7 @@
           "text": "Shop Rent: ₹36,000 (12 months)",
           "color": "#2D3E50",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -666,7 +666,7 @@
           "text": "Cash Paid: ₹33,000",
           "color": "#6C757D",
           "fontSize": 48,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",
@@ -681,7 +681,7 @@
           "text": "Expenses Payables: ₹3,000",
           "color": "#D62828",
           "fontSize": 56,
-          "fontFamily": "Caveat",
+          "fontFamily": "Segoe Print",
           "layout": {
             "position": "center",
             "region": "main-content",

@@ -54,7 +54,7 @@ export class TextNode {
       y: this.config.y,
       fontSize: this.config.fontSize,
       color: this.config.color,
-      fontUrl: undefined, // Use default CaveatBrush-Regular
+      fontFamily: this.config.fontFamily, // Now passes fontFamily from config
     });
 
     await this.pathAnimator.loadAndPrepare();

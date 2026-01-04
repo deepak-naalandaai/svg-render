@@ -5,6 +5,7 @@
 
 import { Graphics } from 'pixi.js';
 import { audioManager } from './AudioManager';
+import { FontRegistry } from './FontRegistry';
 
 // opentype.js types (loaded via CDN)
 declare const opentype: any;
@@ -25,13 +26,13 @@ export interface TextPathConfig {
   y: number;
   fontSize: number;
   color: string;
-  fontUrl?: string;
+  fontFamily?: string; // Now accepts font family name
+  fontUrl?: string;    // Still support direct URL for override
 }
 
 export class TextPathAnimator {
   private static fontCache: Map<string, any> = new Map();
-  private static readonly DEFAULT_FONT_URL = 
-    'https://raw.githubusercontent.com/google/fonts/refs/heads/main/ofl/caveatbrush/CaveatBrush-Regular.ttf';
+  private static readonly DEFAULT_FONT_FAMILY = 'CaveatBrush';
 
   private graphics: Graphics;
   private commands: PathCommand[] = [];
@@ -47,25 +48,48 @@ export class TextPathAnimator {
    * Load font and convert text to path commands
    */
   public async loadAndPrepare(): Promise<void> {
-    const fontUrl = this.config.fontUrl || TextPathAnimator.DEFAULT_FONT_URL;
+    let fontUrl: string;
+
+    // Priority: explicit fontUrl > fontFamily > default
+    if (this.config.fontUrl) {
+      // Direct URL provided (override)
+      fontUrl = this.config.fontUrl;
+    } else {
+      // Resolve fontFamily to URL via registry
+      const fontFamily = this.config.fontFamily || TextPathAnimator.DEFAULT_FONT_FAMILY;
+      
+      try {
+        fontUrl = FontRegistry.getFontUrl(fontFamily);
+      } catch (error) {
+        // Font not found - show error and stop
+        console.error(`❌ Font loading error: ${error}`);
+        throw error;
+      }
+    }
 
     // Check cache first
     let font = TextPathAnimator.fontCache.get(fontUrl);
 
     if (!font) {
       // Load font
-      font = await new Promise((resolve, reject) => {
-        opentype.load(fontUrl, (err: any, loadedFont: any) => {
-          if (err) {
-            reject(err);
-          } else {
-            resolve(loadedFont);
-          }
+      try {
+        font = await new Promise((resolve, reject) => {
+          opentype.load(fontUrl, (err: any, loadedFont: any) => {
+            if (err) {
+              reject(new Error(`Failed to load font from ${fontUrl}: ${err.message || err}`));
+            } else {
+              resolve(loadedFont);
+            }
+          });
         });
-      });
 
-      // Cache the font
-      TextPathAnimator.fontCache.set(fontUrl, font);
+        // Cache the font
+        TextPathAnimator.fontCache.set(fontUrl, font);
+        console.log(`✅ Font loaded successfully: ${fontUrl}`);
+      } catch (error) {
+        console.error(`❌ Font loading failed: ${error}`);
+        throw error;
+      }
     }
 
     // Convert text to path
