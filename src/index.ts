@@ -25,27 +25,66 @@ import exampleProject from './examples/script-ac-1-part-3-layout-sequential-comp
 import { audioManager } from './utils/AudioManager';
 import { FontRegistry } from './utils/FontRegistry';
 
+// Declare global window properties for export mode
+declare global {
+  interface Window {
+    __EXPORT_MODE__?: boolean;
+    __PROJECT__?: Project;
+    __ENGINE__?: Engine;
+    __ENGINE_READY__?: boolean;
+  }
+}
+
+// Check if we're in export mode (set by Puppeteer before page load)
+const isExportMode = (): boolean => {
+  return window.__EXPORT_MODE__ === true;
+};
+
+// Get the project to use (injected project in export mode, or default)
+const getProject = (): Project => {
+  if (isExportMode() && window.__PROJECT__) {
+    console.log('[Export Mode] Using injected project');
+    return window.__PROJECT__;
+  }
+  return exampleProject as Project;
+};
+
 // Main application
 class App {
   private engine: Engine;
   private isPlaying: boolean = false;
   private audioInitialized: boolean = false;
+  private exportMode: boolean;
 
-  constructor() {
+  constructor(project: Project) {
+    this.exportMode = isExportMode();
+    
     this.engine = new Engine({
       canvasId: 'canvas-container',
-      project: exampleProject as Project,
+      project: project,
       renderMode: { type: 'live' },
     });
 
-    this.setupUI();
+    // Only setup UI in normal mode (not export mode)
+    if (!this.exportMode) {
+      this.setupUI();
+    }
   }
 
   public async init(): Promise<void> {
     await this.engine.initialize();
-    this.updateTimeDisplay();
-    console.log('App initialized successfully!');
-    console.log('📝 Available fonts:', FontRegistry.getAvailableFonts().join(', '));
+    
+    if (!this.exportMode) {
+      this.updateTimeDisplay();
+      console.log('App initialized successfully!');
+      console.log('📝 Available fonts:', FontRegistry.getAvailableFonts().join(', '));
+    } else {
+      console.log('[Export Mode] Engine initialized');
+    }
+  }
+
+  public getEngine(): Engine {
+    return this.engine;
   }
 
   private setupUI(): void {
@@ -79,7 +118,7 @@ class App {
     });
 
     // Update UI during playback
-    this.engine.onTimeUpdate((time) => {
+    this.engine.onTimeUpdate((_time) => {
       this.updateTimeDisplay();
     });
 
@@ -180,11 +219,21 @@ class App {
 
 // Initialize app when DOM is ready
 document.addEventListener('DOMContentLoaded', async () => {
-  const app = new App();
-  await app.init();
-  
-  // Expose engine for export mode
-  (window as any).__ENGINE__ = app['engine'];
-  (window as any).__ENGINE_READY__ = true;
+  try {
+    const project = getProject();
+    const app = new App(project);
+    await app.init();
+    
+    // Expose engine for export mode
+    window.__ENGINE__ = app.getEngine();
+    window.__ENGINE_READY__ = true;
+    
+    if (isExportMode()) {
+      console.log('[Export Mode] Ready for frame capture');
+    }
+  } catch (error) {
+    console.error('Failed to initialize app:', error);
+    // Still set ready flag so export mode can detect the failure
+    window.__ENGINE_READY__ = false;
+  }
 });
-

@@ -1,6 +1,7 @@
 import { Text, TextStyle, Container } from 'pixi.js';
 import { TextAction } from '../types';
 import { TextPathAnimator } from '../utils/TextPathAnimator';
+// import { TextPathAnimator } from '../utils/TextPathAnimator1';
 
 export class TextNode {
   public text: Text;

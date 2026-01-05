@@ -27,13 +27,18 @@ export class Renderer {
   }
 
   public async initialize(): Promise<void> {
+    // Check if we're in export mode (headless browser)
+    const isExportMode = (window as any).__EXPORT_MODE__ === true;
+    
     await this.app.init({
       width: this.meta.resolution.width,
       height: this.meta.resolution.height,
       backgroundColor: this.meta.backgroundColor || '#000000',
       antialias: true,
-      resolution: window.devicePixelRatio || 1,
-      autoDensity: true,
+      resolution: isExportMode ? 1 : (window.devicePixelRatio || 1),
+      autoDensity: !isExportMode,
+      // In export mode, prefer WebGL over WebGPU for headless browser compatibility
+      preference: isExportMode ? 'webgl' : undefined,
     });
 
     // Append canvas to DOM
