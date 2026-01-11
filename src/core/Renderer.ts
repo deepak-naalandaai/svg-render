@@ -57,10 +57,10 @@ export class Renderer {
   private createLayers(): void {
     const layerOrder = [
       this.LAYER_NAMES.BACKGROUND,
+      this.LAYER_NAMES.MEDIA,
       this.LAYER_NAMES.STROKE,
       this.LAYER_NAMES.SHAPE,
       this.LAYER_NAMES.TEXT,
-      this.LAYER_NAMES.MEDIA,
       this.LAYER_NAMES.OVERLAY,
     ];
 
