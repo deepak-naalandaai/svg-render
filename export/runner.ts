@@ -236,11 +236,54 @@ async function exportVideo(config: ExportConfig) {
   console.log('\n✨ Export complete!');
 }
 
+// Parse CLI arguments
+function parseArgs(): { projectPath: string; outputPath: string } {
+  const args = process.argv.slice(2);
+  let projectPath: string | undefined;
+  let outputPath: string | undefined;
+
+  for (let i = 0; i < args.length; i++) {
+    const arg = args[i];
+    if (arg === '--project' || arg === '-p') {
+      projectPath = args[++i];
+    } else if (arg === '--output' || arg === '-o') {
+      outputPath = args[++i];
+    } else if (arg === '--help' || arg === '-h') {
+      console.log(`
+Usage: bun run export/runner.ts [options]
+
+Options:
+  -p, --project <path>  Path to the compiled project JSON file (required)
+  -o, --output <path>   Path for the output video file (required)
+  -h, --help            Show this help message
+
+Example:
+  bun run export/runner.ts -p ./src/examples/project-compiled.json -o ./output/video.mp4
+`);
+      process.exit(0);
+    }
+  }
+
+  if (!projectPath) {
+    console.error('Error: --project (-p) is required');
+    process.exit(1);
+  }
+
+  if (!outputPath) {
+    console.error('Error: --output (-o) is required');
+    process.exit(1);
+  }
+
+  return { projectPath, outputPath };
+}
+
 // Main execution
 async function main() {
+  const { projectPath, outputPath } = parseArgs();
+
   const config: ExportConfig = {
-    projectPath: './src/examples/script-ac-1-part-3-layout-sequential-compiled.json',
-    outputPath: './output/export.mp4',
+    projectPath,
+    outputPath,
     fps: 30,
     resolution: {
       width: 1920,
