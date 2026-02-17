@@ -1,0 +1,621 @@
+{
+  "$schema": "../schema/layout.schema.json",
+  "meta": {
+    "title": "Part 2: The Basics - Entity & Money Measurement",
+    "version": "1.0",
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "fps": 30,
+    "backgroundColor": "#FFFFFF"
+  },
+  "assets": {
+    "svgs": [
+      { "id": "businessman", "url": "./assets/images/businessman-ceo-representative-boss-svgrepo-com.svg", "width": 128, "height": 128 },
+      { "id": "building", "url": "./assets/images/building-with-pillars.svg", "width": 56, "height": 56 },
+      { "id": "weighing-scale", "url": "./assets/images/weighing-scale.svg", "width": 512, "height": 512 }
+    ],
+    "audio": [
+      { "id": "part-2-scene-1-audio", "url": "./assets/audio/v1/part-2/scene-1.wav" },
+      { "id": "part-2-scene-2-audio", "url": "./assets/audio/v1/part-2/scene-2.wav" },
+      { "id": "part-2-scene-3-audio", "url": "./assets/audio/v1/part-2/scene-3.wav" },
+      { "id": "part-2-scene-4-audio", "url": "./assets/audio/v1/part-2/scene-4.wav" },
+      { "id": "part-2-scene-5-audio", "url": "./assets/audio/v1/part-2/scene-5.wav" },
+      { "id": "part-2-scene-6-audio", "url": "./assets/audio/v1/part-2/scene-6.wav" },
+      { "id": "part-2-scene-7-audio", "url": "./assets/audio/v1/part-2/scene-7.wav" },
+      { "id": "part-2-scene-8-audio", "url": "./assets/audio/v1/part-2/scene-8.wav" },
+      { "id": "part-2-scene-9-audio", "url": "./assets/audio/v1/part-2/scene-9.wav" }
+    ],
+    "images": []
+  },
+  "scenes": [
+    {
+      "id": "part2-scene-1",
+      "name": "Scene 1: Entity Concept Title",
+      "startTime": 0,
+      "duration": 3.611,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-1-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Entity Concept",
+          "color": "#FB5607",
+          "fontSize": 120,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content"
+          },
+          "startTime": 0.2,
+          "duration": 1.73,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-2",
+      "name": "Scene 2: Owner vs Business Separation",
+      "startTime": 3.611,
+      "duration": 5.887,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-2-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Entity Concept",
+          "color": "#FB5607",
+          "fontSize": 64,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0.2,
+          "duration": 0.65,
+          "animationType": "fade"
+        },
+        {
+          "type": "svg",
+          "assetId": "businessman",
+          "layout": {
+            "position": "center",
+            "region": "left-third",
+            "size": "medium"
+          },
+          "startTime": 0.85,
+          "duration": 0.90
+        },
+        {
+          "type": "text",
+          "text": "Owner",
+          "color": "#2D3E50",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "bottom",
+            "region": "left-third",
+            "offset": { "x": 0, "y": 30 }
+          },
+          "startTime": 1.75,
+          "duration": 0.52,
+          "animationType": "draw"
+        },
+        {
+          "type": "shape",
+          "shape": "rectangle",
+          "layout": {
+            "position": "center",
+            "region": "center-third",
+            "size": "small"
+          },
+          "color": "#D62828",
+          "fill": false,
+          "startTime": 2.27,
+          "duration": 1.02
+        },
+        {
+          "type": "svg",
+          "assetId": "building",
+          "layout": {
+            "position": "center",
+            "region": "right-third",
+            "size": "large"
+          },
+          "startTime": 4.03,
+          "duration": 1.15
+        },
+        {
+          "type": "text",
+          "text": "Business",
+          "color": "#2D3E50",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "bottom",
+            "region": "right-third",
+            "offset": { "x": 0, "y": 30 }
+          },
+          "startTime": 5.18,
+          "duration": 0.69,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-3",
+      "name": "Scene 3: Entity Concept Definition",
+      "startTime": 9.498,
+      "duration": 5.237,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-3-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Entity concept states that business enterprise",
+          "color": "#2D3E50",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -100 }
+          },
+          "startTime": 0.2,
+          "duration": 1.73,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "is a separate identity apart from its owner.",
+          "color": "#2D3E50",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -20 }
+          },
+          "startTime": 1.93,
+          "duration": 0.84,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Accountants should treat a business as distinct from its owner.",
+          "color": "#6C757D",
+          "fontSize": 42,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 80 }
+          },
+          "startTime": 2.77,
+          "duration": 1.06,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.34",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 3.83,
+          "duration": 0.78,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-4",
+      "name": "Scene 4: Mr. X Example Introduction",
+      "startTime": 14.735,
+      "duration": 7.93,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-4-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Example 1:",
+          "color": "#FB5607",
+          "fontSize": 64,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0.2,
+          "duration": 1.92,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Mr. X started business investing Rs. 7,00,000",
+          "color": "#2D3E50",
+          "fontSize": 52,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -60 }
+          },
+          "startTime": 2.12,
+          "duration": 1.17,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Now if Mr. X spends Rs. 5,000 to meet his family expenses",
+          "color": "#2D3E50",
+          "fontSize": 48,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 20 }
+          },
+          "startTime": 3.29,
+          "duration": 1.54,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.35",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 4.83,
+          "duration": 0.95,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-5",
+      "name": "Scene 5: Drawings Explanation",
+      "startTime": 22.665,
+      "duration": 7.002,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-5-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Capital: Rs. 7,00,000",
+          "color": "#2D3E50",
+          "fontSize": 64,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "left-half",
+            "offset": { "x": 0, "y": -80 }
+          },
+          "startTime": 0.2,
+          "duration": 1.31,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Business Expense?",
+          "color": "#D62828",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "right-half",
+            "offset": { "x": 0, "y": -80 }
+          },
+          "startTime": 1.51,
+          "duration": 0.89,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Less: Drawings (Rs. 5,000)",
+          "color": "#2A9D8F",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "left-half",
+            "offset": { "x": 0, "y": 0 }
+          },
+          "startTime": 2.40,
+          "duration": 1.15,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "= Rs. 6,95,000",
+          "color": "#2A9D8F",
+          "fontSize": 64,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "left-half",
+            "offset": { "x": 0, "y": 80 }
+          },
+          "startTime": 3.55,
+          "duration": 1.06,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.35",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 4.61,
+          "duration": 0.78,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-6",
+      "name": "Scene 6: Money Measurement Concept Title",
+      "startTime": 29.667,
+      "duration": 2.961,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-6-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Money Measurement",
+          "color": "#FB5607",
+          "fontSize": 96,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -40 }
+          },
+          "startTime": 0.2,
+          "duration": 1.52,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Concept",
+          "color": "#FB5607",
+          "fontSize": 96,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 60 }
+          },
+          "startTime": 1.72,
+          "duration": 1.24,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-7",
+      "name": "Scene 7: Weighing Scale Visualization",
+      "startTime": 32.628,
+      "duration": 6.119,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-7-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Money Measurement Concept",
+          "color": "#FB5607",
+          "fontSize": 56,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "top-banner"
+          },
+          "startTime": 0.2,
+          "duration": 0.67,
+          "animationType": "fade"
+        },
+        {
+          "type": "svg",
+          "assetId": "weighing-scale",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "size": "large"
+          },
+          "startTime": 0.87,
+          "duration": 1.73
+        },
+        {
+          "type": "text",
+          "text": "Rs.",
+          "color": "#2A9D8F",
+          "fontSize": 72,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "left",
+            "region": "main-content",
+            "offset": { "x": 100, "y": 0 }
+          },
+          "startTime": 2.60,
+          "duration": 0.95,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Transaction",
+          "color": "#2D3E50",
+          "fontSize": 48,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "right",
+            "region": "main-content",
+            "offset": { "x": -100, "y": 0 }
+          },
+          "startTime": 3.55,
+          "duration": 1.17,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-8",
+      "name": "Scene 8: Foreign Currency Example",
+      "startTime": 38.747,
+      "duration": 8.441,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-8-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "Goods worth Rs. 50 lakhs at home",
+          "color": "#2D3E50",
+          "fontSize": 52,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": -80 }
+          },
+          "startTime": 0.2,
+          "duration": 1.54,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Goods worth 1 lakh Euro in USA",
+          "color": "#2D3E50",
+          "fontSize": 52,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content",
+            "offset": { "x": 0, "y": 0 }
+          },
+          "startTime": 1.74,
+          "duration": 1.31,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.36",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 3.05,
+          "duration": 0.89,
+          "animationType": "fade"
+        }
+      ]
+    },
+    {
+      "id": "part2-scene-9",
+      "name": "Scene 9: Currency Conversion Calculation",
+      "startTime": 47.188,
+      "duration": 7.28,
+      "background": "#FFFFFF",
+      "audio": {
+        "assetId": "part-2-scene-9-audio",
+        "volume": 1.0
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "50L + 1L Euro = ?",
+          "color": "#D62828",
+          "fontSize": 64,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "top-third"
+          },
+          "startTime": 0.2,
+          "duration": 1.06,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "50L + (1L × 71) = 121L",
+          "color": "#2A9D8F",
+          "fontSize": 72,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "main-content"
+          },
+          "startTime": 1.26,
+          "duration": 1.92,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "Total Sales = Rs. 121 lakhs",
+          "color": "#FB5607",
+          "fontSize": 64,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "bottom-third",
+            "offset": { "x": 0, "y": -40 }
+          },
+          "startTime": 3.18,
+          "duration": 1.48,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "text": "— Page 1.36",
+          "color": "#6C757D",
+          "fontSize": 36,
+          "fontFamily": "CaveatBrush",
+          "layout": {
+            "position": "center",
+            "region": "bottom-banner"
+          },
+          "startTime": 4.66,
+          "duration": 0.78,
+          "animationType": "fade"
+        }
+      ]
+    }
+  ]
+}

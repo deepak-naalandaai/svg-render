@@ -34,7 +34,8 @@
         "url3": "./assets/images/part-0/document.svg",
         "url4": "./assets/images/part-0/right-arrow.svg",
         "url5": "./assets/images/part-0/placeholder-broken-trust.svg",
-        "url": "./assets/images/car-with-driver.svg"
+        "url6": "./assets/images/car-with-driver.svg",
+        "url": "./assets/images/mobile-phone.svg"
       },
       {
         "id": "test-svg-3",
@@ -257,7 +258,7 @@
           "assetId": "test-svg-2",
           "x": 300,
           "y": 300,
-          "scale": 2,
+          "scale": 5,
           "startTime": 0,
           "duration": 1
         },
