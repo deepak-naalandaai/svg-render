@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>SVG Raster Test</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+      background: #0d0d0d;
+      color: #e0e0e0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13px;
+      overflow: hidden;
+    }
+
+    /* ── Left panel ─────────────────────────────────────── */
+    #panel-left {
+      width: 360px;
+      min-width: 360px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 16px;
+      background: #1a1a1a;
+      border-right: 1px solid #2e2e2e;
+      overflow-y: auto;
+    }
+
+    h1 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #ffffff;
+      letter-spacing: 0.3px;
+    }
+
+    h1 span {
+      font-size: 11px;
+      font-weight: 400;
+      color: #666;
+      margin-left: 6px;
+    }
+
+    #svg-input {
+      width: 100%;
+      height: 260px;
+      background: #111;
+      color: #c8d6e5;
+      border: 1px solid #333;
+      border-radius: 6px;
+      padding: 10px;
+      font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace;
+      font-size: 11px;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+    }
+
+    #svg-input:focus {
+      border-color: #4a90e2;
+    }
+
+    /* ── Controls ───────────────────────────────────────── */
+    .ctrl-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ctrl-row label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      color: #aaa;
+    }
+
+    .ctrl-row input[type="range"] {
+      flex: 1;
+      accent-color: #4a90e2;
+    }
+
+    .ctrl-row .val {
+      min-width: 28px;
+      text-align: right;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .ctrl-row input[type="checkbox"] {
+      accent-color: #4a90e2;
+      width: 14px;
+      height: 14px;
+    }
+
+    /* ── Buttons ────────────────────────────────────────── */
+    .btn-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    button {
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 9px 16px;
+      transition: background 0.15s, opacity 0.15s;
+    }
+
+    #btn-animate {
+      flex: 1;
+      background: #4a90e2;
+      color: #fff;
+    }
+
+    #btn-animate:hover {
+      background: #357abd;
+    }
+
+    #btn-animate:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    #btn-pause {
+      background: #e67e22;
+      color: #fff;
+    }
+
+    #btn-pause:hover {
+      background: #d35400;
+    }
+
+    #btn-pause:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    #btn-reset {
+      background: #3a3a3a;
+      color: #ccc;
+    }
+
+    #btn-reset:hover {
+      background: #444;
+    }
+
+    /* ── Presets ────────────────────────────────────────── */
+    .section-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #555;
+      font-weight: 600;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .preset-btn {
+      background: #252525;
+      color: #aaa;
+      border: 1px solid #333;
+      padding: 6px 12px;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+
+    .preset-btn:hover {
+      background: #2e2e2e;
+      color: #fff;
+      border-color: #4a90e2;
+    }
+
+    /* ── Status ─────────────────────────────────────────── */
+    #status-box {
+      background: #111;
+      border: 1px solid #2a2a2a;
+      border-radius: 6px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    #status-text {
+      color: #888;
+      font-size: 12px;
+      min-height: 16px;
+    }
+
+    #progress-wrap {
+      height: 4px;
+      background: #2a2a2a;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    #progress-bar {
+      height: 100%;
+      width: 0%;
+      background: #4a90e2;
+      border-radius: 2px;
+      transition: width 0.05s linear;
+    }
+
+    /* ── Canvas area ────────────────────────────────────── */
+    #canvas-wrap {
+      flex: 1;
+      background: #1a1a2e;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #canvas-wrap canvas {
+      display: block;
+    }
+
+    #canvas-hint {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #333;
+      font-size: 14px;
+      pointer-events: none;
+      user-select: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ── Left panel ──────────────────────────────────── -->
+  <div id="panel-left">
+    <h1>SVG Raster Test <span>paste any SVG and animate it</span></h1>
+
+    <textarea id="svg-input" spellcheck="false" placeholder="Paste SVG here…"></textarea>
+
+    <div class="ctrl-row">
+      <label>
+        Scale
+        <input type="range" id="scale" min="0.5" max="6" step="0.1" value="2">
+        <span class="val" id="scale-val">2</span>×
+      </label>
+    </div>
+
+    <div class="ctrl-row">
+      <label>
+        Duration
+        <input type="range" id="duration" min="0.5" max="12" step="0.5" value="3">
+        <span class="val" id="dur-val">3</span>s
+      </label>
+      <label style="flex:0; white-space:nowrap;">
+        <input type="checkbox" id="loop" checked> Loop
+      </label>
+    </div>
+
+    <div class="btn-row">
+      <button id="btn-animate">▶ Animate</button>
+      <button id="btn-pause" disabled>⏸ Pause</button>
+      <button id="btn-reset">Reset</button>
+    </div>
+
+    <div class="section-label">Presets</div>
+    <div class="preset-row">
+      <button class="preset-btn" data-preset="heart">Heart</button>
+      <button class="preset-btn" data-preset="donut">Donut</button>
+      <button class="preset-btn" data-preset="star">Star</button>
+      <button class="preset-btn" data-preset="arrows">Arrows</button>
+      <button class="preset-btn" data-preset="smiley">Smiley</button>
+      <button class="preset-btn" data-preset="bezier">Bezier</button>
+    </div>
+
+    <div id="status-box">
+      <div id="status-text">Paste an SVG and click Animate</div>
+      <div id="progress-wrap">
+        <div id="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Canvas area ─────────────────────────────────── -->
+  <div id="canvas-wrap">
+    <div id="canvas-hint">Canvas will appear here</div>
+  </div>
+
+  <script type="module" src="/src/svg-test.ts"></script>
+</body>
+
+</html>

@@ -13,6 +13,7 @@ import { Project } from './types';
 // import exampleProject from './examples/script-ac-1-part-1-layout-compiled.json';
 // import exampleProject from './examples/script-ac-1-part-2-layout-compiled.json';
 // import exampleProject from './examples/script-ac-1-part-3-layout-compiled.json';
+import exampleProject from './examples/svg-feature-test.json';
 // import exampleProject from './examples/script-ac-1-part-4-layout-compiled.json';
 // import exampleProject from './examples/script-ac-1-part-5-layout-compiled.json';
 // import exampleProject from './examples/script-ac-1-part-6-layout-compiled.json';
@@ -20,7 +21,7 @@ import { Project } from './types';
 // import exampleProject from './examples/script-ac-1-part-8-layout-compiled.json';
 // import exampleProject from './examples/script-ac-1-part-9-layout-compiled.json';
 // import exampleProject from './examples/script-balance-sheet-example-layout-compiled.json';
-import exampleProject from './examples/script-ac-1-part-3-layout-sequential-compiled.json';
+// import exampleProject from './examples/svg-raster-test.json';
 
 import { audioManager } from './utils/AudioManager';
 import { FontRegistry } from './utils/FontRegistry';

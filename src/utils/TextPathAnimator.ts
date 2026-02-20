@@ -179,7 +179,10 @@ export class TextPathAnimator {
     }
 
     // Stroke the path
-    this.graphics.stroke({ width: 3, color: color });
+    // this.graphics.stroke({ width: 3, color: color });
+    // this.graphics.fill(color);
+    this.graphics.fill(color);
+// this.graphics.stroke({ width: 1, color: color });
 
     this.lastDrawnIndex = currentIndex;
   }

@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "SVG Raster Node — Problem Verification",
+    "version": "1.0",
+    "resolution": { "width": 1280, "height": 720 },
+    "fps": 60,
+    "duration": 18,
+    "backgroundColor": "#1a1a2e"
+  },
+  "assets": {
+    "svgs": [
+      { "id": "bezier",    "type": "svg", "url": "/assets/images/test-bezier.svg" },
+      { "id": "evenodd",   "type": "svg", "url": "/assets/images/test-evenodd.svg" },
+      { "id": "transform", "type": "svg", "url": "/assets/images/test-transform.svg" }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-bezier",
+      "name": "Test 1 — Bezier smooth drawing",
+      "startTime": 0,
+      "duration": 6,
+      "background": "#1a1a2e",
+      "actions": [
+        {
+          "type": "text", "id": "label-1",
+          "text": "Test 1: Bezier — cubic C commands (heart shape)",
+          "x": 640, "y": 60,
+          "fontSize": 36, "fontFamily": "Arial", "color": "#ffffff",
+          "startTime": 0.2, "duration": 1, "animationType": "fade"
+        },
+        {
+          "type": "text", "id": "expect-1",
+          "text": "Expected: heart draws smoothly curve-by-curve, no snapping",
+          "x": 640, "y": 110,
+          "fontSize": 22, "fontFamily": "Arial", "color": "#aaaaaa",
+          "startTime": 0.3, "duration": 1, "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation", "id": "svg-bezier",
+          "assetId": "bezier",
+          "x": 440, "y": 200, "scale": 3,
+          "startTime": 1, "duration": 4
+        }
+      ]
+    },
+    {
+      "id": "scene-evenodd",
+      "name": "Test 2 — Even-odd fill rule",
+      "startTime": 6,
+      "duration": 6,
+      "background": "#1a1a2e",
+      "actions": [
+        {
+          "type": "text", "id": "label-2",
+          "text": "Test 2: Even-Odd fill-rule (donut + star)",
+          "x": 640, "y": 60,
+          "fontSize": 36, "fontFamily": "Arial", "color": "#ffffff",
+          "startTime": 6.2, "duration": 1, "animationType": "fade"
+        },
+        {
+          "type": "text", "id": "expect-2",
+          "text": "Expected: blue donut has hole, star has hollow interior",
+          "x": 640, "y": 110,
+          "fontSize": 22, "fontFamily": "Arial", "color": "#aaaaaa",
+          "startTime": 6.3, "duration": 1, "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation", "id": "svg-evenodd",
+          "assetId": "evenodd",
+          "x": 440, "y": 180, "scale": 3,
+          "startTime": 7, "duration": 4
+        }
+      ]
+    },
+    {
+      "id": "scene-transform",
+      "name": "Test 3 — Transform inheritance",
+      "startTime": 12,
+      "duration": 6,
+      "background": "#1a1a2e",
+      "actions": [
+        {
+          "type": "text", "id": "label-3",
+          "text": "Test 3: Nested g transforms + CSS fill inheritance",
+          "x": 640, "y": 60,
+          "fontSize": 36, "fontFamily": "Arial", "color": "#ffffff",
+          "startTime": 12.2, "duration": 1, "animationType": "fade"
+        },
+        {
+          "type": "text", "id": "expect-3",
+          "text": "Expected: 4 red squares in a ring, green circle in centre",
+          "x": 640, "y": 110,
+          "fontSize": 22, "fontFamily": "Arial", "color": "#aaaaaa",
+          "startTime": 12.3, "duration": 1, "animationType": "fade"
+        },
+        {
+          "type": "svgAnimation", "id": "svg-transform",
+          "assetId": "transform",
+          "x": 400, "y": 180, "scale": 3,
+          "startTime": 13, "duration": 4
+        }
+      ]
+    }
+  ]
+}

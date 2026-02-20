@@ -6,11 +6,12 @@ import { Shape } from '../drawables/Shape';
 import { TextNode } from '../drawables/TextNode';
 import { ImageNode } from '../drawables/ImageNode';
 import { VideoNode } from '../drawables/VideoNode';
-import { SVGAnimationNode } from '../drawables/SVGAnimationNode';
+import { SVGRasterNode } from '../drawables/SVGRasterNode';
 import { StrokeGenerator } from '../handdrawn/StrokeGenerator';
 import { ChalkStyle } from '../handdrawn/ChalkStyle';
 import { MarkerStyle } from '../handdrawn/MarkerStyle';
 import { parseSVGToShapes } from '../utils/SVGPathParser';
+import { rasterizeSVG } from '../utils/SVGRasterizer';
 import { ChalkSoundGenerator } from '../utils/ChalkSoundGenerator';
 
 export class ProjectLoader {
@@ -40,7 +41,7 @@ export class ProjectLoader {
     await this.loadAssets();
 
     // Process all scenes and actions
-    this.processScenes();
+    await this.processScenes();
   }
 
   private initializeAudio(): void {
@@ -150,10 +151,10 @@ export class ProjectLoader {
     });
   }
 
-  private processScenes(): void {
+  private async processScenes(): Promise<void> {
     // Calculate total timeline duration
     let maxTime = this.project.meta.duration || 0;
-    
+
     for (const scene of this.project.scenes) {
       const sceneEndTime = scene.startTime + scene.duration;
       maxTime = Math.max(maxTime, sceneEndTime);
@@ -169,10 +170,13 @@ export class ProjectLoader {
         this.setSceneBackground(scene.background, scene.startTime);
       }
 
-      // Process each action in the scene
+      // Collect async action promises (only svgAnimation is async)
+      const actionPromises: Promise<void>[] = [];
       for (const action of scene.actions) {
-        this.processAction(action, scene.id);
+        const result = this.processAction(action, scene.id);
+        if (result instanceof Promise) actionPromises.push(result);
       }
+      await Promise.all(actionPromises);
 
       // Add scene cleanup callback at the end of scene duration
       const sceneEndTime = scene.startTime + scene.duration;
@@ -256,29 +260,15 @@ export class ProjectLoader {
     }, endTime);
   }
 
-  private processAction(action: Action, sceneId: string): void {
+  private processAction(action: Action, sceneId: string): void | Promise<void> {
     switch (action.type) {
-      case 'stroke':
-        this.processStroke(action, sceneId);
-        break;
-      case 'shape':
-        this.processShape(action, sceneId);
-        break;
-      case 'text':
-        this.processText(action, sceneId);
-        break;
-      case 'image':
-        this.processImage(action, sceneId);
-        break;
-      case 'video':
-        this.processVideo(action, sceneId);
-        break;
-      case 'audio':
-        this.processAudio(action, sceneId);
-        break;
-      case 'svgAnimation':
-        this.processSvgAnimation(action, sceneId);
-        break;
+      case 'stroke':       this.processStroke(action, sceneId); break;
+      case 'shape':        this.processShape(action, sceneId);  break;
+      case 'text':         return this.processText(action, sceneId);
+      case 'image':        this.processImage(action, sceneId);  break;
+      case 'video':        this.processVideo(action, sceneId);  break;
+      case 'audio':        this.processAudio(action, sceneId);  break;
+      case 'svgAnimation': return this.processSvgAnimation(action, sceneId);
     }
   }
 
@@ -346,7 +336,7 @@ export class ProjectLoader {
     this.sceneDrawables.get(sceneId)?.add(shape);
   }
 
-  private processText(action: any, sceneId: string): void {
+  private async processText(action: any, sceneId: string): Promise<void> {
     const textLayer = this.renderer.getLayer('text');
     if (!textLayer) return;
 
@@ -377,8 +367,10 @@ export class ProjectLoader {
       }
     } else if (action.animationType === 'draw') {
       // Path-based draw animation with chalk sounds
-      // Initialize path animator asynchronously
-      textNode.initializePathAnimator().then(() => {
+      // Await font loading so callbacks are registered before timeline plays
+      try {
+        await textNode.initializePathAnimator();
+
         // Create progressive drawing animation using timeline
         const updateInterval = 1 / 60; // Update at 60 FPS
         const totalUpdates = Math.floor(action.duration / updateInterval);
@@ -391,9 +383,9 @@ export class ProjectLoader {
             textNode.updateDrawProgress(progress);
           }, time);
         }
-      }).catch((error) => {
+      } catch (error) {
         console.error('Failed to initialize text path animator:', error);
-      });
+      }
     }
 
     this.drawables.set(action.id, textNode);
@@ -485,45 +477,59 @@ export class ProjectLoader {
     }
   }
 
-  private processSvgAnimation(action: any, sceneId: string): void {
+  private async processSvgAnimation(action: any, sceneId: string): Promise<void> {
     const mediaLayer = this.renderer.getLayer('media');
     if (!mediaLayer) return;
 
     const svgText = this.assets.get(action.assetId);
-    if (!svgText) return;
+    if (!svgText || typeof svgText !== 'string') return;
 
-    // Calculate scale based on width/height if provided
-    let scale = action.scale || 1;
-    
-    // Parse SVG to get shapes with transformations
-    const shapes = parseSVGToShapes(
-      svgText,
-      scale,
-      action.x || 0,
-      action.y || 0
-    );
-    for (const shape of shapes) {
-      console.log(shape.commands);
+    const isExportMode = (window as any).__EXPORT_MODE__ === true;
+    const dpr = isExportMode ? 1 : (window.devicePixelRatio || 1);
+
+    // Rasterize: browser handles fill-rule, transforms, CSS, beziers
+    let rasterResult: Awaited<ReturnType<typeof rasterizeSVG>>;
+    try {
+      rasterResult = await rasterizeSVG(svgText, {
+        width:  action.width,
+        height: action.height,
+        dpr,
+      });
+    } catch (err) {
+      console.error('[processSvgAnimation] rasterization failed for action', action.id, err);
+      return;
     }
-    // Create SVG animation node
-    const svgNode = new SVGAnimationNode(shapes, this.chalkSound);
-    mediaLayer.addChild(svgNode.container);
 
-    // Animate the drawing progress over the duration
-    const updateInterval = 1 / 60; // Update at 60 FPS
-    const totalUpdates = Math.floor(action.duration / updateInterval);
+    const scale = action.scale ?? 1;
+    const displayWidth  = rasterResult.naturalWidth  * scale;
+    const displayHeight = rasterResult.naturalHeight * scale;
 
+    // getCTM() handles viewBox→pixel mapping, nested <g> transforms, and preserveAspectRatio.
+    // We just pass the target display dimensions so the matrix maps directly to sprite space.
+    const { shapes } = parseSVGToShapes(svgText, displayWidth, displayHeight);
+
+    const svgRasterNode = new SVGRasterNode(
+      rasterResult.canvas,
+      displayWidth,
+      displayHeight,
+      action.x || 0,
+      action.y || 0,
+      shapes,
+      this.chalkSound
+    );
+
+    mediaLayer.addChild(svgRasterNode.container);
+
+    // Same 60fps callback pattern as other animated drawables
+    const totalUpdates = Math.floor(action.duration / (1 / 60));
     for (let i = 0; i <= totalUpdates; i++) {
       const progress = i / totalUpdates;
-      const time = action.startTime + (progress * action.duration);
-
-      this.timeline.addCallback(() => {
-        svgNode.updateProgress(progress);
-      }, time);
+      const time     = action.startTime + progress * action.duration;
+      this.timeline.addCallback(() => { svgRasterNode.updateProgress(progress); }, time);
     }
 
-    this.drawables.set(action.id, svgNode);
-    this.sceneDrawables.get(sceneId)?.add(svgNode);
+    this.drawables.set(action.id, svgRasterNode);
+    this.sceneDrawables.get(sceneId)?.add(svgRasterNode);
   }
 
   public getDrawable(id: string): any {

@@ -1,0 +1,308 @@
+{
+  "meta": {
+    "title": "SVG Feature Test",
+    "version": "1.0",
+    "resolution": { "width": 1280, "height": 720 },
+    "fps": 60,
+    "duration": 30,
+    "backgroundColor": "#1a1a2e"
+  },
+  "assets": {
+    "svgs": [
+      {
+        "id": "svg-rounded-rect",
+        "type": "svg",
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 124 124' fill='none'%3E%3Crect width='124' height='124' rx='24' fill='%23F97316'/%3E%3Cpath d='M19.375 36.7818V100.625C19.375 102.834 21.1659 104.625 23.375 104.625H87.2181C90.7818 104.625 92.5664 100.316 90.0466 97.7966L26.2034 33.9534C23.6836 31.4336 19.375 33.2182 19.375 36.7818Z' fill='white'/%3E%3Ccircle cx='63.2109' cy='37.5391' r='18.1641' fill='black'/%3E%3Crect opacity='0.4' x='81.1328' y='80.7198' width='17.5687' height='17.3876' rx='4' transform='rotate(-45 81.1328 80.7198)' fill='%23FDBA74'/%3E%3C/svg%3E"
+      },
+      {
+        "id": "svg-nested-groups",
+        "type": "svg",
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='20' fill='%233498db'/%3E%3Cg transform='translate(100,100)'%3E%3Cg transform='scale(0.8)'%3E%3Cg transform='rotate(30)'%3E%3Cpolygon points='0,-50 43,25 -43,25' fill='%232ecc71' stroke='%2327ae60' stroke-width='2'/%3E%3C/g%3E%3Cg transform='rotate(90)'%3E%3Cpolygon points='0,-50 43,25 -43,25' fill='%23e67e22' stroke='%23d35400' stroke-width='2'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3C/svg%3E"
+      },
+      {
+        "id": "svg-simple-circle",
+        "type": "svg",
+        "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23e74c3c' stroke='%23c0392b' stroke-width='3'/%3E%3Cpath d='M30 50 Q50 20 70 50 Q50 80 30 50Z' fill='white' opacity='0.8'/%3E%3C/svg%3E"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Title & Shapes",
+      "startTime": 0,
+      "duration": 10,
+      "background": "#1a1a2e",
+      "actions": [
+        {
+          "type": "text",
+          "id": "title-text",
+          "text": "SVG Feature Test",
+          "x": 340,
+          "y": 80,
+          "fontSize": 48,
+          "fontFamily": "Caveat",
+          "color": "#ffffff",
+          "startTime": 0.5,
+          "duration": 2.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "subtitle-text",
+          "text": "Testing all rendering features",
+          "x": 380,
+          "y": 140,
+          "fontSize": 24,
+          "fontFamily": "Caveat",
+          "color": "#94a3b8",
+          "startTime": 2.5,
+          "duration": 1.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "shape",
+          "id": "divider-line",
+          "shape": "line",
+          "x": 300,
+          "y": 180,
+          "x2": 980,
+          "y2": 180,
+          "color": "#64748b",
+          "fill": false,
+          "strokeWidth": 2,
+          "startTime": 4.0,
+          "duration": 0.5
+        },
+        {
+          "type": "shape",
+          "id": "circle-1",
+          "shape": "circle",
+          "x": 200,
+          "y": 400,
+          "radius": 60,
+          "color": "#8b5cf6",
+          "fill": true,
+          "startTime": 4.5,
+          "duration": 1.0
+        },
+        {
+          "type": "shape",
+          "id": "rect-1",
+          "shape": "rectangle",
+          "x": 400,
+          "y": 340,
+          "width": 150,
+          "height": 120,
+          "color": "#06b6d4",
+          "fill": true,
+          "startTime": 5.0,
+          "duration": 1.0
+        },
+        {
+          "type": "text",
+          "id": "shape-label",
+          "text": "Basic Shapes",
+          "x": 200,
+          "y": 520,
+          "fontSize": 20,
+          "fontFamily": "Caveat",
+          "color": "#e2e8f0",
+          "startTime": 6.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "stroke",
+          "id": "underline-1",
+          "path": [[200, 545], [350, 545], [350, 544]],
+          "style": "chalk",
+          "color": "#fbbf24",
+          "width": 3,
+          "startTime": 7.0,
+          "duration": 0.5,
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "name": "SVG Animations",
+      "startTime": 10,
+      "duration": 12,
+      "background": "#0f172a",
+      "actions": [
+        {
+          "type": "text",
+          "id": "svg-title",
+          "text": "SVG Animations",
+          "x": 440,
+          "y": 60,
+          "fontSize": 36,
+          "fontFamily": "Caveat",
+          "color": "#ffffff",
+          "startTime": 10.5,
+          "duration": 1.5,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "svg-anim-rounded",
+          "assetId": "svg-rounded-rect",
+          "x": 100,
+          "y": 150,
+          "width": 300,
+          "height": 300,
+          "startTime": 12.0,
+          "duration": 4.0
+        },
+        {
+          "type": "text",
+          "id": "label-rounded",
+          "text": "Rounded Rect + Arcs",
+          "x": 120,
+          "y": 480,
+          "fontSize": 18,
+          "fontFamily": "Caveat",
+          "color": "#fb923c",
+          "startTime": 13.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "svg-anim-nested",
+          "assetId": "svg-nested-groups",
+          "x": 480,
+          "y": 150,
+          "width": 300,
+          "height": 300,
+          "startTime": 14.0,
+          "duration": 4.0
+        },
+        {
+          "type": "text",
+          "id": "label-nested",
+          "text": "Nested <g> Transforms",
+          "x": 490,
+          "y": 480,
+          "fontSize": 18,
+          "fontFamily": "Caveat",
+          "color": "#3498db",
+          "startTime": 15.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "svgAnimation",
+          "id": "svg-anim-circle",
+          "assetId": "svg-simple-circle",
+          "x": 880,
+          "y": 180,
+          "width": 250,
+          "height": 250,
+          "startTime": 16.0,
+          "duration": 3.0
+        },
+        {
+          "type": "text",
+          "id": "label-circle",
+          "text": "Circle + Path",
+          "x": 920,
+          "y": 480,
+          "fontSize": 18,
+          "fontFamily": "Caveat",
+          "color": "#e74c3c",
+          "startTime": 17.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        }
+      ]
+    },
+    {
+      "id": "scene-3",
+      "name": "Text & Strokes",
+      "startTime": 22,
+      "duration": 8,
+      "background": "#1e293b",
+      "actions": [
+        {
+          "type": "text",
+          "id": "final-title",
+          "text": "All Features Working!",
+          "x": 320,
+          "y": 120,
+          "fontSize": 42,
+          "fontFamily": "Caveat",
+          "color": "#22c55e",
+          "startTime": 22.5,
+          "duration": 2.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "stroke",
+          "id": "hand-drawn-arrow",
+          "path": [[200, 300], [250, 280], [300, 290], [350, 270], [400, 260], [450, 250], [500, 240], [530, 235], [540, 238], [545, 245], [530, 255]],
+          "style": "chalk",
+          "color": "#f472b6",
+          "width": 4,
+          "startTime": 24.5,
+          "duration": 1.5,
+          "seed": 123
+        },
+        {
+          "type": "text",
+          "id": "check-1",
+          "text": "✓ SVG rounded rect arcs",
+          "x": 300,
+          "y": 300,
+          "fontSize": 24,
+          "fontFamily": "Caveat",
+          "color": "#4ade80",
+          "startTime": 25.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "check-2",
+          "text": "✓ Text-audio sync",
+          "x": 300,
+          "y": 350,
+          "fontSize": 24,
+          "fontFamily": "Caveat",
+          "color": "#4ade80",
+          "startTime": 26.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "check-3",
+          "text": "✓ Nested group transforms",
+          "x": 300,
+          "y": 400,
+          "fontSize": 24,
+          "fontFamily": "Caveat",
+          "color": "#4ade80",
+          "startTime": 27.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        },
+        {
+          "type": "text",
+          "id": "check-4",
+          "text": "✓ Shapes and strokes",
+          "x": 300,
+          "y": 450,
+          "fontSize": 24,
+          "fontFamily": "Caveat",
+          "color": "#4ade80",
+          "startTime": 28.0,
+          "duration": 1.0,
+          "animationType": "draw"
+        }
+      ]
+    }
+  ]
+}

@@ -27,7 +27,7 @@ class FontRegistryClass {
     // Default font (CaveatBrush) - remote
     this.register({
       name: 'CaveatBrush',
-      url: 'https://raw.githubusercontent.com/google/fonts/refs/heads/main/ofl/caveatbrush/CaveatBrush-Regular.ttf',
+      url: 'https://cdn.jsdelivr.net/fontsource/fonts/caveat-brush@latest/latin-400-normal.ttf',
       charWidthRatio: 0.6,
       type: 'remote',
     });
@@ -35,7 +35,7 @@ class FontRegistryClass {
     // Caveat (similar to CaveatBrush, common fallback)
     this.register({
       name: 'Caveat',
-      url: 'https://raw.githubusercontent.com/google/fonts/refs/heads/main/ofl/caveat/Caveat-Regular.ttf',
+      url: 'https://cdn.jsdelivr.net/fontsource/fonts/caveat@latest/latin-400-normal.ttf',
       charWidthRatio: 0.55,
       type: 'remote',
     });
@@ -65,14 +65,14 @@ class FontRegistryClass {
     // Additional Google Fonts (can be added as needed)
     this.register({
       name: 'Permanent Marker',
-      url: 'https://raw.githubusercontent.com/google/fonts/refs/heads/main/apache/permanentmarker/PermanentMarker-Regular.ttf',
+      url: 'https://cdn.jsdelivr.net/fontsource/fonts/permanent-marker@latest/latin-400-normal.ttf',
       charWidthRatio: 0.7,
       type: 'remote',
     });
 
     this.register({
       name: 'Patrick Hand',
-      url: 'https://raw.githubusercontent.com/google/fonts/refs/heads/main/ofl/patrickhand/PatrickHand-Regular.ttf',
+      url: 'https://cdn.jsdelivr.net/fontsource/fonts/patrick-hand@latest/latin-400-normal.ttf',
       charWidthRatio: 0.6,
       type: 'remote',
     });

@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blackboard Explainer Engine</title>
-  
+
   <!-- Google Fonts - Caveat for hand-drawn text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
-  
+
   <!-- OpenType.js for text-to-path conversion -->
   <script src="https://unpkg.com/opentype.js@latest/dist/opentype.min.js"></script>
-  
+
   <style>
     * {
       margin: 0;
@@ -37,6 +38,10 @@
       align-items: center;
       justify-content: center;
       padding: 20px;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+      min-height: 0;
     }
 
     #canvas-container {
@@ -45,6 +50,24 @@
       border-radius: 8px;
       overflow: hidden;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+
+      /* Responsive fix */
+      flex: 1;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 0;
+      /* Crucial for flex containers to allow shrinking */
+      position: relative;
+    }
+
+    #canvas-container canvas {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      object-fit: contain;
+      width: auto !important;
+      height: auto !important;
     }
 
     #controls {
@@ -149,21 +172,22 @@
     }
   </style>
 </head>
+
 <body>
   <div id="app-container">
     <div id="canvas-container"></div>
-    
+
     <div id="controls">
       <button id="play-pause">Play</button>
       <button id="restart">Restart</button>
       <button id="toggle-grid">Toggle Grid</button>
-      
+
       <div id="timeline">
         <div id="timeline-progress"></div>
       </div>
-      
+
       <div id="time-display">0:00 / 0:00</div>
-      
+
       <div class="speed-control">
         <label for="speed">Speed:</label>
         <select id="speed">
@@ -182,5 +206,5 @@
 
   <script type="module" src="/src/index.ts"></script>
 </body>
-</html>
 
+</html>
